@@ -1,4 +1,10 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+## P1 2026-12-24 07:17 JST
+[台帳](https://github.com/veygrit-sys/Ethereum-research/blob/6de72309a297844a3ee2a037ef30e43674bbdbef/research/ex1000/progress.tsv) · [受領と再生コード](https://github.com/veygrit-sys/Ethereum-research/tree/6de72309a297844a3ee2a037ef30e43674bbdbef/research/ex1000/p1)
+P0残0、P1残475。証明13、限定11、反証6。EX10-014は初回部分から更新し一度だけ集計。合成モデル限定。
+[圧縮](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/commit/ca6f953fbf6063671da51ae34cd7ede9c216bba0) · [順位証明](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/commit/d6677069812ef248033ec654222054f3f634e978)。順位付けの存在と具体的な辞書順実装の同値性は区別。
+[復帰](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/commit/cba4e9b72d727de2299b473539d4028d14dfa962) 取得と検証の時刻を分離。独立性・検証枠・容量に依存。
+以下は過去の記録。
 ## P1 2026-12-24 07:06 JST
 [受領](https://github.com/veygrit-sys/Ethereum-research/blob/7766e0a2c2f10ea7e72176ca68b5908bef35483e/research/ex1000/p1/receipt-0706.json) · [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/7766e0a2c2f10ea7e72176ca68b5908bef35483e/research/ex1000/progress.tsv)
 P0残0、P1残505。証明9、限定10、反証1を追加。4合成モデル。実装・独自性未確認。
