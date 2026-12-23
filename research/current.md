@@ -1,9 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
 ## 反復照会のプライバシー　2026-12-24 04:50枠
-[研究台帳と各専門証拠](https://github.com/veygrit-sys/Ethereum-research/blob/b537bc4b9057194e6380ec3624178ea439e0ef78/research/ex1000/runs/2026-12-24-0450.md) · [中核ごとの残数](https://github.com/veygrit-sys/Ethereum-research/blob/b537bc4b9057194e6380ec3624178ea439e0ef78/research/ex1000/aggregation/status.json) · [先行研究対応](https://github.com/veygrit-sys/Ethereum-research/blob/b537bc4b9057194e6380ec3624178ea439e0ef78/research/ex1000/prior450/mapping.tsv) · [統合回帰](verification_latest.json)
+[研究台帳と各専門証拠](https://github.com/veygrit-sys/Ethereum-research/blob/69616a29567a48d502f9bf4023776b409aa6b084/research/ex1000/runs/2026-12-24-0450.md) · [中核ごとの残数](https://github.com/veygrit-sys/Ethereum-research/blob/69616a29567a48d502f9bf4023776b409aa6b084/research/ex1000/aggregation/status.json) · [先行研究対応](https://github.com/veygrit-sys/Ethereum-research/blob/69616a29567a48d502f9bf4023776b409aa6b084/research/ex1000/prior450/mapping.tsv) · [統合回帰](verification_latest.json)
 
-P0の450問中449受入、今回の新規200件（証明99、有限53、反証48）。P0残1、全体551。唯一の未完はEX08-014の対数から有理区間への形式化。新規10パッケージをSHA256・公理・算術・SAT/SMTで再生。663ピン、圧縮14、復帰6、統合の有理計算1356を再確認。全て固定合成条件、実装・査読・論文での優先権は未確認。以下の記録は各時点の履歴。
+P0の450問中449受入、今回の新規200件（証明99、有限53、反証48）。P0残1、全体551。唯一の未完はEX08-014の対数から有理区間への形式化。新規10パッケージをSHA256・公理・算術・SAT/SMTで再生。663ピン、圧縮14、復帰6、統合の有理計算1356を再確認。全て固定合成条件、実装・査読・論文での優先権は未確認。残るEX08-014の[有理区間と条件付き形式証明](https://github.com/veygrit-sys/Ethereum-Query-Privacy/commit/c84c5f5c4e442cbe4fbd038ffb7ee137403ce54d)を再生。固定依存1077のうち729構築したが、対数の実数接続は未完。この追加と台帳の最新更新を含め675ピンを回帰照合し、先行研究・集約・派生の3対応表で全450 IDの最新状態が一致。以下の記録は各時点の履歴。
 
 
 ## 反復照会のプライバシー　03:50枠の終了時点（04:46 JST）
