@@ -27,11 +27,11 @@
       "strictly_cheaper_counterexample": "unsat"
     }
   },
-  "source_pins": 37,
+  "source_pins": 46,
   "upstream": {
     "codec_cases": 14,
     "recovery_cases": 6,
     "scope": "synthetic fixtures; recovery uses mock verifier",
-    "verified_blobs": 37
+    "verified_blobs": 46
   }
 }

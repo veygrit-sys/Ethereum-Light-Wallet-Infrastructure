@@ -259,6 +259,69 @@
       "commit": "803a29885175f0d98ff3342954b200ae82937272",
       "path": "reports/06-20261223/focus56/lab.json",
       "blob": "59c1c721b77ef585208570f3975a3f3be44d3230"
+    },
+    {
+      "id": "agg_cores_tsv",
+      "repo": "Ethereum-research",
+      "commit": "1f00c21ce482f8f83f92936930466bcfe26bac92",
+      "path": "research/ex1000/aggregation/cores.tsv",
+      "blob": "0cc4ce625e73b69a73950c8cb88b4b86ba53bb64"
+    },
+    {
+      "id": "agg_bridges_tsv",
+      "repo": "Ethereum-research",
+      "commit": "1f00c21ce482f8f83f92936930466bcfe26bac92",
+      "path": "research/ex1000/aggregation/bridges.tsv",
+      "blob": "b9314be024c86635a8b30ed7500daee41b613197"
+    },
+    {
+      "id": "agg_README_md",
+      "repo": "Ethereum-research",
+      "commit": "1f00c21ce482f8f83f92936930466bcfe26bac92",
+      "path": "research/ex1000/aggregation/README.md",
+      "blob": "a6be5a3527f93d866d07dfcac90b8237c4fbec31"
+    },
+    {
+      "id": "agg_audit_py",
+      "repo": "Ethereum-research",
+      "commit": "1f00c21ce482f8f83f92936930466bcfe26bac92",
+      "path": "research/ex1000/aggregation/audit.py",
+      "blob": "6118f5a5850880fb1fc0fde0d6a09726414a3335"
+    },
+    {
+      "id": "agg_models_tsv",
+      "repo": "Ethereum-research",
+      "commit": "1f00c21ce482f8f83f92936930466bcfe26bac92",
+      "path": "research/ex1000/aggregation/models.tsv",
+      "blob": "62740e50b36f6c11a0afb4652b5d2555f005ac5b"
+    },
+    {
+      "id": "agg_lemmas_tsv",
+      "repo": "Ethereum-research",
+      "commit": "1f00c21ce482f8f83f92936930466bcfe26bac92",
+      "path": "research/ex1000/aggregation/lemmas.tsv",
+      "blob": "aa3e32b41184f1ec689c77a430deb8962e465dbe"
+    },
+    {
+      "id": "agg_mapping_tsv",
+      "repo": "Ethereum-research",
+      "commit": "1f00c21ce482f8f83f92936930466bcfe26bac92",
+      "path": "research/ex1000/aggregation/mapping.tsv",
+      "blob": "8b72bf062a4cbc03c1d45eebe87103c277c1bffd"
+    },
+    {
+      "id": "agg_status_json",
+      "repo": "Ethereum-research",
+      "commit": "1f00c21ce482f8f83f92936930466bcfe26bac92",
+      "path": "research/ex1000/aggregation/status.json",
+      "blob": "29c986e9f34af0aa191f9d4d059f8fb9403a0710"
+    },
+    {
+      "id": "agg_test_audit_py",
+      "repo": "Ethereum-research",
+      "commit": "1f00c21ce482f8f83f92936930466bcfe26bac92",
+      "path": "research/ex1000/aggregation/test_audit.py",
+      "blob": "5bdee63652de3eeca14c7f84f09f2e1478d38587"
     }
   ]
 }
