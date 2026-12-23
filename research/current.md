@@ -80,3 +80,6 @@ Finite independent failures shared by secrets, max two retries, 32/16B real/dumm
 [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/8b7d61d1555b22f26025247cafe936a43e5783cb/research/ex1000/runs/2026-12-24-0350.md) / [隣接制約](https://github.com/veygrit-sys/Ethereum-Query-Privacy/tree/20a3f6797048bdb83feee7dca45fc33c43bc01c1/reports/06-20261223/ex1000/ternary-20261224-0350) / [ゲート](https://github.com/veygrit-sys/Ethereum-Query-Privacy/blob/92a789d19289e004db9b26e1cbe35171579c1a6a/reports/06-20261223/ex1000/finite-20261224-0350/gate.json)
 
 P0 397→345、全体947→895。52件（有限49、証明2、反証1）。168 blobと5パッケージのハッシュ、厳密算術、両Leanログ、2ソルバー出力を再取得したピンと照合。圧縮14、復帰6。検査対象は合成例と上向き3長の隣接制約。実装検証、外部査読、全体の新規性は未確認。
+
+### 04:12 JST 中間受領
+[82件の台帳](https://github.com/veygrit-sys/Ethereum-research/blob/5e3d790c8b202a0cf8986f96fa0229c82b9dac8f/research/ex1000/runs/2026-12-24-0350.md)。P0残315、全体865。長さ・時刻の追加2パッケージはSHA256とcheck.shで再現。更新時の新規ピンID重複は保存前に検出し固有名に修正、230件の照合と圧縮14・復帰6を再通過。観測用ACKの変更は合成モデルのみ。
