@@ -1,0 +1,78 @@
+{
+  "run_jst": "2026-12-24T02:50:00+09:00",
+  "common_commit": "c6d13fda6540b4fef7183f90156de5c236b871de",
+  "specialist_commit": "e04a39000d5b6ece256359c57b042d313aefafb0",
+  "scope": "finite independent equal-failure retry model, synthetic, cap2 original; no secret-dependent failure, real timing, real transport or external review",
+  "p0_before": 439,
+  "p0_after": 434,
+  "overall_before": 989,
+  "overall_after": 984,
+  "credited": {
+    "proved": [
+      "EX02-007",
+      "EX02-009"
+    ],
+    "bounded": [
+      "EX02-006",
+      "EX02-010"
+    ],
+    "refuted": [
+      "EX02-008"
+    ],
+    "partial": []
+  },
+  "new_evidence_packages": 1,
+  "regression": {
+    "verified_blobs": 88,
+    "codec_cases": 14,
+    "mock_recovery_cases": 6,
+    "earlier_exact_cases": 1356,
+    "focus56_fixed_adapter_replay": "passed",
+    "specialist_sha256": "7/7 passed",
+    "pinned_lean": "exit 0, exact same working basename log match",
+    "pinned_fraction_sat_smt": "exit 0, byte-identical result"
+  },
+  "specialist": {
+    "lean_declarations": 39,
+    "unapproved_axioms": 0,
+    "negative_mutation": "rejected",
+    "distribution_comparisons": 360,
+    "general_formula_checks": 72,
+    "deterministic_policies": 8,
+    "sat": {
+      "sat": 2,
+      "unsat": 2,
+      "checked_lrat_steps": 2
+    },
+    "smt": {
+      "sat": 2,
+      "unsat": 4,
+      "unknown": 0
+    }
+  },
+  "existing_LW_acceptance": "unchanged",
+  "external_novelty": "unverified",
+  "source_blobs": {
+    "common": {
+      "research/ex1000/receipts.json": "4981709d84863b8edc01d73163ec5811cc81e0c5",
+      "research/ex1000/reduction/mapping.tsv": "b7ec65a53e140b127ef5bdd361c335681e4a3bcd",
+      "research/ex1000/progress.tsv": "aee3258c41137dc93a6b4ba9c677a02348a026d2",
+      "research/ex1000/focus56/status.json": "8091a8f325fb81513eb63c40b2156001bcd4aa17",
+      "research/ex1000/reduction/status.json": "fb16b068188af4b1244f40583f21441b6476bcb8",
+      "research/ex1000/aggregation/mapping.tsv": "ecf4a626647dd317b3f0aa9829b1d634011a850d",
+      "research/ex1000/focus56/register.tsv": "3c5b4a936c3fe9863176f4cf58dbbaab4ce7d409",
+      "research/ex1000/aggregation/status.json": "488ac326bdf77b309b223667f3454c964004849e",
+      "research/ex1000/runs/2026-12-24-0250-retry.md": "e4bc9dc9cf1eecd142f97f2d0d48a64d272268e9"
+    },
+    "specialist": {
+      "reports/06-20261223/ex1000/t04-retry-20261224-0250/gate.json": "6afca52fb793e9554991515520487522bb1c44ff",
+      "reports/06-20261223/ex1000/t04-retry-20261224-0250/negative.log": "0f5d2f55871b9816d43241ef258e28b969e6f84c",
+      "reports/06-20261223/ex1000/t04-retry-20261224-0250/SHA256SUMS": "345fc4c02ed052404835966b4571d4ccef03c523",
+      "reports/06-20261223/ex1000/t04-retry-20261224-0250/lean.log": "f4d8d7ab296deadcff6cfe55d381e99ed7bd793b",
+      "reports/06-20261223/ex1000/t04-retry-20261224-0250/result.json": "3697317b69c2024d3396936858605df838e86dce",
+      "reports/06-20261223/ex1000/t04-retry-20261224-0250/Retry.lean": "7b7e1bfc10bdd3f7e6ead6fbed5066750ca3df6a",
+      "reports/06-20261223/ex1000/t04-retry-20261224-0250/replay.py": "6df1884a49bcb4ba62fecb003cc5996d669db629",
+      "reports/06-20261223/ex1000/t04-retry-20261224-0250/README.md": "dababfae1fb8977ad8b700ea18fb698052fb5cf7"
+    }
+  }
+}
