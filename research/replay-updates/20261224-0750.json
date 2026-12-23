@@ -1624,5 +1624,119 @@
       "commit": "cdc51c6da8da53f275bfafedbb1da6fdf31400d4",
       "id": "accept0750q_13"
     }
+  ],
+  "repair_changes": [
+    {
+      "repo": "Ethereum-research",
+      "path": "research/ex1000/progress.tsv",
+      "blob": "6bb4143995e92b1252303749ca3d364b1a7c6eee",
+      "commit": "efae3bdf2a6af179a9005a5b174aeb00ad3750b9",
+      "id": "ex_progress"
+    },
+    {
+      "repo": "Ethereum-research",
+      "path": "research/ex1000/p1/receipt-0750r.json",
+      "blob": "86fefdfedc777636c5646b231e25d9c51849cdea",
+      "commit": "efae3bdf2a6af179a9005a5b174aeb00ad3750b9",
+      "id": "accept0750r_1"
+    },
+    {
+      "repo": "Ethereum-research",
+      "path": "research/ex1000/p1/run-0750.md",
+      "blob": "a80d0dd8ea20765d7df728b23a8055edd20c9a81",
+      "commit": "efae3bdf2a6af179a9005a5b174aeb00ad3750b9",
+      "id": "accept0750_4"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/Diagnose.lean",
+      "blob": "d384284b473cabfa37b34687033039156c6369ff",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_3"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/Flag.lean",
+      "blob": "49b4f614ab4ab3c6461ce097a8e0a8d232f658ea",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_4"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/Isolate.lean",
+      "blob": "5f82a06e3ed4da1fb4158a7ce358a34a17959f8e",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_5"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/Mesh.lean",
+      "blob": "9a02ce98bc6c71f32e748704c621e3fd08ad8673",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_6"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/README.md",
+      "blob": "91dc28967d17e0d0946a14ac10dfe85a22b4a237",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_7"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/Repair.lean",
+      "blob": "cfbd86f6564886bff0d491893241c326494a0470",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_8"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/Reset.lean",
+      "blob": "e212ea1f2d08a912659f303639412a8b5f8bdb2f",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_9"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/Stop.lean",
+      "blob": "75f428c143305a9ca2755db9c2750d2426292f80",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_10"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/Weights.lean",
+      "blob": "159530032e1c4f252669759f9171c313af1a977b",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_11"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/check.py",
+      "blob": "2fd7246c5c14c044132fb2c783a40ab83cfdf18c",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_12"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/isolate0.cnf",
+      "blob": "49a079e81fdd4e51e5e099114cb7fabd2213fd7c",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_13"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/isolate1.cnf",
+      "blob": "6738ecb9b60d84c1d330a52e3493c1d7f2a9a933",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_14"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/p1-20261224-0750r/results.log",
+      "blob": "d86203f49388c508054a629d06e89ae6578c29cd",
+      "commit": "0f73487f56f6d1f07858c229546fe6081e53c327",
+      "id": "accept0750r_15"
+    }
   ]
 }
