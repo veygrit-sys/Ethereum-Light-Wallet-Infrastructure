@@ -86,3 +86,6 @@ P0 397→345、全体947→895。52件（有限49、証明2、反証1）。168 b
 
 ### 04:24 JST 中間受領
 [121件の台帳](https://github.com/veygrit-sys/Ethereum-research/blob/867182859fae6b16e95717025328486459ea8ab4/research/ex1000/runs/2026-12-24-0350.md)。P0残276、全体826。268 blob、圧縮・復帰回帰、lossesとsetsのハッシュ・Lean・有理計算・Z3再生に成功。複数口座の順序制約・決定損失の前提は専門側を参照。外部実装は対象外。
+
+### 04:34 JST 中間受領
+[157件の台帳](https://github.com/veygrit-sys/Ethereum-research/blob/d84a61711a4dafd2473a47e782cf47708a09ea4a/research/ex1000/runs/2026-12-24-0350.md)。P0残240、全体790。308 blob、圧縮・復帰回帰、反復と隣接の追加2パッケージで固定Lean、厳密算術、SAT/SMTを再生。独立補完と相関可の条件を分離。実装、数学的新規性は未確定。
