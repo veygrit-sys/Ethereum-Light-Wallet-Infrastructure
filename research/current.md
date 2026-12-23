@@ -97,3 +97,8 @@ P0 397→345、全体947→895。52件（有限49、証明2、反証1）。168 b
 
 ### 04:34 JST 中間受領
 [157件の台帳](https://github.com/veygrit-sys/Ethereum-research/blob/d84a61711a4dafd2473a47e782cf47708a09ea4a/research/ex1000/runs/2026-12-24-0350.md)。P0残240、全体790。308 blob、圧縮・復帰回帰、反復と隣接の追加2パッケージで固定Lean、厳密算術、SAT/SMTを再生。独立補完と相関可の条件を分離。実装、数学的新規性は未確定。
+
+## 反復照会のプライバシー　2026-12-24 04:50枠の途中経過
+[EX18〜EX20・研究履歴](https://github.com/veygrit-sys/Ethereum-research/blob/b4984884dc48f0322e19db8c152005ed5b3734ce/research/ex1000/runs/2026-12-24-0450.md) · [集約台帳](https://github.com/veygrit-sys/Ethereum-research/blob/b4984884dc48f0322e19db8c152005ed5b3734ce/research/ex1000/aggregation/status.json) · [統合回帰](verification_latest.json)
+
+新規60受入（証明30、限定17、反証13）。P0残141、全体残691。固定456ピン、圧縮14・復帰6、追加3パッケージのSHA256・公理・独立計算を照合。固定版の対数モジュールを欠くEX08-014は部分を維持。外部実装への適用と査読は未確認。歴史的記録の数値とは別時点の集計。
