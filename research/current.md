@@ -8,7 +8,7 @@ Latest main commits observed before this integration refresh are pinned in [sour
 | 2, 7 | Recovery README, Report 7 and recovery implementation. Synthetic policy tests pass with a mock verifier; integrated proof/consensus and planner equivalence remain open. |
 | 4 | Submission ProofMap; paper/model assumptions retain their original scope. |
 | 6 (P0) | Supplement 5 ProofMap and README report 284 audited Lean declarations, including helpers and examples, up 59 from revision 4 (225). This is upstream recorded evidence, not a local re-build; the full causal LP, path-to-model interpretations and runtime equivalence still have residual paper arguments. |
-| EX1000 | Authoritative common queue: 1,000 tasks, 450 P0. EX01-007 adds one proved finite randomized-model frontier after EX01-006: 3 resolved in total, 447 P0 and 997 overall remaining. Three distinct evidence packages; no double counting. |
+| EX1000 | Authoritative common queue: 1,000 tasks, 450 P0. EX01-007 adds one proved finite randomized-model frontier after EX01-006: 4 resolved in total, 446 P0 and 996 overall remaining. Three distinct evidence packages; no double counting. |
 
 ## Integration replay
 

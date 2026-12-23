@@ -1,9 +1,9 @@
 {
   "ex1000": {
-    "overall_remaining": 997,
+    "overall_remaining": 996,
     "p0": 450,
-    "p0_remaining": 447,
-    "p0_resolved": 3,
+    "p0_remaining": 446,
+    "p0_resolved": 4,
     "reproduced_rational_cases": 1356,
     "total": 1000,
     "ex01_007": {
@@ -16,7 +16,8 @@
       "smt_symbolic_unsat": 2,
       "smt_attainment_sat": 10,
       "sat": "not applicable to continuous randomized polytope"
-    }
+    },
+    "common_ledger_commit": "78bc40e8e81bc2084cbeb03647d304b44d6ece2f"
   },
   "ledger_items": 8,
   "model": {
@@ -38,7 +39,7 @@
       "strictly_cheaper_counterexample": "unsat"
     }
   },
-  "source_pins": 22,
+  "source_pins": 23,
   "upstream": {
     "codec_cases": 14,
     "recovery_cases": 6,
