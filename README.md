@@ -1,0 +1,29 @@
+# Ethereum Light Wallet Infrastructure
+
+A reproducible integration research hub for proof compression, offline recovery and query privacy. The specialist repositories remain the source of truth. This is not a production wallet or a claim of submission readiness.
+
+## Research ownership
+
+| Report | Source of truth | Integration objective |
+|---|---|---|
+| 1, 5 | [State Proof Compression](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression) | Exact encoding and reconstruction; shared proof bounds |
+| 2, 7 | [Wallet Recovery](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery) | Fail-closed recovery and cost/success optimization |
+| 6 (P0) | [Query Privacy](https://github.com/veygrit-sys/Ethereum-Query-Privacy) | Explicit observer models and cover cost |
+| 4 | [Ethereum Research](https://github.com/veygrit-sys/Ethereum-research) | Tail bounds under stated assumptions |
+
+Report 3 remains a separate deletion-code research track; no dependency is asserted.
+
+- [Pinned evidence](research/sources.json): repository, commit, path and Git blob hash.
+- [Integration contracts](docs/architecture.md): trust and proof boundaries.
+- [Feedback ledger](research/feedback.json): accountable owners, acceptance criteria and bounded results.
+- [Reproduction record](research/verification.json): initial local checks, not independent external review.
+
+Run `python3 -B verify.py` for exact-model and ledger checks. For actual specialist code checks, use `python3 -B verify.py --checkout-root /path/to/siblings` with the pinned commits present in local Git repositories, or `--snapshot-root /path/to/exact/files` with files laid out by repo/path. Python 3.10+, Node.js and a Keccak backend supported by the source codec are needed for specialist checks. No auto-download, paid service or real-network call is performed. Without upstream files, upstream checks are explicitly skipped.
+
+## Feedback workflow
+
+1. Pin sources when they change; inspect their assumptions and run relevant regression tests.
+2. Assign each new integration result or falsified conjecture one stable LW ID. Do not count the same result as separate discoveries in multiple reports.
+3. Return the ID, tested commit, evidence and acceptance criteria to the owning repository. Mark returned, resolved and independently reproduced separately.
+4. On specialist fixes, repin and rerun. Never promote a bounded test to a theorem, or a theorem in a reduced model to a production guarantee.
+5. Prefer Report 6 first; then reconcile 1/5 and 2, using 4/7 to evaluate tradeoffs. Existing scheduled research is not started or duplicated by this repository.
