@@ -1,0 +1,41 @@
+{
+  "integration_commit": "d99b8c73ff97a06a932077fc6648492070b8c27d",
+  "feedback_status": "returned_not_resolved",
+  "receipts": [
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "research/light-wallet-integration.md",
+      "verified": true,
+      "blob": "c7842b729e38bff017389a98dff6d920ebd8b4e6"
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "research/light-wallet-integration.md",
+      "verified": true,
+      "blob": "e4b0610d41fe52bbb88e1fc6ec818f97b444037e"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "commit": "fd1d155c2449456fdb9b1f1bab529bea303f581b",
+      "path": "research/light-wallet-integration.md",
+      "verified": true,
+      "blob": "e0aa3592fa7d89a92a8a07dce3bbae5df8e918ae"
+    },
+    {
+      "repo": "Ethereum-research",
+      "commit": "b8950f25ec6d4b1bc973e2600f595a31be2488fa",
+      "path": "research/light-wallet-integration.md",
+      "verified": true,
+      "blob": "2ee62cf2377ebf083bd6c7ffc2005827f3e60e3c"
+    }
+  ],
+  "routing": {
+    "repo": "Ethereum-research",
+    "commit": "43bb387075bb9db1873ceb60b3574813c2e5f9f1",
+    "path": "ROUTING.md",
+    "verified": true
+  },
+  "schedule": "unchanged"
+}
