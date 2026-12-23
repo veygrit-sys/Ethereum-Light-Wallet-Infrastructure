@@ -1,4 +1,8 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+## P1 2026-12-24 08:24 JST 続行分
+[台帳](https://github.com/veygrit-sys/Ethereum-research/blob/1083c37e308592d2d36431d9eaefb45335a631d3/research/ex1000/progress.tsv) · [累積判定](https://github.com/veygrit-sys/Ethereum-research/blob/1083c37e308592d2d36431d9eaefb45335a631d3/research/ex1000/p1/run-0750.md)
+P0残0、P1残250。直前210問に証明6、限定6、反証3を追加。合成モデルのみ。
+[多目的配分](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/commit/eeb8e8b3f145b30fc4e543ca34fb9f6433d4e786)。保存版の入力・実装差分なし。[差分一覧](replay-updates/20261224-0750.json)
 ## P1 2026-12-24 08:22 JST 続行分
 [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/52b695cd7aa1474b223354ed7c53ed67c3fb5d05/research/ex1000/progress.tsv) · [累積判定](https://github.com/veygrit-sys/Ethereum-research/blob/52b695cd7aa1474b223354ed7c53ed67c3fb5d05/research/ex1000/p1/run-0750.md)
 P0残0、P1残265。直前185問に証明10、限定10、反証5を追加。合成モデルのみ。
