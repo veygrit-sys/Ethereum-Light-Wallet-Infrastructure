@@ -1,4 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+## P1 2026-12-24 08:48 JST 最終監査
+[台帳](https://github.com/veygrit-sys/Ethereum-research/blob/1496d845beb3ad142cd67593ebb9ad49ba611cc8/research/ex1000/progress.tsv) · [累積判定](https://github.com/veygrit-sys/Ethereum-research/blob/1496d845beb3ad142cd67593ebb9ad49ba611cc8/research/ex1000/p1/run-0750.md)
+P0残0、P1残0。P1の550件は証明222・限定223・反証105。全1000件で証明397・限定412・反証191。個別モデルの判定。実装や新規性の保証は含まない。
+[最終集計](https://github.com/veygrit-sys/Ethereum-research/blob/1496d845beb3ad142cd67593ebb9ad49ba611cc8/research/ex1000/p1/finish-0750.json)。保存版の入力・実装差分なし。[差分一覧](replay-updates/20261224-0750.json)
+論文初版の実測・仮定は維持。新しい合成例は初版の主要値を置き換えず、新標本・基準変更なし。試験用符号器の修正は初版と異なるコード。日英PDFの再発行なし。LW-007は未完、LW-009は限定。
 ## P1 2026-12-24 08:43 JST 続行分
 [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/a945a995e62f315d90f892c981f6aaa85153f2a5/research/ex1000/progress.tsv) · [累積判定](https://github.com/veygrit-sys/Ethereum-research/blob/a945a995e62f315d90f892c981f6aaa85153f2a5/research/ex1000/p1/run-0750.md)
 P0残0、P1残25。直前425問に証明10、限定10、反証5を追加。合成モデルのみ。
