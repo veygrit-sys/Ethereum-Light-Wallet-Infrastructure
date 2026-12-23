@@ -1,4 +1,10 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+## P1 初回受入 2026-12-24 06:50 JST
+[受領記録](https://github.com/veygrit-sys/Ethereum-research/blob/dd7da29bd90cf278e9dbacb51648ab306ea1e57a/research/ex1000/p1/receipt-0650.json) · [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/dd7da29bd90cf278e9dbacb51648ab306ea1e57a/research/ex1000/progress.tsv)
+P0残0、P1残540。証明5、限定3、反証2。合成2モデル、10個別判定。既存の共通証明を新規定理として加算しない。
+[交換操作](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/commit/96ae1ace3e835500df47b472b1f4c65069a46a52) は毎手で3要素を保つ場合に限る。
+[復帰時間](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/commit/e55cdc4d52e74d648921cf45773da15fefb9ab1e) は独立公平試行と固定2枠、4枠目を含む。実機・外部査読・新規性は未確認。
+以下は過去の記録。
 
 ## 反復照会のプライバシー　2026-12-24 04:50枠
 [研究台帳と各専門証拠](https://github.com/veygrit-sys/Ethereum-research/blob/69616a29567a48d502f9bf4023776b409aa6b084/research/ex1000/runs/2026-12-24-0450.md) · [中核ごとの残数](https://github.com/veygrit-sys/Ethereum-research/blob/69616a29567a48d502f9bf4023776b409aa6b084/research/ex1000/aggregation/status.json) · [先行研究対応](https://github.com/veygrit-sys/Ethereum-research/blob/69616a29567a48d502f9bf4023776b409aa6b084/research/ex1000/prior450/mapping.tsv) · [統合回帰](verification_latest.json)
