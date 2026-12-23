@@ -1,4 +1,13 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+## P1 2026-12-24 07:50 JST
+[台帳](https://github.com/veygrit-sys/Ethereum-research/blob/11467d07453e685a2e519d3fd30052402195f173/research/ex1000/progress.tsv) · [個別受領の概要](https://github.com/veygrit-sys/Ethereum-research/blob/11467d07453e685a2e519d3fd30052402195f173/research/ex1000/p1/run-0750.md)
+P0残0、P1残440。証明14、限定15、反証6。7合成モデル。実装・新規性未確認。
+[被覆](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/commit/0a82c28e849685c514edd6c0fb517795896abf39) · [丸め](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/commit/8d9f8d7ada4e14cbfd07c1de575cb222c841c244) · [復旧](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/commit/050baca35448b0b50cb70651769bf064ef0ea445) · [再送](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/commit/2a38261d960651532e9dfde4de147ab9d9c165be)
+
+### 保存版の初回照合
+[比較基準](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/blob/ee258937a329f34f87f29e61ce2ce929da89c5f7/docs/replay-20261224.md) · [差分記録](replay-updates/20261224-0750.json)
+3入力のblobと結果全体が一致。LW-007未完。保存値142件中、信頼済み確定を仮定した71件は読取可、71件は保留。独立合意・実中断時の永続性は未検査。LW-009はキャッシュ既知で本文長だけを見る限定試験。512+128再生は追加標本0。保存版は変更・マージなし。
+以下は過去の記録。
 ## P1 2026-12-24 07:17 JST
 [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/6de72309a297844a3ee2a037ef30e43674bbdbef/research/ex1000/progress.tsv) · [受領と再生コード](https://github.com/veygrit-sys/Ethereum-research/tree/6de72309a297844a3ee2a037ef30e43674bbdbef/research/ex1000/p1)
 P0残0、P1残475。証明13、限定11、反証6。EX10-014は初回部分から更新し一度だけ集計。合成モデル限定。
