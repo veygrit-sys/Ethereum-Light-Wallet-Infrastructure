@@ -108,3 +108,9 @@ P0 397→345、全体947→895。52件（有限49、証明2、反証1）。168 b
 [EX18〜EX20・研究履歴](https://github.com/veygrit-sys/Ethereum-research/blob/b4984884dc48f0322e19db8c152005ed5b3734ce/research/ex1000/runs/2026-12-24-0450.md) · [集約台帳](https://github.com/veygrit-sys/Ethereum-research/blob/b4984884dc48f0322e19db8c152005ed5b3734ce/research/ex1000/aggregation/status.json) · [統合回帰](verification_latest.json)
 
 新規60受入（証明30、限定17、反証13）。P0残141、全体残691。固定456ピン、圧縮14・復帰6、追加3パッケージのSHA256・公理・独立計算を照合。固定版の対数モジュールを欠くEX08-014は部分を維持。外部実装への適用と査読は未確認。歴史的記録の数値とは別時点の集計。
+
+## 反復照会のプライバシー　2026-12-24 05:50 JST枠の最終監査
+
+EX08-014の固定ベルヌーイ3点について、対数余りからFisher二次近似の誤差区間・順序を形式証明。標準公理のみの新規Lean9宣言と、別表現による有理区間3件・負例6件。固定Mathlibの不足モジュールは隔離構築し、メタimport一行を明示した。対数本体へのSAT/SMTは対象外。共通ゲートは別に再生した。[専門側の証明と再現](https://github.com/veygrit-sys/Ethereum-Query-Privacy/tree/977527f077b553b631012343d5dbae00fb807383/reports/06-20261223/ex1000/residual-kl-20261224-0550)。
+
+全P0原IDの受入450、残0（証明175・有限189・反証86）。全EX1000残550はP1。終端重複0、中核／代表の残キュー0。最終回帰で固定692 blob、圧縮14件、復帰6件、EX1000再集計と既存ソルバー条件を確認。今回の証明パッケージは固定取得版とmainを照合して再生。外部査読、実装一般、数学的新規性は保留。[共通台帳](https://github.com/veygrit-sys/Ethereum-research/blob/123dcfcdc93e46ea3ae1987387920d897df3e3ae/research/ex1000/progress.tsv)・[最終監査](https://github.com/veygrit-sys/Ethereum-research/blob/123dcfcdc93e46ea3ae1987387920d897df3e3ae/research/ex1000/runs/final-audit-20261224-0550.json)・[先行研究](https://github.com/veygrit-sys/Ethereum-research/blob/123dcfcdc93e46ea3ae1987387920d897df3e3ae/research/ex1000/prior450/mapping.tsv)・[統合回帰](verification_latest.json)。
