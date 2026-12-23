@@ -8,7 +8,8 @@
     "owner": "Ethereum-State-Proof-Compression",
     "status": "bounded_test",
     "evidence": "tests/upstream_codec.py",
-    "acceptance": "Retest exact codec on pinned input; independently verify real MPT fixtures and variable RLP lengths before generalizing."
+    "acceptance": "Retest exact codec on pinned input; independently verify real MPT fixtures and variable RLP lengths before generalizing.",
+    "replay_20261224": "docs/replay-20261224.md#lw-007"
   },
   {
     "id": "LW-002",
@@ -18,7 +19,8 @@
     "owner": "Ethereum-Wallet-Recovery",
     "status": "bounded_test",
     "evidence": "tests/upstream_recovery.mjs",
-    "acceptance": "Replace mock oracle with independent MPT verifier and trusted finality fixtures; validate durable storage and crash recovery."
+    "acceptance": "Replace mock oracle with independent MPT verifier and trusted finality fixtures; validate durable storage and crash recovery.",
+    "replay_20261224": "docs/replay-20261224.md#lw-007"
   },
   {
     "id": "LW-003",
@@ -82,7 +84,8 @@
     "owner": "Ethereum-Wallet-Recovery",
     "status": "open",
     "evidence": "docs/architecture.md#integration-gates",
-    "acceptance": "End-to-end trusted snapshot and proof reconstruction including stale, absence and corruption fixtures; separate exact bytes from transport and latency."
+    "acceptance": "End-to-end trusted snapshot and proof reconstruction including stale, absence and corruption fixtures; separate exact bytes from transport and latency.",
+    "replay_20261224": "docs/replay-20261224.md#lw-007"
   },
   {
     "id": "LW-008",
@@ -98,5 +101,17 @@
     "status": "open",
     "evidence": "docs/architecture.md#integration-gates",
     "acceptance": "Independent reproducibility, prior-art comparison, mathematical novelty review and publication gates; no novelty claim by integration alone."
+  },
+  {
+    "id": "LW-009",
+    "reports": [
+      6,
+      1,
+      2
+    ],
+    "owner": "Ethereum-Query-Privacy",
+    "status": "bounded_test",
+    "evidence": "docs/replay-20261224.md#lw-009",
+    "acceptance": "Refit and evaluate separately on distinct finalized blocks. Include overflow, cache disclosure, framing and retry timing before recommending fixed response lengths."
   }
 ]
