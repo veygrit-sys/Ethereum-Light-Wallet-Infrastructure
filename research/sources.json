@@ -109,9 +109,9 @@
     {
       "id": "ex_progress",
       "repo": "Ethereum-research",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4",
       "path": "research/ex1000/progress.tsv",
-      "blob": "69bf48cb8a4251f3f17f6c3021dcb94faf0bde28"
+      "blob": "35547c348f386b2537f344ed85941c6b58bcabf3"
     },
     {
       "id": "ex_proof",
@@ -137,9 +137,9 @@
     {
       "id": "ex_receipts",
       "repo": "Ethereum-research",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4",
       "path": "research/ex1000/receipts.json",
-      "blob": "6b54073fe8c68953e5b30080ea792c0a35663d4b"
+      "blob": "07279d3d8e623e0268fa00d6935f62d9bbc30e97"
     },
     {
       "id": "ex01_007_readme",
@@ -193,9 +193,9 @@
     {
       "id": "focus0_register_tsv",
       "repo": "Ethereum-research",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4",
       "path": "research/ex1000/focus56/register.tsv",
-      "blob": "78aa3161123d74a8d82dfec26192ed38b9faf648"
+      "blob": "3c08999e69793e384b7e7d829a847b10578ee8a5"
     },
     {
       "id": "focus0_run_py",
@@ -207,9 +207,9 @@
     {
       "id": "focus0_status_json",
       "repo": "Ethereum-research",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4",
       "path": "research/ex1000/focus56/status.json",
-      "blob": "546b2890d5679db0f7e7da0231e92e071637e578"
+      "blob": "de6a646c65b51892aa1c5dba8004470100274d3f"
     },
     {
       "id": "focus1_SHA256SUMS",
@@ -305,16 +305,16 @@
     {
       "id": "agg_mapping_tsv",
       "repo": "Ethereum-research",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4",
       "path": "research/ex1000/aggregation/mapping.tsv",
-      "blob": "5c041301729aa0bb94cd72ff3bc5bace6a1dcac0"
+      "blob": "6119fec20d3bdb643ad44d90d706f44f0a4fa22a"
     },
     {
       "id": "agg_status_json",
       "repo": "Ethereum-research",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4",
       "path": "research/ex1000/aggregation/status.json",
-      "blob": "d9cd79ab6acc12ffcc30762c77e4c3c7190f58d9"
+      "blob": "da00f181135fddbb2567ff7737dc1f86660586df"
     },
     {
       "id": "agg_test_audit_py",
@@ -340,9 +340,9 @@
     {
       "id": "red0_mapping_tsv",
       "repo": "Ethereum-research",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4",
       "path": "research/ex1000/reduction/mapping.tsv",
-      "blob": "e38d0153c327694890b44870085cd4d86a068b6b"
+      "blob": "95dcf071826612f17762c353b49f0f2eccf4590a"
     },
     {
       "id": "red0_audit_py",
@@ -354,9 +354,9 @@
     {
       "id": "red0_status_json",
       "repo": "Ethereum-research",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4",
       "path": "research/ex1000/reduction/status.json",
-      "blob": "e7b6cbef9d9230df254a22603164c498ba8098f7"
+      "blob": "ea4eae9c745aeb9e0494caf207478a15864e6f23"
     },
     {
       "id": "red0_verified_bridge_json",
@@ -1147,35 +1147,35 @@
       "path": "research/ex1000/prior450/README.md",
       "id": "p0350_5_9",
       "blob": "4d5c7dae9e4af1bd0b1569e2fdb211f1e1093549",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f"
+      "commit": "867182859fae6b16e95717025328486459ea8ab4"
     },
     {
       "repo": "Ethereum-research",
       "path": "research/ex1000/prior450/review-20261224-0350.tsv",
       "id": "p0350_5_10",
-      "blob": "ee2d034c9d66ca5def20c39fb7e91bdef21bbb43",
-      "commit": "8b7d61d1555b22f26025247cafe936a43e5783cb"
+      "blob": "18033388813ee488514a0ba0836b44524cec2b98",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4"
     },
     {
       "repo": "Ethereum-research",
       "path": "research/ex1000/prior450/mapping.tsv",
       "id": "p0350_5_11",
-      "blob": "5ee6576432fe4776612e7a0280e29b9e10111a1e",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f"
+      "blob": "cab433808566011191b0e4f3e9ca47e18dd764af",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4"
     },
     {
       "repo": "Ethereum-research",
       "path": "research/ex1000/prior450/sources.tsv",
       "id": "p0350_5_12",
-      "blob": "b2f0980984cfac98243d41dcacf47426a46a8a2b",
-      "commit": "8b7d61d1555b22f26025247cafe936a43e5783cb"
+      "blob": "69eb8969eab959f378add966fc6c89dcd0277544",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4"
     },
     {
       "repo": "Ethereum-research",
       "path": "research/ex1000/runs/2026-12-24-0350.md",
       "id": "p0350_5_13",
-      "blob": "624d9f870fe02bfb2d6258506ff440ad698539a7",
-      "commit": "5e3d790c8b202a0cf8986f96fa0229c82b9dac8f"
+      "blob": "1f3219928cfae2ae0ea2d7231934ffd558b54096",
+      "commit": "867182859fae6b16e95717025328486459ea8ab4"
     },
     {
       "repo": "Ethereum-Query-Privacy",
@@ -1610,6 +1610,272 @@
       "id": "obs0350_61",
       "blob": "ae51167edc469aa0f17983c957e062eeb17590e6",
       "commit": "ae3acdd72dde6e27ecec863217628f2149f047ff"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/Coins.lean",
+      "id": "p0350set_0_0",
+      "blob": "a6f1b09219fbfc8a7e48fe58016e6e6f3bf70f2d",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/Groups.lean",
+      "id": "p0350set_0_1",
+      "blob": "4f10017bdd76093f6dee74f125a51380ca6d4371",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/Prior.lean",
+      "id": "p0350set_0_2",
+      "blob": "93d2d91152f99463a5765756068d8ec3acc52906",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/README.md",
+      "id": "p0350set_0_3",
+      "blob": "331cea9d91c499c5f3280283a7d769a8cde76f31",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/Radius.lean",
+      "id": "p0350set_0_4",
+      "blob": "7f351cbe37a60c9c7570bd2782ed12ed6bbe8838",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/Risk.lean",
+      "id": "p0350set_0_5",
+      "blob": "e6efb2423f7850c31a29ee6e11a97cd28efc9d51",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/SHA256SUMS",
+      "id": "p0350set_0_6",
+      "blob": "7af64acde7c14fe469117635d53ea5699f534210",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/check.sh",
+      "id": "p0350set_0_7",
+      "blob": "06046a6b0f1357cb0f4b2276973ace88d28877d7",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/checkrisk.json",
+      "id": "p0350set_0_8",
+      "blob": "8084edfef393757e350475444d0eb47e5b34b915",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/checkrisk.py",
+      "id": "p0350set_0_9",
+      "blob": "c1e1ea8f62327921f3a32a01234b57696a4c8c8f",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/coins.log",
+      "id": "p0350set_0_10",
+      "blob": "8f01d5be463b2d0441ed1a856c6fc7b49a5e6032",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/groups.log",
+      "id": "p0350set_0_11",
+      "blob": "fa62719a59e4f5f199548786a1dfa0b4c567a431",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/negative.log",
+      "id": "p0350set_0_12",
+      "blob": "1bf4acb643edd672da58e68f195e81cc722c8f10",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/prior.log",
+      "id": "p0350set_0_13",
+      "blob": "b9f0de579a64a320b389cc2348941da5598ddcfa",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/radius.log",
+      "id": "p0350set_0_14",
+      "blob": "d61c205e274f4f2d0c6c69a65f9d756826438946",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/results.jsonl",
+      "id": "p0350set_0_15",
+      "blob": "7125904e17d13d77c9bc72d6e619defd2ef2861a",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/risk.log",
+      "id": "p0350set_0_16",
+      "blob": "e342c97d02f4ef883c9f244fe4075655dddaba57",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/run.py",
+      "id": "p0350set_0_17",
+      "blob": "823219b1adf650c962e38bea7405094fca438364",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/losses-20261224-0350/timing.log",
+      "id": "p0350set_0_18",
+      "blob": "dfd02efc3d7117198824d9c026c968b310222c57",
+      "commit": "fef5b54673b0f0bc6c96c6a259d09c0a5d2faa75"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/Batch.lean",
+      "id": "p0350set_1_0",
+      "blob": "bebbec6831844c37468d8b2b943e8dc9fb645b9e",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/Missing.lean",
+      "id": "p0350set_1_1",
+      "blob": "55ad55d91d7b1183d0d072f52ab739e9940be7a2",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/Pairs.lean",
+      "id": "p0350set_1_2",
+      "blob": "cbf820bf63aa266a21b9cbae4b21809344a2781c",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/README.md",
+      "id": "p0350set_1_3",
+      "blob": "61ed3ec6179bee2a1a86ad1e8d416f5a8c6c59bb",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/SHA256SUMS",
+      "id": "p0350set_1_4",
+      "blob": "8698a256fbd7b45b0be43965b893a941228b99f6",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/Six.lean",
+      "id": "p0350set_1_5",
+      "blob": "1d17eb47bee3a10b9eeba0a74c25b970386a01de",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/Three.lean",
+      "id": "p0350set_1_6",
+      "blob": "3c92a5f07b556af041a1bb250e172cec8b3e7e9d",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/batch.log",
+      "id": "p0350set_1_7",
+      "blob": "7540bcd54f97406c579424fd5b261d8b5847b9fa",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/check.sh",
+      "id": "p0350set_1_8",
+      "blob": "47f36208938629d8dd359ba91570eb9611f16ae9",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/missing.log",
+      "id": "p0350set_1_9",
+      "blob": "ae861f60629de945c79c5fe4a66f7763056d9141",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/negative.log",
+      "id": "p0350set_1_10",
+      "blob": "8e04771d23cf420ba511afd15a3793091ae04da8",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/pairs.log",
+      "id": "p0350set_1_11",
+      "blob": "c1c6ded836c3d9e67c4bfbbe126106556ecdad04",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/results.jsonl",
+      "id": "p0350set_1_12",
+      "blob": "8e6b0f1be6f89f0c88420759987725d66956e7b4",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/run.py",
+      "id": "p0350set_1_13",
+      "blob": "faa5400e84d32f99d31d233f744bd44745eaa9e0",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/six.json",
+      "id": "p0350set_1_14",
+      "blob": "3c553228be653c9b9f4f333efcfcb6a53efabd29",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/six.log",
+      "id": "p0350set_1_15",
+      "blob": "268780bfee90ffa86f89ab77fc2ffa80e01fd366",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/six.py",
+      "id": "p0350set_1_16",
+      "blob": "3084d57b15564efd01cc33f8c9849d2aa104a41a",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/three.log",
+      "id": "p0350set_1_17",
+      "blob": "cdf150ef6c585bd93bdbdf3956e32b3554313c2e",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/sets-20261224-0350/timing.log",
+      "id": "p0350set_1_18",
+      "blob": "0de666b50786dc17c81d404a6735732d3602477a",
+      "commit": "d4d9160c0e5238db94ddea5fd8eaf2e9d1126887"
     }
   ]
 }

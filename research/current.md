@@ -83,3 +83,6 @@ P0 397→345、全体947→895。52件（有限49、証明2、反証1）。168 b
 
 ### 04:12 JST 中間受領
 [82件の台帳](https://github.com/veygrit-sys/Ethereum-research/blob/5e3d790c8b202a0cf8986f96fa0229c82b9dac8f/research/ex1000/runs/2026-12-24-0350.md)。P0残315、全体865。長さ・時刻の追加2パッケージはSHA256とcheck.shで再現。更新時の新規ピンID重複は保存前に検出し固有名に修正、230件の照合と圧縮14・復帰6を再通過。観測用ACKの変更は合成モデルのみ。
+
+### 04:24 JST 中間受領
+[121件の台帳](https://github.com/veygrit-sys/Ethereum-research/blob/867182859fae6b16e95717025328486459ea8ab4/research/ex1000/runs/2026-12-24-0350.md)。P0残276、全体826。268 blob、圧縮・復帰回帰、lossesとsetsのハッシュ・Lean・有理計算・Z3再生に成功。複数口座の順序制約・決定損失の前提は専門側を参照。外部実装は対象外。
