@@ -1,4 +1,10 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+## P1 2026-12-24 07:06 JST
+[受領](https://github.com/veygrit-sys/Ethereum-research/blob/7766e0a2c2f10ea7e72176ca68b5908bef35483e/research/ex1000/p1/receipt-0706.json) · [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/7766e0a2c2f10ea7e72176ca68b5908bef35483e/research/ex1000/progress.tsv)
+P0残0、P1残505。証明9、限定10、反証1を追加。4合成モデル。実装・独自性未確認。
+[輸送](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/commit/9ca2d17e80bd408e023e607e04d7552e3c5d572a) 整数と連続で最小3。禁止1〜2辺の45条件は全て可行。許可費0、禁止は正の罰則。
+[復帰](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/commit/e3875e434efe1869d471f94a7824194ba50162c2) 非負整数二次作用。端点0,0で4から11に上昇。容量指定下で5を達成。
+以下は過去の記録。
 ## P1 2026-12-24 06:57 JST
 [受領](https://github.com/veygrit-sys/Ethereum-research/blob/008853d078c857e81a5a5fb4c1cc0530049334ae/research/ex1000/p1/receipt-0657.json) · [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/008853d078c857e81a5a5fb4c1cc0530049334ae/research/ex1000/progress.tsv)
 P0残0、P1残525。証明6、限定6、反証3を追加。3合成モデル。実装・独自性未確認。
