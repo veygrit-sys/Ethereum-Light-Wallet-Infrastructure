@@ -68,3 +68,9 @@ Finite independent failures shared by secrets, max two retries, 32/16B real/dumm
 
 ## 2026-12-24 03:23 JST manual sequential controls
 [Scope and results](https://github.com/veygrit-sys/Ethereum-Query-Privacy/blob/46d8f733631dd3afe348c71b9a3c83f3670db09b/reports/06-20261223/ex1000/baselines-20261224-0323/README.md) and [ledger](https://github.com/veygrit-sys/Ethereum-research/blob/fea29260706ef76b0e2f32f180198ac291721399/research/ex1000/runs/2026-12-24-0323-controls.md). P0 424 → 412, whole 974 → 962, level 2 remaining 63. One package, twelve bounded IDs. K04 3/3 pinned replays matched (exact, solver and Lean logs), ten hashes passed. Regression 112 source blobs, 14 codec and 6 mock recovery cases. SAT and SMT cover window and chain examples only, Lean covers four arithmetic checks. No change to LW acceptance, no external validation.
+
+## 2026-12-24 03:30 JST — Repeated query privacy
+
+[Ledger](https://github.com/veygrit-sys/Ethereum-research/blob/8d8d2ea891b7dfe59a369737f8606e6c31e26233/research/ex1000/runs/2026-12-24-0330-controls.md) · [Evidence](https://github.com/veygrit-sys/Ethereum-Query-Privacy/blob/c073b71e724161c9608c820a60229db3a24b804a/reports/06-20261223/ex1000/controls-20261224-0330/README.md)
+
+15 finite controls accepted. P0 remaining 412 → 397 of 450, overall 962 → 947. Verified 124 blobs and all 10 SHA256 entries. Pinned arithmetic, solver and Lean outputs matched byte for byte (3/3). Synthetic inputs, limited arithmetic lemmas. No production validation or general proof inferred.
