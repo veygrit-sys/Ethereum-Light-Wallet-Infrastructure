@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "heliosMatches": 142,
+  "changedBalances": 31,
+  "changedSlots": 2,
+  "negativeChecksOnSubset": 5,
+  "blocks": [
+    {
+      "height": 26682736,
+      "heliosMatches": 71,
+      "visits": 607,
+      "distinct": 488,
+      "repeatedBytes": 259502,
+      "uniqueBytes": 196194,
+      "savedBytes": 63308,
+      "provenAbsent": 1,
+      "existingWithZero": 12,
+      "slots": 7
+    },
+    {
+      "height": 26682808,
+      "heliosMatches": 71,
+      "visits": 607,
+      "distinct": 488,
+      "repeatedBytes": 259480,
+      "uniqueBytes": 196172,
+      "savedBytes": 63308,
+      "provenAbsent": 1,
+      "existingWithZero": 15,
+      "slots": 7
+    }
+  ]
+}

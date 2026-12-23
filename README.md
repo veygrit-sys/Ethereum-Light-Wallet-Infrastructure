@@ -2,6 +2,18 @@
 
 A reproducible integration research hub for proof compression, offline recovery and query privacy. The specialist repositories remain the source of truth. This is not a production wallet or a claim of submission readiness.
 
+## Verify the paper / 論文を検証する
+
+[English paper](paper/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語論文](paper/Ethereum_Light_Wallet_Paper_JA.pdf) · [Reproduction guide / 追試手順](paper/) · [CSV](paper/data/)
+
+```sh
+python3 -B check_paper.py --tables-only
+```
+
+Start with Python 3.10+ alone. Expect 640 cache cases and 52 → 2 wins on held-out A at an assumed 50% retry rate. For actual proof decoding, run `python3 -B check_paper.py` with Node.js 24 and PyCryptodome. The standalone verifier checks 142 archived Helios fields across two blocks.
+
+上記は集計の検算です。証明の復元とウォレットの読取り判定まで確認する場合は、専門2件を隣に配置して `python3 -B check_paper.py --checkout-root ..` を実行してください。100万口座は合成試験記録を再集計します。
+
 ## Research ownership
 
 | Report | Source of truth | Integration objective |

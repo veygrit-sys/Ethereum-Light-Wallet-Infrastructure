@@ -1,0 +1,261 @@
+{
+  "source_blobs": {
+    "pinterface": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+    "winterface": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+    "observation": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+  },
+  "scope": "Archived headers and tags. No live finality, UI, or network.",
+  "LW-007": {
+    "distinct_fields": 142,
+    "packets": [
+      {
+        "block": 0,
+        "cached": 0,
+        "bytes": 191843,
+        "nodes": 488,
+        "matched": 71,
+        "allowed": 71,
+        "held": 0,
+        "zero": 12,
+        "absent": 1
+      },
+      {
+        "block": 0,
+        "cached": 8,
+        "bytes": 153825,
+        "nodes": 488,
+        "matched": 71,
+        "allowed": 71,
+        "held": 0,
+        "zero": 12,
+        "absent": 1
+      },
+      {
+        "block": 0,
+        "cached": 16,
+        "bytes": 130274,
+        "nodes": 488,
+        "matched": 71,
+        "allowed": 71,
+        "held": 0,
+        "zero": 12,
+        "absent": 1
+      },
+      {
+        "block": 0,
+        "cached": 32,
+        "bytes": 86060,
+        "nodes": 488,
+        "matched": 71,
+        "allowed": 71,
+        "held": 0,
+        "zero": 12,
+        "absent": 1
+      },
+      {
+        "block": 0,
+        "cached": 48,
+        "bytes": 42099,
+        "nodes": 488,
+        "matched": 71,
+        "allowed": 71,
+        "held": 0,
+        "zero": 12,
+        "absent": 1
+      },
+      {
+        "block": 0,
+        "cached": 64,
+        "bytes": 81,
+        "nodes": 488,
+        "matched": 71,
+        "allowed": 71,
+        "held": 0,
+        "zero": 12,
+        "absent": 1
+      },
+      {
+        "block": 1,
+        "cached": 0,
+        "bytes": 191843,
+        "nodes": 488,
+        "matched": 71,
+        "allowed": 0,
+        "held": 71,
+        "zero": 0,
+        "absent": 0
+      },
+      {
+        "block": 1,
+        "cached": 64,
+        "bytes": 57915,
+        "nodes": 488,
+        "matched": 71,
+        "allowed": 0,
+        "held": 71,
+        "zero": 0,
+        "absent": 0
+      }
+    ],
+    "retry": {
+      "recovered": 71,
+      "held": 71,
+      "total_bytes": 277903
+    },
+    "controls": {
+      "other_block": "withheld",
+      "truncated": "withheld",
+      "other_query": "withheld",
+      "pause": "stale",
+      "revision_drift": "cleared"
+    }
+  },
+  "LW-009": {
+    "fresh_B": [
+      191843,
+      191843
+    ],
+    "fields_per_target": [
+      71,
+      71
+    ],
+    "circular_decodes": 512,
+    "held_out_decodes": 128,
+    "held_out_seed": 20261224,
+    "summary": [
+      {
+        "block": 0,
+        "n": 8,
+        "minimum": 153239,
+        "median": 166149.5,
+        "maximum": 168585,
+        "mean": 164776.921875,
+        "cheaper_at_half": 0,
+        "distinct_byte_sizes": 62
+      },
+      {
+        "block": 0,
+        "n": 16,
+        "minimum": 128807,
+        "median": 142515.5,
+        "maximum": 144255,
+        "mean": 139495.078125,
+        "cheaper_at_half": 0,
+        "distinct_byte_sizes": 64
+      },
+      {
+        "block": 0,
+        "n": 32,
+        "minimum": 84368,
+        "median": 91815.0,
+        "maximum": 98819,
+        "mean": 91778.171875,
+        "cheaper_at_half": 34,
+        "distinct_byte_sizes": 64
+      },
+      {
+        "block": 0,
+        "n": 48,
+        "minimum": 41007,
+        "median": 42947.0,
+        "maximum": 55942,
+        "mean": 45547.828125,
+        "cheaper_at_half": 64,
+        "distinct_byte_sizes": 64
+      },
+      {
+        "block": 1,
+        "n": 8,
+        "minimum": 167154,
+        "median": 176102.5,
+        "maximum": 176978,
+        "mean": 175115.953125,
+        "cheaper_at_half": 0,
+        "distinct_byte_sizes": 63
+      },
+      {
+        "block": 1,
+        "n": 16,
+        "minimum": 151430,
+        "median": 160143.5,
+        "maximum": 161575,
+        "mean": 158371.28125,
+        "cheaper_at_half": 0,
+        "distinct_byte_sizes": 63
+      },
+      {
+        "block": 1,
+        "n": 32,
+        "minimum": 119858,
+        "median": 124901.5,
+        "maximum": 129965,
+        "mean": 124907.390625,
+        "cheaper_at_half": 0,
+        "distinct_byte_sizes": 64
+      },
+      {
+        "block": 1,
+        "n": 48,
+        "minimum": 88265,
+        "median": 89655.5,
+        "maximum": 98355,
+        "mean": 91457.40625,
+        "cheaper_at_half": 50,
+        "distinct_byte_sizes": 62
+      }
+    ],
+    "two_bins_B": [
+      86339,
+      98819
+    ],
+    "fit": {
+      "cases": 64,
+      "minimum": 84368,
+      "maximum": 98819,
+      "raw_mean": 91778.171875,
+      "n_small": 29,
+      "n_large": 35,
+      "overflow": 0,
+      "length_count": 2,
+      "rounded_mean": 93164.0,
+      "extra_B": 1385.828125,
+      "cheaper_at_half": 29,
+      "break_even_p_pct": 51.43737326876665,
+      "half": 189085.5
+    },
+    "transfer": [
+      {
+        "block": 0,
+        "cases": 64,
+        "minimum": 85841,
+        "maximum": 99460,
+        "raw_mean": 92964.359375,
+        "n_small": 2,
+        "n_large": 61,
+        "overflow": 1,
+        "length_count": 3,
+        "rounded_mean": 98439.015625,
+        "extra_B": 5474.65625,
+        "cheaper_at_half": 2,
+        "break_even_p_pct": 48.68772088374348,
+        "half": 194360.515625
+      },
+      {
+        "block": 1,
+        "cases": 64,
+        "minimum": 120890,
+        "maximum": 130733,
+        "raw_mean": 125635.609375,
+        "n_small": 0,
+        "n_large": 0,
+        "overflow": 64,
+        "length_count": 64,
+        "rounded_mean": 125635.609375,
+        "extra_B": 0.0,
+        "cheaper_at_half": 0,
+        "break_even_p_pct": 34.51123607585369,
+        "half": 221557.109375
+      }
+    ]
+  }
+}
