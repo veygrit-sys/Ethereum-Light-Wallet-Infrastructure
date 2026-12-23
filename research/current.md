@@ -1,4 +1,16 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+## EX1000 成果還元と一般化・統一研究への引継ぎ（2026-12-24 JST）
+[共通成果と17重点候補](https://github.com/veygrit-sys/Ethereum-research/blob/2ab0d59bcb00b7cb42346b4e05bc2abc2184fb30/research/ex1000/handoff-20261224.md)（blob 26832faf9a6aa813b244ec8b49fbb4fb8d31e346）。専門側の原本・実装は保持し、以下の還元索引を固定する。
+
+| 担当 | 判定済原問 | 実装接続の候補・固定索引 |
+|---|---:|---|
+| 反復照会のプライバシー | 325 | [観測精密化・費用・因果性／LW-003・005](https://github.com/veygrit-sys/Ethereum-Query-Privacy/blob/9101187db36861f07edb7a155dd05e0662faa88c/reports/06-20261223/ex1000-handoff-20261224.md) |
+| 状態証明圧縮 | 275 | [符号化境界とキャッシュ／LW-001・004・007](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/blob/43c5df83c478cee4908439c1f191f12ebe9003ea/research/ex1000/handoff-20261224.md) |
+| ウォレット復帰 | 325 | [根・版・復帰と費用／LW-002・006・007](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/blob/a3a8eff25676b35c9e085ae767cf94fbb354d61d/research/ex1000/handoff-20261224.md) |
+| 共通理論 | 75 | [一般化・統一・新規性／LW-006・008](https://github.com/veygrit-sys/Ethereum-research/blob/2ab0d59bcb00b7cb42346b4e05bc2abc2184fb30/research/ex1000/handoff-20261224.md) |
+
+各専門の固定コミットとmainの索引blob一致を確認。既存の固定sourcesと入力を維持し、オフライン統合回帰を再実行：984ピン一致、圧縮14、復帰6（模擬検証器）、有理数1356、96パラメータ対。共通側の最終監査でP1の現行原本257blob、P0/P1残0。再生のみで新規標本・新規EX判定は0。sources.json/verification_latest.json/feedback.jsonは元の受入と測定範囲を変更しない。文書索引は上記の固定リンクで別管理。LW-007未完、LW-009限定。実装との同値、人手による新規性評価、外部査読は未確認。P2の新規作成は見送り、一般定理化・理論統一・新規性評価を先に扱う。日英論文は実質的な結論変更が生じた場合のみ改訂する。
+
 ## P1 2026-12-24 08:48 JST 最終監査
 [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/1496d845beb3ad142cd67593ebb9ad49ba611cc8/research/ex1000/progress.tsv) · [累積判定](https://github.com/veygrit-sys/Ethereum-research/blob/1496d845beb3ad142cd67593ebb9ad49ba611cc8/research/ex1000/p1/run-0750.md)
 P0残0、P1残0。P1の550件は証明222・限定223・反証105。全1000件で証明397・限定412・反証191。個別モデルの判定。実装や新規性の保証は含まない。
