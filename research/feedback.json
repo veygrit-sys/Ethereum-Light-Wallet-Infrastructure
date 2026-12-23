@@ -1,10 +1,102 @@
 [
-  {"id":"LW-001","reports":[1,5],"owner":"Ethereum-State-Proof-Compression","status":"bounded_test","evidence":"tests/upstream_codec.py","acceptance":"Retest exact codec on pinned input; independently verify real MPT fixtures and variable RLP lengths before generalizing."},
-  {"id":"LW-002","reports":[2],"owner":"Ethereum-Wallet-Recovery","status":"bounded_test","evidence":"tests/upstream_recovery.mjs","acceptance":"Replace mock oracle with independent MPT verifier and trusted finality fixtures; validate durable storage and crash recovery."},
-  {"id":"LW-003","reports":[6,1,2,5],"owner":"Ethereum-Query-Privacy","status":"model_counterexample","evidence":"integration/model.py","acceptance":"Formalize observation refinement: constant send flags can still yield maximal distinguishability via length; evaluate padding and timing overhead under a declared observer."},
-  {"id":"LW-004","reports":[1,5],"owner":"Ethereum-State-Proof-Compression","status":"open","evidence":"docs/architecture.md#trust-and-correctness","acceptance":"Bridge full binary-prefix bounds to actual MPT structure; prove assumptions or provide counterexamples; compare stored specimens."},
-  {"id":"LW-005","reports":[6,1,2,5],"owner":"Ethereum-Query-Privacy","status":"open","evidence":"docs/architecture.md#integration-gates","acceptance":"Produce Lean interface theorem, exact-model independent cross-check and implementation refinement; not only send-bit equality."},
-  {"id":"LW-006","reports":[4,7],"owner":"Ethereum-research","status":"open","evidence":"docs/architecture.md#integration-gates","acceptance":"Check independence and distribution assumptions; compare joint cost, tail probability and recovery against a calibrated baseline with explicit cover overhead."},
-  {"id":"LW-007","reports":[1,2,5,6,7],"owner":"Ethereum-Wallet-Recovery","status":"open","evidence":"docs/architecture.md#integration-gates","acceptance":"End-to-end trusted snapshot and proof reconstruction including stale, absence and corruption fixtures; separate exact bytes from transport and latency."},
-  {"id":"LW-008","reports":[1,2,4,5,6,7],"owner":"Ethereum-research","status":"open","evidence":"docs/architecture.md#integration-gates","acceptance":"Independent reproducibility, prior-art comparison, mathematical novelty review and publication gates; no novelty claim by integration alone."}
+  {
+    "id": "LW-001",
+    "reports": [
+      1,
+      5
+    ],
+    "owner": "Ethereum-State-Proof-Compression",
+    "status": "bounded_test",
+    "evidence": "tests/upstream_codec.py",
+    "acceptance": "Retest exact codec on pinned input; independently verify real MPT fixtures and variable RLP lengths before generalizing."
+  },
+  {
+    "id": "LW-002",
+    "reports": [
+      2
+    ],
+    "owner": "Ethereum-Wallet-Recovery",
+    "status": "bounded_test",
+    "evidence": "tests/upstream_recovery.mjs",
+    "acceptance": "Replace mock oracle with independent MPT verifier and trusted finality fixtures; validate durable storage and crash recovery."
+  },
+  {
+    "id": "LW-003",
+    "reports": [
+      6,
+      1,
+      2,
+      5
+    ],
+    "owner": "Ethereum-Query-Privacy",
+    "status": "model_counterexample",
+    "evidence": "integration/model.py",
+    "acceptance": "Formalize observation refinement: constant send flags can still yield maximal distinguishability via length; evaluate padding and timing overhead under a declared observer.",
+    "ex01_008": "research/current.md#ex01-008"
+  },
+  {
+    "id": "LW-004",
+    "reports": [
+      1,
+      5
+    ],
+    "owner": "Ethereum-State-Proof-Compression",
+    "status": "open",
+    "evidence": "docs/architecture.md#trust-and-correctness",
+    "acceptance": "Bridge full binary-prefix bounds to actual MPT structure; prove assumptions or provide counterexamples; compare stored specimens."
+  },
+  {
+    "id": "LW-005",
+    "reports": [
+      6,
+      1,
+      2,
+      5
+    ],
+    "owner": "Ethereum-Query-Privacy",
+    "status": "open",
+    "evidence": "docs/architecture.md#integration-gates",
+    "acceptance": "Produce Lean interface theorem, exact-model independent cross-check and implementation refinement; not only send-bit equality.",
+    "ex01_008": "research/current.md#ex01-008"
+  },
+  {
+    "id": "LW-006",
+    "reports": [
+      4,
+      7
+    ],
+    "owner": "Ethereum-research",
+    "status": "open",
+    "evidence": "docs/architecture.md#integration-gates",
+    "acceptance": "Check independence and distribution assumptions; compare joint cost, tail probability and recovery against a calibrated baseline with explicit cover overhead."
+  },
+  {
+    "id": "LW-007",
+    "reports": [
+      1,
+      2,
+      5,
+      6,
+      7
+    ],
+    "owner": "Ethereum-Wallet-Recovery",
+    "status": "open",
+    "evidence": "docs/architecture.md#integration-gates",
+    "acceptance": "End-to-end trusted snapshot and proof reconstruction including stale, absence and corruption fixtures; separate exact bytes from transport and latency."
+  },
+  {
+    "id": "LW-008",
+    "reports": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ],
+    "owner": "Ethereum-research",
+    "status": "open",
+    "evidence": "docs/architecture.md#integration-gates",
+    "acceptance": "Independent reproducibility, prior-art comparison, mathematical novelty review and publication gates; no novelty claim by integration alone."
+  }
 ]

@@ -14,6 +14,12 @@ def check():
     assert LOCK["owner"] == "veygrit-sys"
     entries = LOCK["sources"]
     assert len({x["id"] for x in entries}) == len(entries)
+    # A filesystem snapshot holds one version per path.
+    by_path = {}
+    for item in entries:
+        key = (item["repo"], item["path"])
+        if by_path.setdefault(key, item["blob"]) != item["blob"]:
+            raise ValueError("conflicting snapshot pins: " + item["path"])
     repos = {x["repo"] for x in entries}
     for x in entries:
         assert re.fullmatch(r"[A-Za-z0-9_-]+",x["repo"])
