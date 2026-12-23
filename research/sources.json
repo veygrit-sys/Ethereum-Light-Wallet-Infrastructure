@@ -140,6 +140,20 @@
       "commit": "3e1f93f23599352ec9366acf9f9a6d0a415e7e37",
       "path": "research/ex1000/receipts.json",
       "blob": "e606a337e869f6b5699abd442b0c543f49f1bd2e"
+    },
+    {
+      "id": "ex01_007_readme",
+      "repo": "Ethereum-Query-Privacy",
+      "commit": "1df341e5b680fb63142b645567fad978a63ff931",
+      "path": "reports/06-20261223/ex1000/ex01-007/README.md",
+      "blob": "1030748cbc5975408404bd2230afc14c578ec1d4"
+    },
+    {
+      "id": "ex01_007_result",
+      "repo": "Ethereum-Query-Privacy",
+      "commit": "1df341e5b680fb63142b645567fad978a63ff931",
+      "path": "reports/06-20261223/ex1000/ex01-007/result.json",
+      "blob": "eedcdd5d291e869548a9deece2e22f24e13b8812"
     }
   ]
 }
