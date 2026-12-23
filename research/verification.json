@@ -1,0 +1,20 @@
+{
+  "ledger_items": 8,
+  "model": {
+    "exact_parameter_pairs": 96,
+    "one_slot": {
+      "dummy_padding_bytes": 16,
+      "flag_tv": "0",
+      "matched_size_tv": "0",
+      "unequal_size_tv": "1"
+    },
+    "scope": "finite iid toy traces; no transport guarantee"
+  },
+  "source_pins": 9,
+  "upstream": {
+    "codec_cases": 14,
+    "recovery_cases": 6,
+    "scope": "synthetic fixtures; recovery uses mock verifier",
+    "verified_blobs": 9
+  }
+}

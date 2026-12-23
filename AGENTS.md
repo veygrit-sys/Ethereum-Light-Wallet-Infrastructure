@@ -1,0 +1,3 @@
+# Integration research instructions
+
+Keep the four specialist repositories authoritative. Do not vendor copies of their implementations. Pin inputs and verify Git blob hashes before executing the pinned files. Maintain stable LW IDs and evidence pointers; preserve historical results when refreshing a pin. Each change must identify assumptions, observer, input scope, failures, and tests actually executed. Do not claim mathematical novelty, full formal equivalence or independent audit without separate evidence. Report 6 is P0. Prefer offline/synthetic tests; do not perform real-network tests, external submissions, paid jobs or expose private research without explicit approval. Do not create a second recurring research job. Avoid force pushes or overwriting existing work.

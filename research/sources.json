@@ -1,0 +1,68 @@
+{
+  "owner": "veygrit-sys",
+  "sources": [
+    {
+      "id": "proof",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "ba2b4fb623f810ef200e461c006f3454d7e538e3",
+      "path": "README.md",
+      "blob": "cf85de37e322f310d6a5299e681a06f682b78798"
+    },
+    {
+      "id": "bounds",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "ba2b4fb623f810ef200e461c006f3454d7e538e3",
+      "path": "reports/05-20261223/README.md",
+      "blob": "380db0634733c9c73007731d0f1725004d9b9806"
+    },
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "ba2b4fb623f810ef200e461c006f3454d7e538e3",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+    },
+    {
+      "id": "recovery",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "df42272ecf51e83094aeb5fab8d4936cd00cf4be",
+      "path": "README.md",
+      "blob": "c1645efe178fcd179c8ab3dbccaedfff3fd686ec"
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "df42272ecf51e83094aeb5fab8d4936cd00cf4be",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+    },
+    {
+      "id": "planner",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "df42272ecf51e83094aeb5fab8d4936cd00cf4be",
+      "path": "reports/07-20261223/README.md",
+      "blob": "153f27808159e21447ee290224b3848a5f6055b5"
+    },
+    {
+      "id": "privacy",
+      "repo": "Ethereum-Query-Privacy",
+      "commit": "830ed9075f06608f065d357d46b6f3873511651b",
+      "path": "reports/06-20261223/submission/ProofMap.md",
+      "blob": "ecf9cf1756441895627fcdc9f5c74c2106ef10d1"
+    },
+    {
+      "id": "risk",
+      "repo": "Ethereum-research",
+      "commit": "4155aeedd180d243c229ba3611f5a87ad09478d5",
+      "path": "reports/04-20261223/submission/ProofMap.md",
+      "blob": "32936f9ab8b29dead5842729d83307f19cc26679"
+    },
+    {
+      "id": "routing",
+      "repo": "Ethereum-research",
+      "commit": "4155aeedd180d243c229ba3611f5a87ad09478d5",
+      "path": "ROUTING.md",
+      "blob": "32b325af89209ac801cd3a33c3b3f0d91913256b"
+    }
+  ]
+}
