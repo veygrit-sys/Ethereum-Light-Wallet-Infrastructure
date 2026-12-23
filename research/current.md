@@ -1,4 +1,10 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+## P1 2026-12-24 06:57 JST
+[受領](https://github.com/veygrit-sys/Ethereum-research/blob/008853d078c857e81a5a5fb4c1cc0530049334ae/research/ex1000/p1/receipt-0657.json) · [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/008853d078c857e81a5a5fb4c1cc0530049334ae/research/ex1000/progress.tsv)
+P0残0、P1残525。証明6、限定6、反証3を追加。3合成モデル。実装・独自性未確認。
+[圧縮](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/commit/397161779d605776cc7329e685f3a21482d2c906) 重み4と16/3で切替。先払12なら完了3回で同率。丸め・中断に注意。
+[復帰](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/commit/a750bdc1344300e15a26c761cb223b3332926979) 自由端点・5時点の最小作用5、端点条件変更は別途検査。
+以下は過去の記録。
 ## P1 初回受入 2026-12-24 06:50 JST
 [受領記録](https://github.com/veygrit-sys/Ethereum-research/blob/dd7da29bd90cf278e9dbacb51648ab306ea1e57a/research/ex1000/p1/receipt-0650.json) · [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/dd7da29bd90cf278e9dbacb51648ab306ea1e57a/research/ex1000/progress.tsv)
 P0残0、P1残540。証明5、限定3、反証2。合成2モデル、10個別判定。既存の共通証明を新規定理として加算しない。
