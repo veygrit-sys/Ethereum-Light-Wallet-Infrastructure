@@ -1,4 +1,8 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+## P1 2026-12-24 08:32 JST 続行分
+[台帳](https://github.com/veygrit-sys/Ethereum-research/blob/b992f6651b2795176b3485a08d9a696cd88ae8ff/research/ex1000/progress.tsv) · [累積判定](https://github.com/veygrit-sys/Ethereum-research/blob/b992f6651b2795176b3485a08d9a696cd88ae8ff/research/ex1000/p1/run-0750.md)
+P0残0、P1残165。直前285問に証明10、限定10、反証5を追加。合成モデルのみ。
+[模擬応答](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/commit/e1ca10b36a39a993bc1ffd7daad7032eae907805)。保存版の入力・実装差分なし。[差分一覧](replay-updates/20261224-0750.json)
 ## P1 2026-12-24 08:29 JST 続行分
 [台帳](https://github.com/veygrit-sys/Ethereum-research/blob/096748ebd96205568ba499e093a5887f172e7844/research/ex1000/progress.tsv) · [累積判定](https://github.com/veygrit-sys/Ethereum-research/blob/096748ebd96205568ba499e093a5887f172e7844/research/ex1000/p1/run-0750.md)
 P0残0、P1残190。直前260問に証明10、限定10、反証5を追加。合成モデルのみ。
