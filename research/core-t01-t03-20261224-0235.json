@@ -1,0 +1,77 @@
+{
+  "run_jst": "2026-12-24T02:35:00+09:00",
+  "common_commit": "1ad42f666763b73250e2aac66c962bab6c5a2e75",
+  "specialist_commit": "563081860f6f5cd11ae0b743ab6e698667d8de2a",
+  "scope": "finite synthetic scalar padding and one-packet deadline; no repeated causal/transport implementation or external peer review",
+  "p0_before": 443,
+  "p0_after": 439,
+  "overall_before": 993,
+  "overall_after": 989,
+  "credited": {
+    "proved": [
+      "EX01-014",
+      "EX02-004"
+    ],
+    "bounded": [
+      "EX01-011",
+      "EX02-001"
+    ],
+    "refuted": [],
+    "partial": []
+  },
+  "new_evidence_packages": 1,
+  "regression": {
+    "verified_blobs": 79,
+    "codec_cases": 14,
+    "mock_recovery_cases": 6,
+    "earlier_exact_cases": 1356,
+    "focus56_fixed_adapter_replay": "passed",
+    "specialist_sha256": "8/8 passed",
+    "pinned_lean": "exit 0, exact log match",
+    "pinned_fraction_sat_smt": "exit 0, byte-identical result"
+  },
+  "specialist": {
+    "lean_declarations": 30,
+    "unapproved_axioms": 0,
+    "negative_mutation": "rejected",
+    "scalar_pairs": 18876,
+    "generic_kernels": 190,
+    "deterministic_maps": 5832,
+    "sat": {
+      "sat": 1,
+      "unsat": 2,
+      "checked_lrat_steps": 5
+    },
+    "smt": {
+      "sat": 1,
+      "unsat": 7,
+      "unknown": 0
+    }
+  },
+  "existing_LW_acceptance": "unchanged",
+  "external_novelty": "unverified",
+  "source_blobs": {
+    "common": {
+      "research/ex1000/focus56/register.tsv": "2d749add6dc225aa2ae756d0dd473ae805db5c95",
+      "research/ex1000/aggregation/status.json": "630304a1a702e2af05e7d9c6b30bb310fb15b3e2",
+      "research/ex1000/aggregation/mapping.tsv": "e96825b173f08696783bc7bb2af4c9d1d6920dc7",
+      "research/ex1000/progress.tsv": "9490d3ddca896989ec7b916b470ea88e80c34d76",
+      "research/ex1000/reduction/mapping.tsv": "0463b0af93d65dd1154036c4571e98307ffa9755",
+      "research/ex1000/focus56/status.json": "0b3023156c46421d91c0ce9b112cb357c4318b57",
+      "research/ex1000/reduction/status.json": "9d14137e697f1080bed168d441e3876e4b3e6a7a",
+      "research/ex1000/receipts.json": "28fba680a9457fb4bec90823c34d52c26f3531fe",
+      "research/ex1000/runs/2026-12-24-0235-core.md": "f34baa6bd772b5e144e00aeea2d7f5c859f13a28"
+    },
+    "specialist": {
+      "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/README.md": "f5d2fc2a98b0e2a4b9cac6e964eaecac62e77d58",
+      "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/lean.log": "5c64d4595cbcdbbc16fcb8a4c201060ce9bf515e",
+      "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/negative.log": "1da343c0b7111cb3f517ec8caac263e64642b241",
+      "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/Core.lean": "3085b1614f6ea5197eecb1e6e51236c06e699479",
+      "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/dependency.log": "7a8801b0beb11106ccd07a2f888e5a9391a913cd",
+      "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/result.json": "348c7d9b5e12c2adb896502a0ff7fbab9cf4ac31",
+      "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/gate.json": "55f4919cf99b468e95cb53677977e4a6e62e9d45",
+      "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/verify_core.py": "7acb946ff517fd9a1e987343126efb3ac2957225",
+      "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/SHA256SUMS": "b5b3fcffaf06cf511c7d2491d8b614f46ef43cbf"
+    }
+  }
+}
