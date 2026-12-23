@@ -1,0 +1,37 @@
+{
+  "ex1000": {
+    "overall_remaining": 998,
+    "p0": 450,
+    "p0_remaining": 448,
+    "p0_resolved": 2,
+    "reproduced_rational_cases": 1356,
+    "total": 1000
+  },
+  "ledger_items": 8,
+  "model": {
+    "exact_parameter_pairs": 96,
+    "one_slot": {
+      "dummy_padding_bytes": 16,
+      "flag_tv": "0",
+      "matched_size_tv": "0",
+      "unequal_size_tv": "1"
+    },
+    "scope": "finite iid toy traces; no transport guarantee"
+  },
+  "solver_checks": {
+    "sat_checks": 28,
+    "scope": "finite seed cardinality; fractional 0/16/32B real model; excludes headers and timing; Lean not executed",
+    "smt_queries": {
+      "equality_witness": "sat",
+      "positive_middle_length_at_optimum": "unsat",
+      "strictly_cheaper_counterexample": "unsat"
+    }
+  },
+  "source_pins": 20,
+  "upstream": {
+    "codec_cases": 14,
+    "recovery_cases": 6,
+    "scope": "synthetic fixtures; recovery uses mock verifier",
+    "verified_blobs": 20
+  }
+}
