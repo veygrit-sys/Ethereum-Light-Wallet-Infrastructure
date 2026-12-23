@@ -31,3 +31,8 @@ Run `python3 -B verify.py` for exact-model and ledger checks. For actual special
 ## Current research snapshot — 2026-12-23
 
 See [current snapshot and scope](research/current.md), [latest verification](research/verification_latest.json), and [solver evidence](research/ex_solver_checks.json). EX1000's authoritative queue and progress are kept at [Ethereum-research/research/ex1000](https://github.com/veygrit-sys/Ethereum-research/tree/main/research/ex1000), not duplicated here. The original verification and receipt files remain historical records. To replay the additional independent SAT/SMT checks, add `--solvers` to verify.py (requires SymPy and libz3). Source file hashes are checked before upstream execution. A regular run without explicit source inputs does not claim replay of upstream results.
+
+
+## Executable Lean/SAT/SMT gate
+
+[Offline verification environment](research/verification-env/README.md) pins Lean 4.30.0, Mathlib and eight dependencies. The local audit reproduced 284 Report 6 declarations exactly, plus four compiled bounded-model lemmas and SAT/SMT cross-checks. See [actual results](research/verification-env/environment-result.json) and [fresh reconstruction](research/verification-env/rebuild-result.json). Use it in existing research tasks; the environment is not guaranteed to persist on a new executor.

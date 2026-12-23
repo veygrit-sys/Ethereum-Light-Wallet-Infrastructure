@@ -1,0 +1,59 @@
+{
+  "versions_and_integrity": {
+    "lean": "Lean (version 4.30.0, x86_64-unknown-linux-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+    "cadical": "2.1.2",
+    "z3": "4.13.3.0",
+    "mathlib_tree": "5cf534e419522d7fdc7fb181577b690adc7170b4",
+    "packages": 8,
+    "modules": 965,
+    "artifacts": 3860,
+    "artifact_manifest_sha256": "4df0ec1e02f12058d428ce070e4b282eed102611162e16b110889c8bcbb4a8a4"
+  },
+  "lean": {
+    "status": "passed",
+    "declarations": 4,
+    "axioms": [
+      "'VeyResearch.tv_formula' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'VeyResearch.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'VeyResearch.attaining' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'VeyResearch.strict_middle' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "cadical": {
+    "status": "passed",
+    "queries": 28,
+    "truth_table_crosscheck": true
+  },
+  "smt": {
+    "strictly_cheaper_counterexample": "unsat",
+    "equality_witness": "sat",
+    "positive_middle_length_at_optimum": "unsat"
+  },
+  "sympy_sat": 28,
+  "upstream_lean": {
+    "status": "passed",
+    "commit": "344f07c24b59401c393a043224ad5aa48b5093a0",
+    "verified_source_blobs": 36,
+    "declarations": 284,
+    "transcript_sha256": "750d3a0ecc0844b512309fcf3fe625cdc5a890f6440c47329bc415752be94ea9",
+    "transcript_identical": true,
+    "elapsed_s": 57.139,
+    "scope": "direct verify_real.audit() only; full numerical suite not run"
+  },
+  "elapsed_s": 3.233,
+  "preparation": {
+    "cache_plan_modules": 965,
+    "available_exact_cache_keys": 935,
+    "rebuilt_modules": 30,
+    "mathlib_source_tree_verified": true,
+    "package_versions_verified": 8,
+    "reported_cache_metadata_alternate_revisions_not_used": 96
+  },
+  "offline_reconstruction_test": {
+    "status": "passed",
+    "evidence": "rebuild-result.json",
+    "same_artifact_manifest": true,
+    "cache_archives": 935,
+    "source_modules_rebuilt": 30
+  }
+}
