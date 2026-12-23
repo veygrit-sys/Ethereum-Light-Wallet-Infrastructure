@@ -937,5 +937,98 @@
       "commit": "bd711931c820c68caf63d1a5b852a66e20e53bc5",
       "id": "accept0750j_12"
     }
+  ],
+  "typed_changes": [
+    {
+      "repo": "Ethereum-research",
+      "path": "research/ex1000/progress.tsv",
+      "blob": "d788e2c1c1a23420a146dfd847fe09c0654096ff",
+      "commit": "52b695cd7aa1474b223354ed7c53ed67c3fb5d05",
+      "id": "ex_progress"
+    },
+    {
+      "repo": "Ethereum-research",
+      "path": "research/ex1000/p1/receipt-0750k.json",
+      "blob": "f43f7e5bed9bc8268ac32703d54f34676c94e51e",
+      "commit": "52b695cd7aa1474b223354ed7c53ed67c3fb5d05",
+      "id": "accept0750k_1"
+    },
+    {
+      "repo": "Ethereum-research",
+      "path": "research/ex1000/p1/run-0750.md",
+      "blob": "40a282c3da8b71cecbe2bf3e7907af76dfa1e695",
+      "commit": "52b695cd7aa1474b223354ed7c53ed67c3fb5d05",
+      "id": "accept0750_4"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/Dual.lean",
+      "blob": "6208734333c4d55a54d7e2aa35f3d2f2dea342b3",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_3"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/Pair.lean",
+      "blob": "3ccdf69eeef3d1057ad9c294233016610abc3d3e",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_4"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/README.md",
+      "blob": "6f49c069df8de048d3042dc465f835f4aa19e6b1",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_5"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/Scheme.lean",
+      "blob": "7c54dea56e371155426a888c74dc110ed66770a6",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_6"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/Typed.lean",
+      "blob": "edeed7f123c84d337bc309982e3e213860f55d5c",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_7"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/Width.lean",
+      "blob": "dd6d9ce1e700e5aa89e2409ac7f54200341fee61",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_8"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/check.py",
+      "blob": "1a8c882b96243e8a49faded9a574a3f4bd74b8ee",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_9"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/dualFalse.cnf",
+      "blob": "f506253fa2d4413868658022613f171a941dd2df",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_10"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/dualTrue.cnf",
+      "blob": "3dfdd0090c17013e23af410ebf3ab45ec268e224",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_11"
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/p1-20261224-0750k/results.log",
+      "blob": "190f758bb46960675a4a48134d73becc064f7681",
+      "commit": "3e475ad304b142a395422561da7ecc0190593cb5",
+      "id": "accept0750k_12"
+    }
   ]
 }
