@@ -5,29 +5,7 @@
     "p0_remaining": 445,
     "p0_resolved": 5,
     "reproduced_rational_cases": 1356,
-    "total": 1000,
-    "common_ledger_commit": "baea0829cb108385cf161a6b50620d14d9344c69",
-    "ex01_007": {
-      "status": "proved",
-      "specialist_commit": "1df341e5b680fb63142b645567fad978a63ff931",
-      "model": "uniform four-state, two-slot 0/32/64-byte mandatory-service kernel",
-      "leakage": "maximum pairwise conditional TV",
-      "frontier_expected_body_bytes": "64 - 32*epsilon",
-      "lean_declarations": 3,
-      "smt_symbolic_unsat": 2,
-      "smt_attainment_sat": 10,
-      "sat": "not applicable to continuous randomized polytope"
-    },
-    "ex01_008": {
-      "status": "refuted",
-      "specialist_commit": "61b669df942e223ebf1ff0c6d147b7917bd58443",
-      "scope": "two equiprobable seeds, conditional length laws",
-      "kernels": 198450,
-      "separating_random": 321,
-      "lean_scoped": 4,
-      "cnf": 3,
-      "restricted_support_smt": 4
-    }
+    "total": 1000
   },
   "ledger_items": 8,
   "model": {
@@ -49,11 +27,11 @@
       "strictly_cheaper_counterexample": "unsat"
     }
   },
-  "source_pins": 25,
+  "source_pins": 37,
   "upstream": {
     "codec_cases": 14,
     "recovery_cases": 6,
     "scope": "synthetic fixtures; recovery uses mock verifier",
-    "verified_blobs": 25
+    "verified_blobs": 37
   }
 }
