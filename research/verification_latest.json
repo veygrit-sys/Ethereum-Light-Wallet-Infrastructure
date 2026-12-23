@@ -1,9 +1,9 @@
 {
   "ex1000": {
-    "overall_remaining": 790,
+    "overall_remaining": 751,
     "p0": 450,
-    "p0_remaining": 240,
-    "p0_resolved": 210,
+    "p0_remaining": 201,
+    "p0_resolved": 249,
     "reproduced_rational_cases": 1356,
     "total": 1000
   },
@@ -27,11 +27,11 @@
       "strictly_cheaper_counterexample": "unsat"
     }
   },
-  "source_pins": 308,
+  "source_pins": 355,
   "upstream": {
     "codec_cases": 14,
     "recovery_cases": 6,
     "scope": "synthetic fixtures; recovery uses mock verifier",
-    "verified_blobs": 308
+    "verified_blobs": 355
   }
 }

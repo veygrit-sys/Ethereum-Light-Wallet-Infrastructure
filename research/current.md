@@ -1,5 +1,13 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 反復照会のプライバシー　03:50枠の終了時点（04:46 JST）
+[研究履歴・固定証拠](https://github.com/veygrit-sys/Ethereum-research/blob/cc407766d4d8ad36f76691b251b6842b4911a36a/research/ex1000/runs/2026-12-24-0350.md) · [中核別残数](https://github.com/veygrit-sys/Ethereum-research/blob/cc407766d4d8ad36f76691b251b6842b4911a36a/research/ex1000/aggregation/status.json) · [文献対応](https://github.com/veygrit-sys/Ethereum-research/blob/cc407766d4d8ad36f76691b251b6842b4911a36a/research/ex1000/prior450/mapping.tsv) · [統合回帰](verification_latest.json)
+
+最新の正本は原問450中249受入、未完201（未処理200、EX08-014部分1）。全体残751。今回197着手、196受入（証明66・有限94・反証36）。新しい独立定理や論文数として扱わない。直近の[情報幾何](https://github.com/veygrit-sys/Ethereum-Query-Privacy/commit/53dd507efbf734d2140c154f1cdda9b309f2e98e)と[非Markov更新](https://github.com/veygrit-sys/Ethereum-Query-Privacy/commit/bbfa755e806f915b1dccf0779f526975f2702cfe)はSHA256、Lean、独立計算、SAT/SMTをそれぞれ7.622・7.146秒で再生。全13パッケージの採用版は公理監査119宣言。negative.logとbadpack.logは意図して棄却した試験で、probe.logは未構築対数モジュール。各結果の適用範囲は専門側参照。
+
+統合verify.pyは1.331秒、355ピン全件、圧縮14・復帰6・有理計算1356。旧一枠のsolver_checksは今回の追加検証に含めない。focus56の固定pareto.py再生も成功。三つの対応表と台帳の全450状態一致、同一路径の混在0。外部査読・実装・優先権は未確認。以下は以前の記録。
+
+
 Latest main commits observed before this integration refresh are pinned in [sources.json](sources.json). The previous snapshot is preserved in Git history.
 
 | Report | Source evidence and bounds |
