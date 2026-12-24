@@ -16,4 +16,4 @@
 
 既知性は関連。[Birrell・Nelson 1984 §3.2](https://pages.cs.wisc.edu/~remzi/Classes/736/Papers/birrell-rpc.pdf#page=7)は呼出識別子によるサーバ側の重複抑止を扱う。ここでは同一プロセスの表示確定を扱い、命題間の双方向写像は未確認。
 
-再現は `node check.mjs /path/to/bnb-integration/sdk.ts`、`python3 bench.py`、`python3 solvers.py`、`lean Seen.lean`。SDKのblobを照合してから模擬応答を注入する。共通固定ゲートは環境記述の欠落で保留。
+再現は `node check.mjs /path/to/bnb-integration/sdk.ts`、`python3 bench.py`、`python3 solvers.py --cadical /path/to/cadical --z3-library /path/to/libz3.so.4`、`lean Seen.lean`。SDKのblobを照合してから模擬応答を注入する。共通固定ゲートは環境記述の欠落で保留。
