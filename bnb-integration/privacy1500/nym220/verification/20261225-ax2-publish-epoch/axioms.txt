@@ -1,0 +1,4 @@
+'CompletionGate.current_open' depends on axioms: [propext]
+'CompletionGate.closed' depends on axioms: [propext]
+'CompletionGate.stale' depends on axioms: [propext, Quot.sound]
+'CompletionGate.cannot_reopen_old' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,38 @@
+{
+  "sdk_blob": "c2aee63ddc464de78a5e39174786fc9477da7b46",
+  "mock_only": true,
+  "perOrder": {
+    "open_only": {
+      "PSR": {
+        "count": 12,
+        "displayed": 12
+      },
+      "SPR": {
+        "count": 12,
+        "displayed": 0
+      },
+      "SRP": {
+        "count": 12,
+        "displayed": 12
+      }
+    },
+    "generation": {
+      "PSR": {
+        "count": 12,
+        "displayed": 12
+      },
+      "SPR": {
+        "count": 12,
+        "displayed": 0
+      },
+      "SRP": {
+        "count": 12,
+        "displayed": 0
+      }
+    }
+  },
+  "freshAfterReopen": {
+    "open_only": 12,
+    "generation": 12
+  }
+}
