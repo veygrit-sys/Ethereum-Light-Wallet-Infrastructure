@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX22-015",
+  "specialist": {
+    "sha": "55efc4bc7cebc1c31122b8b447f03430d21c774d",
+    "main": "55efc4bc7cebc1c31122b8b447f03430d21c774d",
+    "files": {
+      "research/ex1000/unification-72/README.md": "3cd369495b12a7182732e3de455e8d620cd12d7f",
+      "research/ex1000/unification-72/Interval.lean": "163159aab9abc4ca93c3fcaa02c3bf754bf32dd1",
+      "research/ex1000/unification-72/Interval.log": "ed5d1f2433a8e686b0a327176d86d4694b75d27e",
+      "research/ex1000/unification-72/audit.py": "9321fc4cdd9548cfe4ebe9836a5183aa5a7fffd4",
+      "research/ex1000/unification-72/audit.log": "36b411b224d2762fa2a2d933481d31e4588ecec9",
+      "research/ex1000/unification-72/interval_check.py": "b29f6d415e844d0c43f639d1af7b4e29f292a9a1",
+      "research/ex1000/unification-72/result.json": "ee44f9b4e5c6ab97d0ad69f10478b2b9a191fb9a",
+      "research/ex1000/unification-72/bench-exact.json": "de0c87321303cf4e228f9dc840978053b0c62c5b",
+      "research/ex1000/unification-72/bench-grid.json": "2c929c9eeb3e43c9d7a37afaec2d732c50352490"
+    }
+  },
+  "previous_common": "5b3b320ac34e612e7b34ae9a78f375da355dfd68",
+  "previous_integration": "d15a44f06fd9edb42f9613516bd21736cf71a95d",
+  "classification": "conditional extension beyond exact lattice",
+  "ledger": {
+    "questions": 1000,
+    "unique": 1000,
+    "models": 200,
+    "counts": {
+      "bounded": 412,
+      "proved": 397,
+      "refuted": 191
+    },
+    "split": {
+      "P0": 450,
+      "P1": 550
+    },
+    "pending": {
+      "P0": 0,
+      "P1": 0
+    },
+    "coverage": 412,
+    "coverageUnique": 412,
+    "exactCoverage": true,
+    "coverageKinds": {
+      "known_corollary": 191,
+      "conditional": 190,
+      "previous": 29,
+      "measurement": 2
+    },
+    "blobs": [
+      "a6f9c14128ecd68452c5d38638576cd6f3288826",
+      "0d259f25f45fd465492593322e9f047cd047745b",
+      "08c3925236980f5d0e40eacee6bab422ea8a2b22",
+      "1a26e4b327da576dc9226c0449f79b0ffd423600",
+      "783c6950e9ab7bf1c07977371da9f34aa83087bc",
+      "3e2cc5bb4b0c308f096f085397de95d86ab572af",
+      "d70b6f83f47304a9aac57eba38c0e777293bb329"
+    ]
+  },
+  "evidence": {
+    "lean": 15,
+    "critical_path_events": 253980,
+    "rational_lifts": 225,
+    "cnf": {
+      "sat": 6,
+      "unsat": 6
+    },
+    "smt": {
+      "sat": 54,
+      "unsat": 54
+    },
+    "fixed_replay": true
+  },
+  "limits": [
+    "general measurable product lift is a hand proof",
+    "success mass on the deadline can prevent convergence of sure-success probability",
+    "synthetic timings versus two-sided guarantee with residual gap"
+  ],
+  "novelty": "related primary papers; exact equivalence unresolved",
+  "next": "audit uncertain-calibration complement rate with endpoint TV comparisons",
+  "common": {
+    "sha": "23eac7bb45e9d571045a879d235ce04d58f1a928",
+    "main": "23eac7bb45e9d571045a879d235ce04d58f1a928",
+    "files": {
+      "research/ex1000/unification/72-receipt/README.md": "a90e45b5ab3870fb98f88e603395a39f570639e3",
+      "research/ex1000/unification/72-receipt/receipt.json": "90279874f04242a6606f91d084528b82b654628e"
+    }
+  },
+  "pins": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "verified": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "verified": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "verified": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "regression": {
+    "path": "integration/ex_checks.py",
+    "blob": "17f4f6e1902e8a3629eb62c210e1de8adb7bb685",
+    "sat_checks": 28,
+    "smt_queries": 3
+  }
+}
