@@ -1,5 +1,11 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　EX22-015　有限時間値の単一成功経路
+
+各工程で成功値を一つ指定する任意の有限アルファベットに閉形式を拡張。詳細隣接分布を保存する達成構成をLeanで検証。成功値が複数の例では二値集約が上限を0から1/2に広げる。合成の性能比較を収録。
+
+[共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/d0ce975a07552f69b66cd6801d935ac037c0af2e/research/ex1000/unification/88-receipt) [統合記録](replay-updates/20261224-unification-88/README.md)。
+
 ## 2026-12-24 JST　EX22-015　隣接分布を固定した全工程成功率
 
 二値工程時間・期限0の全成功確率を任意有限長で厳密に特徴づけ、全履歴への持ち上げを形式化。合成96工程で既存フローと閉形式が [161/200,899/1000] に一致。正の期限と実運用の性能は未評価。
