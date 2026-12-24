@@ -1,0 +1,314 @@
+[
+ {
+  "chain": "bsc",
+  "i": 0,
+  "direct": {
+   "seen": 2,
+   "bytes": 201,
+   "done": true
+  },
+  "naive": {
+   "seen": 6,
+   "bytes": 600,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 498,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "chain": "bsc",
+  "i": 1,
+  "direct": {
+   "seen": 2,
+   "bytes": 388,
+   "done": true
+  },
+  "naive": {
+   "seen": 6,
+   "bytes": 787,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 685,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "chain": "bsc",
+  "i": 2,
+  "direct": {
+   "seen": 5,
+   "bytes": 924,
+   "done": true
+  },
+  "naive": {
+   "seen": 5,
+   "bytes": 924,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 924,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "chain": "bsc-testnet",
+  "i": 0,
+  "direct": {
+   "seen": 2,
+   "bytes": 201,
+   "done": true
+  },
+  "naive": {
+   "seen": 6,
+   "bytes": 600,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 498,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "chain": "bsc-testnet",
+  "i": 1,
+  "direct": {
+   "seen": 2,
+   "bytes": 388,
+   "done": true
+  },
+  "naive": {
+   "seen": 6,
+   "bytes": 787,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 685,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "chain": "bsc-testnet",
+  "i": 2,
+  "direct": {
+   "seen": 5,
+   "bytes": 924,
+   "done": true
+  },
+  "naive": {
+   "seen": 5,
+   "bytes": 924,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 924,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "chain": "opbnb",
+  "i": 0,
+  "direct": {
+   "seen": 2,
+   "bytes": 201,
+   "done": true
+  },
+  "naive": {
+   "seen": 6,
+   "bytes": 600,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 498,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "chain": "opbnb",
+  "i": 1,
+  "direct": {
+   "seen": 2,
+   "bytes": 388,
+   "done": true
+  },
+  "naive": {
+   "seen": 6,
+   "bytes": 787,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 685,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "chain": "opbnb",
+  "i": 2,
+  "direct": {
+   "seen": 5,
+   "bytes": 924,
+   "done": true
+  },
+  "naive": {
+   "seen": 5,
+   "bytes": 924,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 924,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "chain": "opbnb-testnet",
+  "i": 0,
+  "direct": {
+   "seen": 2,
+   "bytes": 203,
+   "done": true
+  },
+  "naive": {
+   "seen": 6,
+   "bytes": 608,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 506,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "chain": "opbnb-testnet",
+  "i": 1,
+  "direct": {
+   "seen": 2,
+   "bytes": 390,
+   "done": true
+  },
+  "naive": {
+   "seen": 6,
+   "bytes": 795,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 693,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "chain": "opbnb-testnet",
+  "i": 2,
+  "direct": {
+   "seen": 5,
+   "bytes": 928,
+   "done": true
+  },
+  "naive": {
+   "seen": 5,
+   "bytes": 928,
+   "done": true
+  },
+  "exact": {
+   "seen": 5,
+   "bytes": 928,
+   "done": true
+  },
+  "cuts": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+]
