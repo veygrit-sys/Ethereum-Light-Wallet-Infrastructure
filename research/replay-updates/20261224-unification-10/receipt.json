@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-24 JST",
+  "slot": "10:50",
+  "previous": "73b09383a15108ff65a2780530c450265d9d2621",
+  "heads": {
+    "veygrit-sys/Ethereum-Light-Wallet-Infrastructure": "73b09383a15108ff65a2780530c450265d9d2621",
+    "veygrit-sys/Ethereum-Wallet-Recovery": "3a79fb6ec69c6ddf12f4e36fa268d47c75e2ac25",
+    "veygrit-sys/Ethereum-State-Proof-Compression": "5a6657407e84ea4726d8051c318207463a494fae",
+    "veygrit-sys/Ethereum-Query-Privacy": "5e1a0563838c25af2324c6f7d33b8380cbf0ea7c",
+    "veygrit-sys/Ethereum-research": "d7a1d97b3d10aa541be3cc1d12c31d626c7415bb"
+  },
+  "pins": [
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/10/Mean.lean",
+      "ref": "d7a1d97b3d10aa541be3cc1d12c31d626c7415bb",
+      "fixed": "509d702494aff8e25f0e28000fc78e45e65c81f8",
+      "main": "509d702494aff8e25f0e28000fc78e45e65c81f8",
+      "local": "509d702494aff8e25f0e28000fc78e45e65c81f8",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/10/lean.log",
+      "ref": "d7a1d97b3d10aa541be3cc1d12c31d626c7415bb",
+      "fixed": "245c03b7a1d550d57790159ed873094f8fbdd619",
+      "main": "245c03b7a1d550d57790159ed873094f8fbdd619",
+      "local": "245c03b7a1d550d57790159ed873094f8fbdd619",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/10/README.md",
+      "ref": "d7a1d97b3d10aa541be3cc1d12c31d626c7415bb",
+      "fixed": "86e83be272fbf4bbd587a5236e7c6f4da9d2057c",
+      "main": "86e83be272fbf4bbd587a5236e7c6f4da9d2057c",
+      "local": "86e83be272fbf4bbd587a5236e7c6f4da9d2057c",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/unification-10/mean.py",
+      "ref": "3a79fb6ec69c6ddf12f4e36fa268d47c75e2ac25",
+      "fixed": "80ee9d00374aa3304fe1829f0a148b7bd3ac5bba",
+      "main": "80ee9d00374aa3304fe1829f0a148b7bd3ac5bba",
+      "local": "80ee9d00374aa3304fe1829f0a148b7bd3ac5bba",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/unification-10/results.json",
+      "ref": "3a79fb6ec69c6ddf12f4e36fa268d47c75e2ac25",
+      "fixed": "b29f1f7fe7aa4e5f1719db716583623a0cc923ed",
+      "main": "b29f1f7fe7aa4e5f1719db716583623a0cc923ed",
+      "local": "b29f1f7fe7aa4e5f1719db716583623a0cc923ed",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Wallet-Recovery",
+      "path": "research/ex1000/unification-10/README.md",
+      "ref": "3a79fb6ec69c6ddf12f4e36fa268d47c75e2ac25",
+      "fixed": "7fc2490d87bfbcdb5712eb26a26bf67a0f0f47c2",
+      "main": "7fc2490d87bfbcdb5712eb26a26bf67a0f0f47c2",
+      "local": "7fc2490d87bfbcdb5712eb26a26bf67a0f0f47c2",
+      "match": true
+    }
+  ],
+  "source_ledger_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "original_counts": {
+    "proved": 397,
+    "bounded": 412,
+    "refuted": 191
+  },
+  "original_changes": 0,
+  "remaining_generalization_or_mapping": 389,
+  "baseline": [
+    {
+      "path": "wallet/recovery.mjs",
+      "sha": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "matched": true
+    }
+  ],
+  "baseline_change": "none; other baseline source heads unchanged from 09; synthetic checker adds only",
+  "new_research": {
+    "id": "EX22-011",
+    "classification": "verified original baseline bridge; known linearity",
+    "lean": {
+      "declarations": 7,
+      "elapsed_s": 1.504,
+      "scope": "finite weighted expectation, permutation and original empty result"
+    },
+    "exact": {
+      "finite_joint_cases": 96,
+      "permutation_checks": 13968
+    },
+    "sat": {
+      "sat": 6,
+      "unsat": 4
+    },
+    "smt": {
+      "sat": 6,
+      "unsat": 4
+    }
+  },
+  "total_slot_new": {
+    "lean": 82,
+    "sat": {
+      "total": 140,
+      "sat": 75,
+      "unsat": 65
+    },
+    "smt": {
+      "total": 50,
+      "sat": 22,
+      "unsat": 28
+    }
+  },
+  "paper": "paper baseline unchanged; no reissue",
+  "next": "remaining same-model IDs; distinct original acceptance condition"
+}
