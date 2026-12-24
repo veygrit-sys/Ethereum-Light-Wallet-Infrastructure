@@ -1,0 +1,4 @@
+'Ax2Stored.durableFirst' does not depend on any axioms
+'Ax2Stored.repeatIff' depends on axioms: [propext]
+'Ax2Stored.conflictIff' depends on axioms: [propext]
+'Ax2Stored.unchangedOnReplay' does not depend on any axioms
