@@ -1,0 +1,35 @@
+{
+  "versions_and_integrity": {
+    "lean": "Lean (version 4.30.0, x86_64-unknown-linux-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+    "cadical": "2.1.2",
+    "z3": "4.13.3.0",
+    "mathlib_tree": "5cf534e419522d7fdc7fb181577b690adc7170b4",
+    "packages": 8,
+    "modules": 965,
+    "artifacts": 3860,
+    "artifact_manifest_sha256": "4df0ec1e02f12058d428ce070e4b282eed102611162e16b110889c8bcbb4a8a4"
+  },
+  "lean": {
+    "status": "passed",
+    "declarations": 4,
+    "axioms": [
+      "'VeyResearch.tv_formula' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'VeyResearch.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'VeyResearch.attaining' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'VeyResearch.strict_middle' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "cadical": {
+    "status": "passed",
+    "queries": 28,
+    "truth_table_crosscheck": true
+  },
+  "smt": {
+    "strictly_cheaper_counterexample": "unsat",
+    "equality_witness": "sat",
+    "positive_middle_length_at_optimum": "unsat"
+  },
+  "sympy_sat": 28,
+  "upstream_lean": "not_requested",
+  "elapsed_s": 3.298
+}

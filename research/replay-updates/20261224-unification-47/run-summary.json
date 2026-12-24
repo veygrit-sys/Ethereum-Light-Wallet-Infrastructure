@@ -1,0 +1,113 @@
+{
+  "classifications": {
+    "conditional": 82,
+    "known_corollary": 80
+  },
+  "date": "2026-12-24 JST",
+  "mapped": 393,
+  "new_unique": 162,
+  "next_id": "EX39-005",
+  "previous_mapped": 231,
+  "remaining": 19,
+  "remaining_by_priority": {
+    "P0": 10,
+    "P1": 9
+  },
+  "rounds": [
+    {
+      "new": 4,
+      "remaining": 177,
+      "stage": 30
+    },
+    {
+      "new": 8,
+      "remaining": 169,
+      "stage": 31
+    },
+    {
+      "new": 10,
+      "remaining": 159,
+      "stage": 32
+    },
+    {
+      "new": 10,
+      "remaining": 149,
+      "stage": 33
+    },
+    {
+      "new": 10,
+      "remaining": 139,
+      "stage": 34
+    },
+    {
+      "new": 10,
+      "remaining": 129,
+      "stage": 35
+    },
+    {
+      "new": 10,
+      "remaining": 119,
+      "stage": 36
+    },
+    {
+      "new": 10,
+      "remaining": 109,
+      "stage": 37
+    },
+    {
+      "new": 10,
+      "remaining": 99,
+      "stage": 38
+    },
+    {
+      "new": 8,
+      "remaining": 91,
+      "stage": 39
+    },
+    {
+      "new": 10,
+      "remaining": 81,
+      "stage": 40
+    },
+    {
+      "new": 10,
+      "remaining": 71,
+      "stage": 41
+    },
+    {
+      "new": 8,
+      "remaining": 63,
+      "stage": 42
+    },
+    {
+      "new": 8,
+      "remaining": 55,
+      "stage": 43
+    },
+    {
+      "new": 8,
+      "remaining": 47,
+      "stage": 44
+    },
+    {
+      "new": 10,
+      "remaining": 37,
+      "stage": 45
+    },
+    {
+      "new": 10,
+      "remaining": 27,
+      "stage": 46
+    },
+    {
+      "new": 8,
+      "remaining": 19,
+      "stage": 47
+    }
+  ],
+  "verification_counts": {
+    "lean": 118,
+    "sat": 42,
+    "smt": 83
+  }
+}
