@@ -1,0 +1,3 @@
+{"all_bounded": 412, "by_priority": {"P0": 58, "P1": 119}, "mapped": 235, "new": 4, "new_by_proof": {"conditional": 2, "known_corollary": 2}, "new_by_role": {"baseline": 2, "reproduce": 2}, "next": "EX22-001", "previous_mapped": 231, "remaining": 177, "remaining_models": 90}
+solvers {'unsat': 2, 'sat': 2} 2 SAT certificates
+passed 20 new blobs 6 original blobs 4 new ID links

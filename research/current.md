@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　共有費用と同時成功率
+
+4件を個別照合。限定412件中235件、残177件。単一開設費の閾値、供給の同時故障に対する容量境界を検証。 [統合記録](replay-updates/20261224-unification-30/README.md)。
+
 ## 2026-12-24 JST　二費用配分の弦境界
 
 2件の個別対応を受領。限定412件中231件、残181件。統一研究19〜29の合計136件。[統合記録](replay-updates/20261224-unification-29/README.md)。
