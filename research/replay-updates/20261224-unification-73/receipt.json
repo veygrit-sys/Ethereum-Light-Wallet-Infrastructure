@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX17-020",
+  "specialist": {
+    "sha": "13a3c97ce8a232afd197a2dc3b2eb9f1cdcfd53f",
+    "main": "13a3c97ce8a232afd197a2dc3b2eb9f1cdcfd53f",
+    "files": {
+      "reports/06-20261223/ex1000/unification-73/README.md": "ef78cf10c1d8b9b656ea23326753c3cbf365f7bf",
+      "reports/06-20261223/ex1000/unification-73/Robust.lean": "c051bb6f3ec50adfc5dcb2fde16a26c3403a9098",
+      "reports/06-20261223/ex1000/unification-73/Robust.log": "4b8c89060ce884919ce1142d68499925b486db3a",
+      "reports/06-20261223/ex1000/unification-73/audit.py": "d31f78d6b95866a5bd9086539427af8b250bd10e",
+      "reports/06-20261223/ex1000/unification-73/audit.log": "2fd103c53cf4196f54491dc71e726ad8d468b519",
+      "reports/06-20261223/ex1000/unification-73/robust_check.py": "ed42f66c339571a7be9f0d79ceb216a96a3d3c40",
+      "reports/06-20261223/ex1000/unification-73/result.json": "a87573b30bd3e1b0809d055bffea82c6805278e7",
+      "reports/06-20261223/ex1000/unification-73/bench-scan.json": "11df209bc382a1b3e2e49b244f35c6620047bac8",
+      "reports/06-20261223/ex1000/unification-73/bench-binary.json": "f5e01ef3f640d689daff5305b80e81a6c3ae64dd"
+    }
+  },
+  "previous_common": "23eac7bb45e9d571045a879d235ce04d58f1a928",
+  "previous_integration": "73d8b48187dbe6d4b9406a64ab581ac4e5b50ecb",
+  "classification": "robust extension for independent binary traffic",
+  "ledger": {
+    "questions": 1000,
+    "unique": 1000,
+    "models": 200,
+    "counts": {
+      "bounded": 412,
+      "proved": 397,
+      "refuted": 191
+    },
+    "split": {
+      "P0": 450,
+      "P1": 550
+    },
+    "pending": {
+      "P0": 0,
+      "P1": 0
+    },
+    "coverage": 412,
+    "coverageUnique": 412,
+    "exactCoverage": true,
+    "coverageKinds": {
+      "known_corollary": 191,
+      "conditional": 190,
+      "previous": 29,
+      "measurement": 2
+    },
+    "blobs": [
+      "a6f9c14128ecd68452c5d38638576cd6f3288826",
+      "0d259f25f45fd465492593322e9f047cd047745b",
+      "08c3925236980f5d0e40eacee6bab422ea8a2b22",
+      "1a26e4b327da576dc9226c0449f79b0ffd423600",
+      "783c6950e9ab7bf1c07977371da9f34aa83087bc",
+      "3e2cc5bb4b0c308f096f085397de95d86ab572af",
+      "d70b6f83f47304a9aac57eba38c0e777293bb329"
+    ]
+  },
+  "evidence": {
+    "lean": 17,
+    "pinned_dependencies": 37,
+    "menus": 486,
+    "targets": 25589,
+    "midpoint_disagreements": 72,
+    "cnf": {
+      "sat": 8,
+      "unsat": 8
+    },
+    "smt": {
+      "sat": 2,
+      "unsat": 2
+    },
+    "fixed_replay": true
+  },
+  "limits": [
+    "fixed high rate in a known interval",
+    "binary observer, independent requests and cover randomization",
+    "synthetic evaluator timing only"
+  ],
+  "novelty": "application of known TV contraction and continuity; novelty unconfirmed",
+  "next": "inspect finite-bit tolerance intervals in EX35-020",
+  "common_at_save": "bd3e02aa37a8d79182b27ea34fa704da37873abb",
+  "concurrent_changes": "The RPC 3.8 comparison fixes a pair of rates/candidates; this receipt treats a single cover rule with an uncertain high rate and a finite interval. Existing RPC commits retained.",
+  "common": {
+    "sha": "15aeee0903659c44f35fee70191f16af45b786c3",
+    "main": "15aeee0903659c44f35fee70191f16af45b786c3",
+    "files": {
+      "research/ex1000/unification/73-receipt/README.md": "ad68c7f4daf23ae10ec49db85d51720bd59d899a",
+      "research/ex1000/unification/73-receipt/receipt.json": "ee4df5de759bcdbb90bca829f39f88f16ef6db03"
+    }
+  },
+  "pins": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "verified": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "verified": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "verified": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "regression": {
+    "path": "integration/ex_checks.py",
+    "blob": "17f4f6e1902e8a3629eb62c210e1de8adb7bb685",
+    "sat_checks": 28,
+    "smt_queries": 3
+  }
+}
