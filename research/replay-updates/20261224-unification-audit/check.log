@@ -1,0 +1,7 @@
+passed 21 new Git blobs, 3 baseline pins, 1000 originals, 200 models, 412 bounded IDs
+{"bounded_matches": 412, "final_mapping_classes": {"conditional": 190, "known_corollary": 191, "measurement": 2, "previous": 29}, "focus_classes": {"conditional": 16, "measurement+separate": 1}, "focus_ids": ["EX04-003", "EX05-003", "EX05-007", "EX08-002", "EX08-012", "EX08-022", "EX09-013", "EX17-017", "EX19-008", "EX20-018", "EX21-003", "EX21-013", "EX22-013", "EX30-022", "EX33-002", "EX34-013", "EX35-017"], "models": 200, "original_ids": 1000, "original_states": {"bounded": 412, "proved": 397, "refuted": 191}, "progress_history_rows": 1004, "roles": {"baseline": 195, "counterexample": 9, "optimization": 8, "reproduce": 200}, "transitions_by_round": [[19, 16], [20, 10], [21, 18], [22, 20], [23, 20], [24, 16], [25, 8], [26, 10], [27, 8], [28, 8], [29, 2], [30, 4], [31, 8], [32, 10], [33, 10], [34, 10], [35, 10], [36, 10], [37, 10], [38, 10], [39, 8], [40, 10], [41, 10], [42, 8], [43, 8], [44, 8], [45, 10], [46, 10], [47, 8], [48, 9], [49, 10]], "unique_transitions_19_to_49": 317, "unmapped": 0}
+Importance declarations 10 negative rejected
+EX33-002 exact and SMT result matched
+GeneralDelay declarations 8 negative rejected
+WarmDelay declarations 7 negative rejected
+EX39-015 exact result matched

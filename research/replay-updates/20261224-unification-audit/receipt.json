@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-24 JST",
+  "prior_integration": "0a081c331d50ae39b1dd644a864149235cc7648c",
+  "prior_integration_receipt_blob": "5808f52c233caf4b49a29b6b8f2bbc9217d18e7f",
+  "research_main": "1bb1fcc0802a1eb14ae598b74007208e4a8b8771",
+  "original_progress": {
+    "path": "research/ex1000/progress.tsv",
+    "blob": "d70b6f83f47304a9aac57eba38c0e777293bb329"
+  },
+  "final_coverage": {
+    "commit": "7067b3e2b89d2f99d3dbfa296fdfc3a50895bd38",
+    "path": "research/ex1000/unification/49/coverage.tsv",
+    "blob": "3e2cc5bb4b0c308f096f085397de95d86ab572af"
+  },
+  "sources": [
+    {
+      "sha": "94fdb00dafe6130f691d0bf12a17f45c272d94cb",
+      "files": [
+        {
+          "path": "research/ex1000/unification/50/Importance.lean",
+          "blob": "98706c5e0b28edd4f4ad3f6603ffeb8d2e24b3ac"
+        },
+        {
+          "path": "research/ex1000/unification/50/Importance.log",
+          "blob": "ea4d73a0642d2455afbd2aa2672c8290c1157882"
+        },
+        {
+          "path": "research/ex1000/unification/50/README.md",
+          "blob": "7eff963b92c686cfd663f9934763f27834bedc92"
+        },
+        {
+          "path": "research/ex1000/unification/50/audit.log",
+          "blob": "d49ecabe09f66304d9e4dec1e0bcbf5331a22392"
+        },
+        {
+          "path": "research/ex1000/unification/50/audit.py",
+          "blob": "a08fbd342eb2ef2cc09f4f2ccbc2fb2ada075e8e"
+        },
+        {
+          "path": "research/ex1000/unification/50/check.py",
+          "blob": "b09f4b040f4c34d8d1844ea39886b4ac0f01465a"
+        },
+        {
+          "path": "research/ex1000/unification/50/result.json",
+          "blob": "10f0f77c69496ce4a88555dfa57139be46a354aa"
+        }
+      ],
+      "local": "r50"
+    },
+    {
+      "sha": "dedd8d290a06b18248acc751b6a2fedd7be4db26",
+      "files": [
+        {
+          "path": "research/ex1000/unification/51/GeneralDelay.lean",
+          "blob": "950687819a08c6ced0b0c4471655fa555a39fd18"
+        },
+        {
+          "path": "research/ex1000/unification/51/GeneralDelay.log",
+          "blob": "42c78bfda26c073421b953dfb587f16dbe83a225"
+        },
+        {
+          "path": "research/ex1000/unification/51/README.md",
+          "blob": "227a6e8920ed2d3f7c943f0b5335a5405fb7f13b"
+        },
+        {
+          "path": "research/ex1000/unification/51/WarmDelay.lean",
+          "blob": "6c93d6913fb4304a17df768bae9347d8be291cfb"
+        },
+        {
+          "path": "research/ex1000/unification/51/WarmDelay.log",
+          "blob": "64594c1ea678df890c3c0765b03d4eb54dbfd6e4"
+        },
+        {
+          "path": "research/ex1000/unification/51/audit.log",
+          "blob": "efc6123f8689f62a5e500330319cd03a42c0e280"
+        },
+        {
+          "path": "research/ex1000/unification/51/audit.py",
+          "blob": "224388ce78d73c9c51caa9a65e7bc341ac08deb8"
+        },
+        {
+          "path": "research/ex1000/unification/51/benchmark.json",
+          "blob": "822236069de9835c64ed5c7beba7a2494d0d050d"
+        },
+        {
+          "path": "research/ex1000/unification/51/check.py",
+          "blob": "d00e427b76c5c4012a75ac19c4d6a24826faa3ca"
+        },
+        {
+          "path": "research/ex1000/unification/51/result.json",
+          "blob": "950601f7b473b6e5597b65be6e53ce56f8e290c5"
+        }
+      ],
+      "local": "r51"
+    },
+    {
+      "sha": "1bb1fcc0802a1eb14ae598b74007208e4a8b8771",
+      "files": [
+        {
+          "path": "research/ex1000/unification/coverage-audit-20261224/README.md",
+          "blob": "34eb750cf3a1d48a8c90fe3edd06bd8f08340bc9"
+        },
+        {
+          "path": "research/ex1000/unification/coverage-audit-20261224/audit.py",
+          "blob": "5b8c0366cc708208dea584e3c28365aad484b21c"
+        },
+        {
+          "path": "research/ex1000/unification/coverage-audit-20261224/pins.json",
+          "blob": "dbd9721eb1b25da77fb5bed0cd4ee9469364e0ce"
+        },
+        {
+          "path": "research/ex1000/unification/coverage-audit-20261224/result.json",
+          "blob": "052152d7a348a3fc7ec0dca80e6c1ee8042c20d3"
+        }
+      ],
+      "local": "audit_run"
+    }
+  ],
+  "baseline": {
+    "commit": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+    "owner": "veygrit-sys",
+    "sources": [
+      {
+        "id": "pinterface",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/replay/proof.py",
+        "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      },
+      {
+        "id": "winterface",
+        "repo": "Ethereum-Wallet-Recovery",
+        "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+        "path": "wallet/recovery.mjs",
+        "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      },
+      {
+        "id": "observation",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/live-mainnet/data/observations.json.gz",
+        "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      }
+    ],
+    "checks": [
+      {
+        "id": "pinterface",
+        "pinned": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "main": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "ok": true
+      },
+      {
+        "id": "winterface",
+        "pinned": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "main": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "ok": true
+      },
+      {
+        "id": "observation",
+        "pinned": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "main": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "ok": true
+      }
+    ],
+    "closure_checks": [
+      {
+        "id": "pinterface",
+        "source_head": "7243e230e85cbac9e6110c1167a8941425819815",
+        "commit_blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "main_blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "expected": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      },
+      {
+        "id": "winterface",
+        "source_head": "bab9d4261c5757db11e62c27eb9819e4ced6eaa5",
+        "commit_blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "main_blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "expected": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      },
+      {
+        "id": "observation",
+        "source_head": "7243e230e85cbac9e6110c1167a8941425819815",
+        "commit_blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "main_blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "expected": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      }
+    ]
+  },
+  "result": {
+    "new_bounded_correspondences": 19,
+    "final_correspondence": 412,
+    "remaining_correspondence": 0,
+    "original_states": {
+      "proved": 397,
+      "bounded": 412,
+      "refuted": 191
+    },
+    "extra_results_counted_as_new_ids": 0
+  },
+  "conditions": {
+    "LW007": "open",
+    "LW009": "limited",
+    "manuscript": "no material change",
+    "new_network_observations": 0
+  }
+}

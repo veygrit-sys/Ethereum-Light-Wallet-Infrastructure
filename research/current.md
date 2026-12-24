@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　412件の対応監査と追加検証
+
+限定412件の原問対応、200モデルの役割対応、重点17件を監査。EX33-002の最適率の単調残差と初期包囲、EX39-015の任意初期履歴の軌道・終値到達時刻を追加受領。追加結果は既受領IDの精密化。LW-007未完、LW-009限定。日英論文の改訂対象なし。 [統合監査と固定リンク](replay-updates/20261224-unification-audit/README.md)。
+
 ## 2026-12-24 JST　EX39・EX40の原問対応
 
 19件を個別照合し、限定412件の対応を完了。全1,000件の元判定を維持。 [EX39受領](replay-updates/20261224-unification-48/README.md)・[EX40受領](replay-updates/20261224-unification-49/README.md)。
