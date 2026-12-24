@@ -1,5 +1,11 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　EX17-020　固定周辺率と交換可能な観測列
+
+任意有限長の交換可能な二値列で、TVの最大化を高々二つの成功回数に縮約。二枠で周辺率1/2の例は最適最悪TV 1/2。条件付き独立の第80回とは観測分布の許容範囲が異なる。原問の判定を維持し、実装の性能評価は保留。
+
+[共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/21d09dad11b825adb73ae857272625ef580e7ba5/research/ex1000/unification/85-receipt) [統合記録](replay-updates/20261224-unification-85/README.md)。
+
 ## 2026-12-24 JST　複数期限の観測と期限後の最小ビット費用
 
 固定した複数の観測期限について、次の観測期限から逆算する上界を各深さで同時達成する。期限後も含む正確な生成・停止確率・最小期待ビット費をLean 35宣言で監査。受理率1/3・期限3の期待費用は17/8で、各未確定枝で同じ閾値法を続ける9/4より小さい。補助検算は656組、SAT 3/3、SMT 6/12。実通信と本番性能は未評価。 [専門証拠](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/tree/a1a165a66ae99746b8e3c172d009c7b19d8c9f32/research/ex1000/unification-84) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/b145ee7be31447439e236d18ff63676f9bfe9623/research/ex1000/unification/84-receipt) [統合記録](replay-updates/20261224-unification-84/README.md)。
