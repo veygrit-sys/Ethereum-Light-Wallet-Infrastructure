@@ -1,0 +1,38 @@
+[
+  {
+    "repo": "Ethereum-research",
+    "commit": "0e5c7363904b6c29555f659a240f02098e78a489",
+    "path": "README.md",
+    "blob": "9ffd53f7017e912820167f101e92521447ee4d2a"
+  },
+  {
+    "repo": "Ethereum-Light-Wallet-Infrastructure",
+    "commit": "433543ebd5005861b6b64dd2e3d09abaca79f074",
+    "path": "README.md",
+    "blob": "58a6fe7adbe11adc1f19807b9d8489029f601f44"
+  },
+  {
+    "repo": "Ethereum-Query-Privacy",
+    "commit": "acdd9095c2fb42aad1d311f1f2f81c56486d7077",
+    "path": "README.md",
+    "blob": "c205e430912a569d51fbefb45705e57185de30bc"
+  },
+  {
+    "repo": "Ethereum-Query-Privacy",
+    "commit": "acdd9095c2fb42aad1d311f1f2f81c56486d7077",
+    "path": "reports/06-20261223/submission/ProofMap.md",
+    "blob": "811ffb49f85934f9f001236563a0b9d156917c9b"
+  },
+  {
+    "repo": "Ethereum-Wallet-Recovery",
+    "commit": "391924763f160e812dcbe71a1cb3dd4b9dcac68d",
+    "path": "wallet/recovery.mjs",
+    "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+  },
+  {
+    "repo": "Ethereum-State-Proof-Compression",
+    "commit": "29a67277b0772bbad711c96470b2b8f4bc5677ab",
+    "path": "benchmarks/replay/proof.py",
+    "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+  }
+]

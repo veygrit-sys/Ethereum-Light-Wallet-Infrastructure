@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-25 JST",
+  "node": "24.24.0",
+  "unitTests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "recovery": {
+    "syntheticContexts": 6,
+    "mockProofVerifier": true,
+    "blobVerified": true
+  },
+  "live": [
+    {
+      "network": "bsc",
+      "status": "blocked",
+      "curlCode": 6,
+      "responseBytes": 0
+    },
+    {
+      "network": "bsc-testnet",
+      "status": "blocked",
+      "curlCode": 6,
+      "responseBytes": 0
+    },
+    {
+      "network": "opbnb",
+      "status": "blocked",
+      "curlCode": 6,
+      "responseBytes": 0
+    },
+    {
+      "network": "opbnb-testnet",
+      "status": "blocked",
+      "curlCode": 6,
+      "responseBytes": 0
+    }
+  ],
+  "nym": {
+    "localSocksRejectionTest": "pass",
+    "realMixnet": "not_run"
+  },
+  "lean": {
+    "status": "not_run",
+    "reason": "sealed environment unavailable"
+  },
+  "benchmark": {
+    "scope": "synthetic exact grid; timings are local loop timings, RSS includes Node; no network, no multi-slot guarantee",
+    "baseline": "always send",
+    "out": [
+      {
+        "idleCover": 0,
+        "oneSlotTV": 0.4,
+        "rows": [
+          {
+            "rate": 0.2,
+            "slots": 1000000,
+            "real": 200000,
+            "sends": 200000,
+            "skipped": 800000,
+            "ms": 50.052134000000024,
+            "rssBefore": 63115264,
+            "rssAfter": 68751360
+          },
+          {
+            "rate": 0.6,
+            "slots": 1000000,
+            "real": 600000,
+            "sends": 600000,
+            "skipped": 400000,
+            "ms": 28.55190700000003,
+            "rssBefore": 68751360,
+            "rssAfter": 69537792
+          }
+        ]
+      },
+      {
+        "idleCover": 0.25,
+        "oneSlotTV": 0.3,
+        "rows": [
+          {
+            "rate": 0.2,
+            "slots": 1000000,
+            "real": 200000,
+            "sends": 400000,
+            "skipped": 600000,
+            "ms": 48.387406,
+            "rssBefore": 69537792,
+            "rssAfter": 71634944
+          },
+          {
+            "rate": 0.6,
+            "slots": 1000000,
+            "real": 600000,
+            "sends": 700000,
+            "skipped": 300000,
+            "ms": 39.602491999999984,
+            "rssBefore": 71634944,
+            "rssAfter": 72945664
+          }
+        ]
+      },
+      {
+        "idleCover": 0.5,
+        "oneSlotTV": 0.2,
+        "rows": [
+          {
+            "rate": 0.2,
+            "slots": 1000000,
+            "real": 200000,
+            "sends": 600000,
+            "skipped": 400000,
+            "ms": 23.11075599999998,
+            "rssBefore": 72945664,
+            "rssAfter": 73863168
+          },
+          {
+            "rate": 0.6,
+            "slots": 1000000,
+            "real": 600000,
+            "sends": 800000,
+            "skipped": 200000,
+            "ms": 36.103376999999966,
+            "rssBefore": 73863168,
+            "rssAfter": 76877824
+          }
+        ]
+      },
+      {
+        "idleCover": 0.75,
+        "oneSlotTV": 0.1,
+        "rows": [
+          {
+            "rate": 0.2,
+            "slots": 1000000,
+            "real": 200000,
+            "sends": 800000,
+            "skipped": 200000,
+            "ms": 9.648300000000006,
+            "rssBefore": 76877824,
+            "rssAfter": 76877824
+          },
+          {
+            "rate": 0.6,
+            "slots": 1000000,
+            "real": 600000,
+            "sends": 900000,
+            "skipped": 100000,
+            "ms": 11.692021000000011,
+            "rssBefore": 76877824,
+            "rssAfter": 76877824
+          }
+        ]
+      },
+      {
+        "idleCover": 1,
+        "oneSlotTV": 0,
+        "rows": [
+          {
+            "rate": 0.2,
+            "slots": 1000000,
+            "real": 200000,
+            "sends": 1000000,
+            "skipped": 0,
+            "ms": 11.10311999999999,
+            "rssBefore": 76877824,
+            "rssAfter": 76877824
+          },
+          {
+            "rate": 0.6,
+            "slots": 1000000,
+            "real": 600000,
+            "sends": 1000000,
+            "skipped": 0,
+            "ms": 10.805328000000031,
+            "rssBefore": 76877824,
+            "rssAfter": 76877824
+          }
+        ]
+      }
+    ]
+  }
+}

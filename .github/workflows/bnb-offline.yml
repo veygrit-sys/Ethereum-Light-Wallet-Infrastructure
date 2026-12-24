@@ -1,0 +1,16 @@
+name: BNB offline integration (manual, local runner)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    # Do not consume hosted runner minutes; requires an existing authorized runner.
+    if: ${{ vars.BNB_OFFLINE_SELF_HOSTED_ENABLED == 'true' }}
+    runs-on: [self-hosted, bnb-offline]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sh bnb-integration/ci.sh
