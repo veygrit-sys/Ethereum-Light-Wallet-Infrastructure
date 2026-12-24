@@ -1,0 +1,136 @@
+{
+  "progress": {
+    "path": "research/ex1000/progress.tsv",
+    "blob": "d70b6f83f47304a9aac57eba38c0e777293bb329"
+  },
+  "coverage": 412,
+  "remaining_correspondence": 0,
+  "id": "EX17-017",
+  "original_state": "bounded",
+  "count_delta": 0,
+  "proof_dependency": {
+    "repo": "Ethereum-research",
+    "commit": "8d9861aaa92e5f339070e203719afe6f4c88eda6",
+    "path": "research/ex1000/unification/causal-20261224/inverse/Inverse.lean",
+    "blob": "e64695ce74e7d5d086dcba77d142a64bfb04c48e"
+  },
+  "sources": [
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "sha": "b7f034d8be5c14a79756bf3e75a4a1738f46b742",
+      "files": [
+        {
+          "path": "reports/06-20261223/ex1000/unification-52/Asymptotic.lean",
+          "blob": "09f46dc7a5b9623e868cc9834c67ad9c7727546a"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-52/README.md",
+          "blob": "7638b230960ee2c516f96141cc253eefa401dc43"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-52/audit.log",
+          "blob": "ff20db08a67bab603e78c1aacfb20c8270c0af39"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-52/audit.py",
+          "blob": "70c3c5127c046c6e00ff2ccca6a108effec84b3d"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-52/check.py",
+          "blob": "0ca7edc91d3d2a945fcf5afffec6817f1afa9c16"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-52/lean.log",
+          "blob": "f7f1a590b62a919b3aa735d83ec968fa410cc135"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-52/result.json",
+          "blob": "a0478beae38d83d89b7c86c18bec72f5b0ac4c51"
+        }
+      ],
+      "stage": 52
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "sha": "5392dd919c482e23bb32e60cd21e73a534d90272",
+      "files": [
+        {
+          "path": "reports/06-20261223/ex1000/unification-53/Prefactor.lean",
+          "blob": "0cd8b75bd29159d962af7cb8b3e7d74b1c1a7e3a"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-53/README.md",
+          "blob": "b66ecd1aaccf965fcc31954f050ec679c2990f43"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-53/audit.log",
+          "blob": "8a7cce7c438568f593284758cc9c7f83645569f7"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-53/audit.py",
+          "blob": "15b935d8a13e4ddd6cd2bf5cbde1c2291f9d8002"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-53/benchmark.json",
+          "blob": "649193149171ba14b33d94a69060edce8a1ab96b"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-53/check.py",
+          "blob": "6de8d4dae20358324751e6d7812d317f7ed47a66"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-53/lean.log",
+          "blob": "ef275361f5564b22e766ac07d648d3c8d23d86ef"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-53/result.json",
+          "blob": "85bdd52def805d6e5351745021500f16c35bba59"
+        }
+      ],
+      "stage": 53
+    }
+  ],
+  "manuscript": {
+    "state": "no material change to original claims",
+    "scope": "fixed synthetic model, improved finite verification and exact error shape"
+  },
+  "date": "2026-12-24 JST",
+  "previous_integration": "0cc9b6356afe99ec329a21c6f41c74e3822d8666",
+  "pinned_comparison": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "common": {
+    "sha": "5abe38eb86d5bec37403af8aedc91428ddb758a4",
+    "files": [
+      {
+        "path": "research/ex1000/unification/52-53-receipt/README.md",
+        "blob": "f8e7badc06678e01047dfa06b0b6de085201d909"
+      },
+      {
+        "path": "research/ex1000/unification/52-53-receipt/receipt.json",
+        "blob": "746ede837644797e074c704d1d23fb4e50088f20"
+      }
+    ]
+  },
+  "inputs_unchanged": [
+    {
+      "id": "pinterface",
+      "source_head": "7243e230e85cbac9e6110c1167a8941425819815",
+      "commit_blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "main_blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "expected": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+    },
+    {
+      "id": "winterface",
+      "source_head": "bab9d4261c5757db11e62c27eb9819e4ced6eaa5",
+      "commit_blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "main_blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "expected": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+    },
+    {
+      "id": "observation",
+      "source_head": "7243e230e85cbac9e6110c1167a8941425819815",
+      "commit_blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "main_blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "expected": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+    }
+  ]
+}

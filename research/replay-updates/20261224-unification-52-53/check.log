@@ -1,0 +1,7 @@
+15 specialist and 2 common blobs passed, plus inverse, progress and 3 baseline pins
+1077 supplemented Mathlib olean hashes verified
+56 existing inverse declarations replayed and 9 new declarations audited
+False comparison of convergence factors rejected
+5 declarations audited; removing fibre endpoint rejected
+Both deterministic independent replays matched
+412 correspondence records and 1000 original IDs reconciled
