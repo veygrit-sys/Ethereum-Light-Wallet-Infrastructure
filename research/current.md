@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24　統一研究18の再生と個別導出
+
+[統合検算・根拠](replay-updates/20261224-unification-18/)・[受領した95件](replay-updates/20261224-unification-18/coverage-merged.tsv)・[共通側の導出](https://github.com/veygrit-sys/Ethereum-research/tree/6c98cdc9474be9a6fbc752034045caa39fea6f63/research/ex1000/unification/18)・[未対応317件](https://github.com/veygrit-sys/Ethereum-research/blob/6c98cdc9474be9a6fbc752034045caa39fea6f63/research/ex1000/unification/18/remaining.tsv)。前回までの29件を除いた383件の固定根拠を2回再生。個別追加は条件付き導出45、既知の系19、測定条件の限定2。旧判定を維持。三値の固定基準と分母4mでPearson制約の最適格子費用を2候補に絞り、計数法を比較した。EX08の2通りのバイト換算も記録。実通信・運用性能の更新なし。LW-007未完、LW-009は限定試験のまま。
+
 ## 2026-12-24　統一研究17の追加受領
 
 [凸局所損失・Jensen–Shannon・独立検算](replay-updates/20261224-unification-17/)。等間隔の固定平均長において全Jensen–Shannon最小解がTV最小となることを、存在も含めLean13宣言で証明。元の2,025行対と拡張376,461行対を厳密算術で照合。不等間隔の負例を122行対で確認。bounded対応29、残383。今回のEX08-022追加一般化は既対応IDの深化。

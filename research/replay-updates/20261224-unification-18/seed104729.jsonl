@@ -1,0 +1,61 @@
+{"elapsed_s": 0.0314, "hashseed": "104729", "outputs": {"result.json": "exact"}, "suite": 56}
+{"elapsed_s": 1.3368, "hashseed": "104729", "outputs": {"fragment.json": "exact", "grid.json": "exact", "integer.json": "exact", "twoslot.json": "exact", "verify.json": "exact"}, "suite": 36}
+{"elapsed_s": 0.1152, "hashseed": "104729", "outputs": {"result.json": "z3_library"}, "suite": 46, "versions": [{"cadical": "2.1.2", "z3": "libz3 4.13.3.0"}, {"cadical": "2.1.2", "z3": "Z3 version 4.13.3 - 64 bit"}]}
+{"elapsed_s": 0.6633, "hashseed": "104729", "outputs": {"result.json": "exact"}, "suite": 20}
+{"elapsed_s": 0.208, "hashseed": "104729", "outputs": {"results.jsonl": "exact"}, "suite": 28}
+{"elapsed_s": 0.5072, "hashseed": "104729", "outputs": {"frames.json": "exact", "independent.json": "exact", "queuecheck.json": "exact", "results.jsonl": "exact", "timecheck.json": "exact"}, "suite": 33}
+{"elapsed_s": 0.151, "hashseed": "104729", "outputs": {"result.json": "exact"}, "suite": 50}
+{"elapsed_s": 0.5824, "hashseed": "104729", "outputs": {"checkrisk.json": "exact", "results.jsonl": "exact"}, "suite": 59}
+{"elapsed_s": 0.0425, "hashseed": "104729", "outputs": {"result.json": "exact"}, "suite": 40}
+{"elapsed_s": 0.74, "hashseed": "104729", "outputs": {"results.jsonl": "exact", "six.json": "exact"}, "suite": 47}
+{"elapsed_s": 0.2647, "hashseed": "104729", "outputs": {"cross.json": "exact", "results.jsonl": "exact", "stoplp.json": "exact"}, "suite": 35}
+{"elapsed_s": 0.7095, "hashseed": "104729", "outputs": {"ex06-002.json": "exact", "ex06-003.json": "exact", "ex06-005.json": "exact", "ex06-007.json": "exact", "ex06-008.json": "exact", "ex06-010.json": "exact", "ex06-012.json": "exact", "ex06-013.json": "exact", "ex06-015.json": "exact", "ex06-017.json": "exact", "ex06-018.json": "exact", "ex06-020.json": "exact", "ex06-022.json": "exact", "ex06-023.json": "exact", "ex06-025.json": "exact", "solver.json": "exact"}, "suite": 34}
+{"elapsed_s": 4.3678, "hashseed": "104729", "outputs": {"diag.json": "exact", "four.json": "exact", "results.jsonl": "exact"}, "suite": 1}
+{"elapsed_s": 0.0339, "hashseed": "104729", "outputs": {"result.json": "exact"}, "suite": 16}
+{"elapsed_s": 0.2788, "hashseed": "104729", "outputs": {"replay.json": "exact"}, "suite": 8}
+{"elapsed_s": 0.3914, "hashseed": "104729", "outputs": {"results.jsonl": "exact", "roots.json": "exact", "support.json": "exact"}, "suite": 19}
+{"elapsed_s": 1.9572, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 17}
+{"elapsed_s": 1.1976, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 25}
+{"elapsed_s": 1.7566, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 43}
+{"elapsed_s": 1.9192, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 54}
+{"elapsed_s": 1.8207, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 24}
+{"elapsed_s": 1.7855, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 38}
+{"elapsed_s": 1.9469, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 15}
+{"elapsed_s": 1.0778, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 5}
+{"elapsed_s": 0.4613, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 41}
+{"elapsed_s": 0.9244, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 60}
+{"elapsed_s": 2.5044, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 26}
+{"elapsed_s": 0.4002, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 14}
+{"elapsed_s": 1.1659, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 57}
+{"elapsed_s": 0.5485, "hashseed": "104729", "outputs": {"age.json": "exact", "exchange.json": "exact", "parity.json": "exact", "phase.json": "exact", "results.jsonl": "exact"}, "suite": 37}
+{"elapsed_s": 0.7989, "hashseed": "104729", "outputs": {"ex18-002.json": "exact", "ex18-003.json": "exact", "ex18-005.json": "exact", "ex18-007.json": "exact", "ex18-008.json": "exact", "ex18-010.json": "exact", "ex18-012.json": "exact", "ex18-013.json": "exact", "ex18-015.json": "exact", "ex18-017.json": "exact", "ex18-018.json": "exact", "ex18-020.json": "exact", "ex18-022.json": "exact", "ex18-023.json": "exact", "ex18-025.json": "exact"}, "suite": 48}
+{"elapsed_s": 0.5503, "hashseed": "104729", "outputs": {"design-smt.json": "exact", "ex19-002.json": "exact", "ex19-003.json": "exact", "ex19-005.json": "exact", "ex19-007.json": "exact", "ex19-008.json": "exact", "ex19-010.json": "exact", "ex19-012.json": "exact", "ex19-013.json": "exact", "ex19-015.json": "exact", "ex19-017.json": "exact", "ex19-018.json": "exact", "ex19-020.json": "exact", "ex19-022.json": "exact", "ex19-023.json": "exact", "ex19-025.json": "exact"}, "suite": 42}
+{"elapsed_s": 0.5827, "hashseed": "104729", "outputs": {"ex20-002.json": "exact", "ex20-003.json": "exact", "ex20-005.json": "exact", "ex20-007.json": "exact", "ex20-008.json": "exact", "ex20-010.json": "exact", "ex20-012.json": "exact", "ex20-013.json": "exact", "ex20-015.json": "exact", "ex20-017.json": "exact", "ex20-018.json": "exact", "ex20-022.json": "exact", "ex20-023.json": "exact", "ex20-025.json": "exact", "solver.json": "exact"}, "suite": 18}
+{"elapsed_s": 0.2049, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 31}
+{"elapsed_s": 1.0719, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 55}
+{"elapsed_s": 2.1209, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 2}
+{"elapsed_s": 2.551, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 49}
+{"elapsed_s": 0.6781, "hashseed": "104729", "outputs": {"ex23-002.json": "exact", "ex23-003.json": "exact", "ex23-007.json": "exact", "ex23-008.json": "exact", "ex23-010.json": "exact", "ex23-012.json": "exact", "ex23-013.json": "exact", "ex23-017.json": "exact", "ex23-018.json": "exact", "ex23-020.json": "exact", "ex23-022.json": "exact", "ex23-023.json": "exact", "solver.json": "exact"}, "suite": 12}
+{"elapsed_s": 0.034, "hashseed": "104729", "outputs": {"results.jsonl": "exact"}, "suite": 27}
+{"elapsed_s": 0.5047, "hashseed": "104729", "outputs": {"ex24-002.json": "exact", "ex24-003.json": "exact", "ex24-005.json": "exact", "ex24-007.json": "exact", "ex24-008.json": "exact", "ex24-010.json": "exact", "ex24-012.json": "exact", "ex24-013.json": "exact", "ex24-017.json": "exact", "ex24-018.json": "exact", "ex24-020.json": "exact", "ex24-022.json": "exact", "ex24-023.json": "exact", "ex24-025.json": "exact", "solver.json": "exact"}, "suite": 58}
+{"elapsed_s": 1.8194, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 7}
+{"elapsed_s": 1.6033, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 51}
+{"elapsed_s": 1.6755, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 21}
+{"elapsed_s": 0.4274, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 11}
+{"elapsed_s": 2.1996, "hashseed": "104729", "outputs": {"results.log": "clock_contract"}, "previous": ["EX30-021 [12319, 11077, 10666, 10575, 10585, 10595, 10585, 10595, 10616, 10575] ns; 256 additions; energy unmeasured", "EX30-022 10575 10595.0 12319 1e-09"], "sample": ["EX30-021 [12418, 11016, 10705, 10595, 10545, 10585, 10616, 10636, 10596, 10586] ns; 256 additions; energy unmeasured", "EX30-022 10545 10606.0 12418 1e-09"], "suite": 45}
+{"elapsed_s": 0.8953, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 61}
+{"elapsed_s": 2.8192, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 6}
+{"elapsed_s": 0.6787, "hashseed": "104729", "outputs": {"ex32-002.json": "exact", "ex32-003.json": "exact", "ex32-005.json": "exact", "ex32-007.json": "exact", "ex32-008.json": "exact", "ex32-010.json": "exact", "ex32-012.json": "exact", "ex32-013.json": "exact", "ex32-015.json": "exact", "ex32-017.json": "exact", "ex32-018.json": "exact", "ex32-020.json": "exact", "ex32-022.json": "exact", "ex32-023.json": "exact", "solver.json": "exact"}, "suite": 22}
+{"elapsed_s": 0.1123, "hashseed": "104729", "outputs": {"results.jsonl": "exact"}, "suite": 10}
+{"elapsed_s": 0.5724, "hashseed": "104729", "outputs": {"ex33-002.json": "exact", "ex33-003.json": "exact", "ex33-005.json": "exact", "ex33-007.json": "exact", "ex33-008.json": "exact", "ex33-010.json": "exact", "ex33-012.json": "exact", "ex33-013.json": "exact", "ex33-015.json": "exact", "ex33-017.json": "exact", "ex33-018.json": "exact", "ex33-020.json": "exact", "ex33-022.json": "exact", "ex33-023.json": "exact", "solver.json": "exact"}, "suite": 39}
+{"elapsed_s": 0.0891, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 32}
+{"elapsed_s": 0.2769, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 52}
+{"elapsed_s": 1.4797, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 23}
+{"elapsed_s": 0.0193, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 30}
+{"elapsed_s": 0.027, "hashseed": "104729", "outputs": {"results.jsonl": "exact"}, "suite": 13}
+{"elapsed_s": 0.506, "hashseed": "104729", "outputs": {"ex36-002.json": "exact", "ex36-003.json": "exact", "ex36-005.json": "exact", "ex36-007.json": "exact", "ex36-008.json": "exact", "ex36-010.json": "exact", "ex36-012.json": "exact", "ex36-013.json": "exact", "ex36-015.json": "exact", "ex36-017.json": "exact", "ex36-018.json": "exact", "ex36-020.json": "exact", "ex36-022.json": "exact", "ex36-023.json": "exact", "solver.json": "exact"}, "suite": 29}
+{"elapsed_s": 2.1528, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 3}
+{"elapsed_s": 3.1787, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 44}
+{"elapsed_s": 0.0722, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 53}
+{"elapsed_s": 3.3139, "hashseed": "104729", "outputs": {"results.log": "exact"}, "suite": 9}
+{"elapsed_s": 0.589, "hashseed": "104729", "outputs": {"ex40-002.json": "exact", "ex40-003.json": "exact", "ex40-005.json": "exact", "ex40-007.json": "exact", "ex40-008.json": "exact", "ex40-010.json": "exact", "ex40-012.json": "exact", "ex40-013.json": "exact", "ex40-015.json": "exact", "ex40-017.json": "exact", "ex40-018.json": "exact", "ex40-020.json": "exact", "ex40-022.json": "exact", "ex40-023.json": "exact", "ex40-025.json": "exact", "solver.json": "exact"}, "suite": 4}

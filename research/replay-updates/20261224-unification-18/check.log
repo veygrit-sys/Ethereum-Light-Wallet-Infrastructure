@@ -1,0 +1,5 @@
+rejected mutations 8
+383 Counter({'id': 293, 'filename': 42, 'selector': 34, 'section': 14})
+{"by_role": {"baseline": 157, "reproduce": 160}, "by_route": {"allocation": 34, "coding": 68, "dynamics": 40, "methods": 71, "observation": 26, "recovery": 78}, "first_pending": "EX05-011", "matched": 95, "measurements": 2, "new": 66, "pending_models": 160, "previous": 29, "remaining": 317, "remaining_by_priority": {"P0": 118, "P1": 199}, "replayed": 383, "roles": {"baseline": 32, "reproduce": 34}, "total": 412, "unresolved_same_model_only": 0}
+{"files": 143, "original": 1000, "bounded": 412, "matched": 95, "new": 66, "pending": 317, "pass_offline": true}
+Bench medians, final trees, counts and next position checked

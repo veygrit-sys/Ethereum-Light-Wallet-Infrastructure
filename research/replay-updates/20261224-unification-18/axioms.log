@@ -1,0 +1,5 @@
+rejected Swap = 4*s -> = 3*s Try this:
+rejected Alternation d/2*(3/4) -> d/2*(2/3) Try this:
+rejected Deficit n*q ≤ -> n*q < Reject.lean:18:4: error: omega could not prove the goal:
+rejected Pearson 16*k^2 + 2* -> 16*k^2 + 3* Try this:
+{"checked": {"Alternation": 5, "Anchor": 3, "Coupling": 2, "Decision": 2, "Deficit": 1, "Display": 3, "Fisher": 3, "Lattice": 2, "Mixture": 3, "Pair": 1, "Pearson": 8, "Retry": 2, "Support": 4, "Swap": 2}, "elapsed_s": 33.0713, "total": 41}
