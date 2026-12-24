@@ -1,0 +1,2 @@
+{"all_bounded": 412, "by_priority": {"P0": 92, "P1": 161}, "mapped": 159, "new": 20, "new_by_proof": {"conditional": 6, "known_corollary": 14}, "new_by_role": {"baseline": 10, "reproduce": 10}, "next": "EX13-001", "previous_mapped": 139, "remaining": 253, "remaining_models": 128}
+passed 40 new blobs 6 original blobs 20 new ID links
