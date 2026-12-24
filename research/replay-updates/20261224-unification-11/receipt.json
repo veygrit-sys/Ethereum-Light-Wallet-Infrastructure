@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-24 JST",
+  "slot": "11:50",
+  "started": "11:51",
+  "previous_integration": "0e71550b4bff663544efd230b6365d3a9a3c700b",
+  "heads": {
+    "Ethereum-State-Proof-Compression": "5a6657407e84ea4726d8051c318207463a494fae",
+    "Ethereum-Query-Privacy": "ff0997649a0f1d1071f847e8b3ebb5d95ebcb1f6",
+    "Ethereum-Light-Wallet-Infrastructure": "0e71550b4bff663544efd230b6365d3a9a3c700b",
+    "Ethereum-Wallet-Recovery": "3a79fb6ec69c6ddf12f4e36fa268d47c75e2ac25",
+    "Ethereum-research": "2f45aabb715c5a2f51e9fbecf2655592eb2c0eba"
+  },
+  "pins": [
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/11/Range.lean",
+      "ref": "2f45aabb715c5a2f51e9fbecf2655592eb2c0eba",
+      "fixed": "9ce19187d848770d91eb893ebf9b490b2db06169",
+      "main": "9ce19187d848770d91eb893ebf9b490b2db06169",
+      "local": "9ce19187d848770d91eb893ebf9b490b2db06169",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/11/lean.log",
+      "ref": "2f45aabb715c5a2f51e9fbecf2655592eb2c0eba",
+      "fixed": "1e8b68d3829fcfe84b97aba41855d6dc6ce97897",
+      "main": "1e8b68d3829fcfe84b97aba41855d6dc6ce97897",
+      "local": "1e8b68d3829fcfe84b97aba41855d6dc6ce97897",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/11/gate.json",
+      "ref": "2f45aabb715c5a2f51e9fbecf2655592eb2c0eba",
+      "fixed": "24113aece1b0f6af0c409c8aa8d4bd9a59cfd375",
+      "main": "24113aece1b0f6af0c409c8aa8d4bd9a59cfd375",
+      "local": "24113aece1b0f6af0c409c8aa8d4bd9a59cfd375",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/11/README.md",
+      "ref": "2f45aabb715c5a2f51e9fbecf2655592eb2c0eba",
+      "fixed": "a169eca5aa3d46cf9c7024b9fea0a346322595d4",
+      "main": "a169eca5aa3d46cf9c7024b9fea0a346322595d4",
+      "local": "a169eca5aa3d46cf9c7024b9fea0a346322595d4",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-11/check.py",
+      "ref": "ff0997649a0f1d1071f847e8b3ebb5d95ebcb1f6",
+      "fixed": "683f0c05f4b4706e75f61d52e5c88493a7dc682c",
+      "main": "683f0c05f4b4706e75f61d52e5c88493a7dc682c",
+      "local": "683f0c05f4b4706e75f61d52e5c88493a7dc682c",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-11/results.json",
+      "ref": "ff0997649a0f1d1071f847e8b3ebb5d95ebcb1f6",
+      "fixed": "71a48a662114442661bbc518c7a29c73341968e6",
+      "main": "71a48a662114442661bbc518c7a29c73341968e6",
+      "local": "71a48a662114442661bbc518c7a29c73341968e6",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-11/sat.jsonl",
+      "ref": "ff0997649a0f1d1071f847e8b3ebb5d95ebcb1f6",
+      "fixed": "623f556a78a8417ddca9fb47db86efb989a106f0",
+      "main": "623f556a78a8417ddca9fb47db86efb989a106f0",
+      "local": "623f556a78a8417ddca9fb47db86efb989a106f0",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-11/smt.jsonl",
+      "ref": "ff0997649a0f1d1071f847e8b3ebb5d95ebcb1f6",
+      "fixed": "851a563f4083a95a1fd6469c8c64cabd152a2d18",
+      "main": "851a563f4083a95a1fd6469c8c64cabd152a2d18",
+      "local": "851a563f4083a95a1fd6469c8c64cabd152a2d18",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-11/README.md",
+      "ref": "ff0997649a0f1d1071f847e8b3ebb5d95ebcb1f6",
+      "fixed": "3922ef3106069c0cb77808544bc53e5bf04a0680",
+      "main": "3922ef3106069c0cb77808544bc53e5bf04a0680",
+      "local": "3922ef3106069c0cb77808544bc53e5bf04a0680",
+      "match": true
+    }
+  ],
+  "gate_pins": [
+    {
+      "path": "research/verification-env/run.py",
+      "remote": "6980cbababdf15857ba112e3bf56fc75ec350ef8",
+      "local": "6980cbababdf15857ba112e3bf56fc75ec350ef8",
+      "match": true
+    },
+    {
+      "path": "research/verification-env/toolchain-lock.json",
+      "remote": "db90e560f9e72f8cb5cc465ba6afee72bbaef3a2",
+      "local": "db90e560f9e72f8cb5cc465ba6afee72bbaef3a2",
+      "match": true
+    },
+    {
+      "path": "research/verification-env/cache-plan.tsv",
+      "remote": "3c0353e5415529c6751157f3961a01d35218c4db",
+      "local": "3c0353e5415529c6751157f3961a01d35218c4db",
+      "match": true
+    },
+    {
+      "path": "research/verification-env/environment.py",
+      "remote": "3fcbb390e025b709e8cce9d109c6ea803dfafcb2",
+      "local": "3fcbb390e025b709e8cce9d109c6ea803dfafcb2",
+      "match": true
+    },
+    {
+      "path": "research/verification-env/OneSlot.lean",
+      "remote": "23cb5b80bb8b6746b1da7106c2ffedf93fe0c3f0",
+      "local": "23cb5b80bb8b6746b1da7106c2ffedf93fe0c3f0",
+      "match": true
+    },
+    {
+      "path": "research/verification-env/lean-axioms.txt",
+      "remote": "659cab4713f12c2f89f34e624c362978870d81a3",
+      "local": "659cab4713f12c2f89f34e624c362978870d81a3",
+      "match": true
+    },
+    {
+      "path": "research/verification-env/cadical_check.py",
+      "remote": "bbbef49596f4e3174825dcc94ac70dbae2c122f9",
+      "local": "bbbef49596f4e3174825dcc94ac70dbae2c122f9",
+      "match": true
+    },
+    {
+      "path": "research/verification-env/cadical-result.json",
+      "remote": "104afd44db1eed3e3e0e9877ea0dc1e4ea21f9ff",
+      "local": "104afd44db1eed3e3e0e9877ea0dc1e4ea21f9ff",
+      "match": true
+    },
+    {
+      "path": "integration/ex_checks.py",
+      "remote": "17f4f6e1902e8a3629eb62c210e1de8adb7bb685",
+      "local": "17f4f6e1902e8a3629eb62c210e1de8adb7bb685",
+      "match": true
+    }
+  ],
+  "source_ledger_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "original_counts": {
+    "proved": 397,
+    "bounded": 412,
+    "refuted": 191
+  },
+  "priority_counts": {
+    "P0": {
+      "total": 450,
+      "open": 0
+    },
+    "P1": {
+      "total": 550,
+      "open": 0
+    }
+  },
+  "original_changes": 0,
+  "remaining_generalization_or_mapping": {
+    "before": 389,
+    "after": 388
+  },
+  "baseline": [
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "wallet/recovery.mjs",
+      "old": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "current": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "match": true
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "benchmarks/replay/proof.py",
+      "old": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "current": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "match": true
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "old": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "current": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "match": true
+    }
+  ],
+  "baseline_change": "none; baseline saved branch not changed; new abstract checker only; no full data replay required",
+  "new_research": {
+    "id": "EX08-021",
+    "classification": "verified baseline mapping and exact range; novelty unconfirmed",
+    "lean": {
+      "declarations": 15,
+      "elapsed_s": 4.416,
+      "scope": "integer existence iff, normalized TV, original 26 B strict reversal; count formula hand proof only"
+    },
+    "exact": {
+      "row_pairs": 256794,
+      "groups": 900,
+      "membership": 13010,
+      "witnesses": 9050
+    },
+    "sat": {
+      "sat": 200,
+      "unsat": 115
+    },
+    "smt": {
+      "sat": 200,
+      "unsat": 115
+    },
+    "checker_elapsed_s": 2.2694655590021284
+  },
+  "gate": {
+    "elapsed_s": 10.78,
+    "lean": 4,
+    "sat": 28,
+    "smt": 3,
+    "new_results": false
+  },
+  "paper": "no reissue; synthetic model only, no revised main measurements",
+  "next": "EX08-025 exact radical comparator and independent reproduction with implementation limit"
+}
