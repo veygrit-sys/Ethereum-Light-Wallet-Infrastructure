@@ -1,0 +1,4 @@
+9 specialist blobs, 2 common blobs, original progress and 3 fixed reference inputs matched
+11 new declarations audited, 26 pinned declarations replayed, reversed optimum rejected
+Exact grid and SMT results matched
+All 412 bounded joins and 1000 original IDs reconciled
