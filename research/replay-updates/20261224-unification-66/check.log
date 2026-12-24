@@ -1,0 +1,5 @@
+Pinned specialist and canonical main: all 12 blobs verified. Pinned common receipt: 2 blobs verified.
+Lean 19 declarations recompiled and audited; strict-bound mutation rejected. Replay 5.676 s wall time.
+Exact 1555 witnesses and 780 prefix/subset comparisons, SMT 6 SAT and 6 UNSAT. Replay 5.484 s wall time.
+CaDiCaL 12 SAT, 45 UNSAT; full legal-duration enumeration and solver model check. Result identical.
+Integration regression: 28 finite checks and 3 EX03 SMT queries. Three saved comparison inputs unchanged.

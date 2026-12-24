@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX22-015",
+  "parent_result": {
+    "repository": "veygrit-sys/Ethereum-Wallet-Recovery",
+    "commit": "516a1e7c9c539bdd82885af98077eddc163590b2",
+    "files": {
+      "research/ex1000/unification-65/README.md": "97095801fa22603be859c0fa4256c31e9fee742a",
+      "research/ex1000/unification-65/Deadline.lean": "3a400f60e7578700a5f9b5ff83c3605afebe8293",
+      "research/ex1000/unification-65/Deadline.log": "c6134e3554835a76f1e856a50af510a59efc9c01",
+      "research/ex1000/unification-65/audit.py": "ef03c9ec4bef625c51c161b245f9949e177ef42b",
+      "research/ex1000/unification-65/audit.log": "1ada2cede12ea8ac7e26465273ba54c2780af7fa",
+      "research/ex1000/unification-65/check.py": "e73082b8cb3cb5b65b161684a7496f84d5139fae",
+      "research/ex1000/unification-65/result.json": "a0186470ee4a4bceb11984fecf2c24e67d279346",
+      "research/ex1000/unification-65/sat.py": "f8581df792e921be16fc441234b281a648229fc5",
+      "research/ex1000/unification-65/sat.json": "1e37e9c03d1436cafd8ebfc985102dffecb303ad",
+      "research/ex1000/unification-65/gate.json": "a9e5e1b19626dc4bca4bdb7977d0375231846b70",
+      "research/ex1000/unification-65/overlay.json": "d831b32e41f075f05cf70f1b6040524443378a6e",
+      "research/ex1000/unification-65/benchmark.py": "8629d0b8923fdb62ecdc55c6381d1ebc5ac3001d",
+      "research/ex1000/unification-65/bench-exact.json": "40ea015e1a8e29088be41e0e653e629b2b3e0f1a",
+      "research/ex1000/unification-65/bench-numeric.json": "a000ca85c0308df84975cc77ed2b016676b75771"
+    }
+  },
+  "original": {
+    "path": "research/ex1000/questions-3.tsv",
+    "blob": "08c3925236980f5d0e40eacee6bab422ea8a2b22",
+    "reference_case": "Independent uniform completion probability 4/27",
+    "model": "Three consecutive stages, durations 1–3, deadline 4, fixed stage-specific marginals, arbitrary joint dependence"
+  },
+  "source": {
+    "repository": "veygrit-sys/Ethereum-Wallet-Recovery",
+    "commit": "fcd89e21349aed31444a9a97a248da2dfb3c1125",
+    "files": {
+      "research/ex1000/unification-66/README.md": "dc49204711b3d6b7e5ed033f3993af7e07d5e677",
+      "research/ex1000/unification-66/ManyStages.lean": "d84aa4790b7391d003638b351d715f737130dd73",
+      "research/ex1000/unification-66/ManyStages.log": "3b8cd9e66690728ff00f745e32c3c66fdb544ad1",
+      "research/ex1000/unification-66/audit.py": "7b50a1b010b4cc8904c84fe846f8d506734518bc",
+      "research/ex1000/unification-66/audit.log": "8536a4ca1d7d084891e0c60650aec7007d76a677",
+      "research/ex1000/unification-66/check.py": "4263d3fe53554f268f928da3b9429f668b679567",
+      "research/ex1000/unification-66/result.json": "2ba0fc07bbd9be0c326258cf773fbcb068128e0b",
+      "research/ex1000/unification-66/sat.py": "4b64ba961ad261af85f14bb6cee63625a5964a0f",
+      "research/ex1000/unification-66/sat.json": "a0d31e62c59c29d15aa34e291a55088f8e0460a1",
+      "research/ex1000/unification-66/benchmark.py": "746529fa5344fd537e50578a27fe6f5fbc2c4eec",
+      "research/ex1000/unification-66/bench-sorted.json": "8bf58b0e9d1a1ac82e2e6b7bdee5b6a9ec3451c2",
+      "research/ex1000/unification-66/bench-exhaustive.json": "43ff7339eed18b966ae3681acbf882a5f0533628"
+    }
+  },
+  "ledger": {
+    "blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+    "proved": 397,
+    "bounded": 412,
+    "refuted": 191,
+    "p0_remaining": 0,
+    "p1_remaining": 0,
+    "prior_original_mapped": 412,
+    "unmapped": 0,
+    "new_ex_ids": 0,
+    "new_general_theorem_count": 1
+  },
+  "model_extension": "Arbitrarily many serial stages with fixed support {1,2,3}, deadline n+1, fixed heterogeneous marginals",
+  "verification": {
+    "lean": 19,
+    "replayed_blobs": 12,
+    "grid_witnesses": 1555,
+    "subset_prefix_checks": 780,
+    "sat": 12,
+    "unsat": 45,
+    "smt_sat": 6,
+    "smt_unsat": 6,
+    "integration_finite": 28,
+    "integration_smt": 3
+  },
+  "remaining": "Arbitrary-stage lower endpoint, other thresholds, operational comparison and external review.",
+  "common_receipt": {
+    "sha": "732d3f93ee01b3c392a0fba13553364aa7f87e89",
+    "main": "732d3f93ee01b3c392a0fba13553364aa7f87e89",
+    "files": {
+      "research/ex1000/unification/66-receipt/README.md": "e69d60e6cfa1d5a08cbdff679d668dbf7803f3b3",
+      "research/ex1000/unification/66-receipt/receipt.json": "9b1f4acc552592ea526fcd1b33ef372a23e2e46e"
+    }
+  },
+  "previous_integration": "3b8285f7476e8c8a275770c658558c60086f7a24",
+  "comparison_baseline": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "comparison_inputs": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "matches_fixed_and_main": true
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "matches_fixed_and_main": true
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "matches_fixed_and_main": true
+    }
+  ],
+  "lw007": "open",
+  "lw009": "bounded replay",
+  "paper_revision": "None: synthetic conditions, paper's operational claims and measurements unchanged."
+}
