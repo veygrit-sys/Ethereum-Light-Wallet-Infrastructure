@@ -1,0 +1,126 @@
+{
+  "date_jst": "2026-12-24",
+  "id": "EX17-017",
+  "scope": "finite-seed causal projection of fixed complementary independent rates",
+  "original_ledger": {
+    "blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+    "counts": {
+      "proved": 397,
+      "bounded": 412,
+      "refuted": 191
+    },
+    "count_delta": 0
+  },
+  "specialist": {
+    "sha": "785f05cd0cd32d58269f3321f20cbe138d2824f5",
+    "files": [
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/Aggregate.lean",
+        "blob": "9022028222168bd3c7f67d0924e7e3413069c825"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/Aggregate.log",
+        "blob": "5b2f63fbde58f96aed6aebf4e36a0dccd7e541c3"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/Expanded.lean",
+        "blob": "dec5e9aafcb37ce9870600d13c1e6df224973213"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/Expanded.log",
+        "blob": "83e349dc937f663aefd95272795aad9685c79d1d"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/README.md",
+        "blob": "a913ce57ed7226e68ca8d551dafc38e0d041e73f"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/Seeds.lean",
+        "blob": "d76c61efbcdd212297f74bbed297b9e3ffc1226b"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/Seeds.log",
+        "blob": "8ab972382abd55e6db43643a11cdf87d914cee3f"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/Trace.lean",
+        "blob": "e094da68263a480a53afe634c500e6b0d0fe750c"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/Trace.log",
+        "blob": "51be124925e674c41d85c9c6df564aa152d886f5"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/audit.log",
+        "blob": "50a154f567c08ec53ededd6414f7a9c56c41c39d"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/audit.py",
+        "blob": "09b48c451369cf57692c2ab3816ec1764524d95c"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/check.py",
+        "blob": "706549b6695b3d4d36f2cf415533e837c4d07b2f"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/overlay.json",
+        "blob": "d831b32e41f075f05cf70f1b6040524443378a6e"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-57/result.json",
+        "blob": "9c24abcbb3ff6d9f14589dc8184fa5286a87748b"
+      }
+    ]
+  },
+  "common": {
+    "sha": "b4c9e2d2ef365a15195d2e64e8a0b3995a7ee764",
+    "files": [
+      {
+        "path": "research/ex1000/unification/57-receipt/README.md",
+        "blob": "39f5fbf01d40f44c60106ccfa8677a73d4212911"
+      },
+      {
+        "path": "research/ex1000/unification/57-receipt/receipt.json",
+        "blob": "e7553f963f7eeb0cfa47d32b58891d2bf030cb4e"
+      }
+    ]
+  },
+  "reference": {
+    "commit": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+    "sources": [
+      {
+        "id": "pinterface",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/replay/proof.py",
+        "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      },
+      {
+        "id": "winterface",
+        "repo": "Ethereum-Wallet-Recovery",
+        "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+        "path": "wallet/recovery.mjs",
+        "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      },
+      {
+        "id": "observation",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/live-mainnet/data/observations.json.gz",
+        "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      }
+    ],
+    "lw007": "open",
+    "lw009": "bounded"
+  },
+  "paper": "no_revision_trigger",
+  "validation": {
+    "new_lean": 50,
+    "replayed_lean": 30,
+    "smt": {
+      "sat": 1,
+      "unsat": 1
+    },
+    "cnf": "not_run"
+  }
+}

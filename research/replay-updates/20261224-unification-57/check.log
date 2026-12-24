@@ -1,0 +1,5 @@
+Fixed and main blobs matched for 14 specialist and 2 common files. The three pinned baseline inputs matched both fixed snapshots and latest relevant trees.
+50 added declarations audited, 30 pinned declarations replayed, reversed upper bound rejected.
+Exact policy-mixture check and Z3 result file replay matched.
+Integration regression: 28 finite checks and 3 SMT queries (one SAT, two UNSAT) for existing EX03 constraints.
+Original 1000 IDs: 397 proved, 412 bounded, 191 refuted.
