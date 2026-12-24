@@ -1,0 +1,5 @@
+Specialist and common blobs, original progress and three baseline inputs matched.
+28 new declarations audited; 80 pinned declarations replayed; flipped table choice rejected.
+270 laws and 1674 output probabilities, including exact six-slot greedy expectation, reproduced.
+Integration regression: 28 finite checks and three EX03 SMT queries. No mismatch.
+Coverage re-audit matched 200 models, 412 bounded mappings, 17 priorities and every original ledger row. P0 remaining 0, P1 remaining 0.
