@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　二費用配分の弦境界
+
+2件の個別対応を受領。限定412件中231件、残181件。統一研究19〜29の合計136件。[統合記録](replay-updates/20261224-unification-29/README.md)。
+
 ## 2026-12-24 JST　依存関係の閉包・連続休止・期限
 
 8件の個別対応を受領。限定412件中229件、残183件。統一研究19〜28の合計134件。[統合記録](replay-updates/20261224-unification-28/README.md)。
