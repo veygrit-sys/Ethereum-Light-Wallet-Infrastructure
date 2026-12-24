@@ -1,0 +1,4 @@
+'RouteBounds.roster_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteBounds.roster_endpoints' depends on axioms: [propext, Quot.sound]
+'RouteBounds.capped_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteBounds.capped_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,35 @@
+{
+  "case": "PW-A02-01-10",
+  "scope": "offline_synthetic",
+  "finite_configurations": 5460,
+  "finite_completions": 242602,
+  "malformed_rejected": 5,
+  "sat": {
+    "below": "UNSAT",
+    "lower_endpoint": "SAT",
+    "upper_endpoint": "SAT",
+    "above": "UNSAT"
+  },
+  "smt": {
+    "version": "4.13.3.0",
+    "claims": {
+      "below": "UNSAT",
+      "lower_endpoint": "SAT",
+      "upper_endpoint": "SAT",
+      "above": "UNSAT"
+    }
+  },
+  "benchmark": {
+    "roster_rows": 2048,
+    "evidence_rows": 1536,
+    "runs": 9,
+    "scan_reference": {
+      "median_ns": 45162324,
+      "peak_traced_bytes": 1248
+    },
+    "reconcile": {
+      "median_ns": 502766,
+      "peak_traced_bytes": 295568
+    }
+  }
+}
