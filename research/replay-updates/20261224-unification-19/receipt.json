@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-24 JST",
+  "previous_return": "94e9d2ca86b5a20a28b377c9c31acd77d443f3b3",
+  "previous_common": "6c98cdc9474be9a6fbc752034045caa39fea6f63",
+  "original_progress": {
+    "path": "research/ex1000/progress.tsv",
+    "blob": "d70b6f83f47304a9aac57eba38c0e777293bb329"
+  },
+  "previous_input_pin": {
+    "coverage": "3c2ab0fdb3b3b8caeee0c6897aee4ea086f9ec7b",
+    "remaining": "d9ef876eee46bff40acb081910a7ae1ebcf81bef"
+  },
+  "original_specialist_files": [
+    {
+      "path": "reports/06-20261223/ex1000/controls-20261224-0316/result.json",
+      "blob": "bc822743de95bf9c23b718d1ce6925c2e2f87125",
+      "commit": "f0c8b180521091d4c41b3d20f0c7ee39de89d1ba"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/controls-20261224-0330/result.json",
+      "blob": "850fc102b53791b1495f4de425c84c2a167f901c",
+      "commit": "c073b71e724161c9608c820a60229db3a24b804a"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/repeat-20261224-0350/results.jsonl",
+      "blob": "155d792f5aa0af1fb43a482ec5cfb0673c6654c0",
+      "commit": "b9b167c6f8e2f71884bb4af42022095eb9699846"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/repeat-20261224-0350/stoplp.json",
+      "blob": "0f1a6a22290a267bb28cb1a92c6276156b4ff0de",
+      "commit": "b9b167c6f8e2f71884bb4af42022095eb9699846"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/ex01-007/pareto.py",
+      "blob": "1f874b5b2e9052cbd72f97ac6af39376f724e9d4",
+      "commit": "57eb329bc98b1cc18d483c761473ea2d954235c2"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/verify_core.py",
+      "blob": "7acb946ff517fd9a1e987343126efb3ac2957225",
+      "commit": "57eb329bc98b1cc18d483c761473ea2d954235c2"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/finite-20261224-0350/results.jsonl",
+      "blob": "9b9f4e4949a942e47f3729c86875ba90dea9e3dc",
+      "commit": "92a789d19289e004db9b26e1cbe35171579c1a6a"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/functionality-20261224-0450/ex06-005.json",
+      "blob": "8ba454312ff3e164788230b6c5090b2628b89d34",
+      "commit": "b85b4f661e9294b2f007a87ac324390897816de0"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/functionality-20261224-0450/ex06-010.json",
+      "blob": "5ffc198a9fbc3f6937ec7bded4625b86cc9e696b",
+      "commit": "b85b4f661e9294b2f007a87ac324390897816de0"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/functionality-20261224-0450/ex06-015.json",
+      "blob": "d66f20becb2cf8cf85b5b945e0015f2344947ac7",
+      "commit": "b85b4f661e9294b2f007a87ac324390897816de0"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/functionality-20261224-0450/ex06-020.json",
+      "blob": "740693a80f2bb2b21608e928715a8d338f1fe6d2",
+      "commit": "b85b4f661e9294b2f007a87ac324390897816de0"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/functionality-20261224-0450/ex06-025.json",
+      "blob": "315d39e94d8e774c879ef00c97407cd82086e145",
+      "commit": "b85b4f661e9294b2f007a87ac324390897816de0"
+    }
+  ],
+  "prior_upstream_blobs_rechecked": 143,
+  "baseline": {
+    "commit": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+    "owner": "veygrit-sys",
+    "sources": [
+      {
+        "id": "pinterface",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/replay/proof.py",
+        "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      },
+      {
+        "id": "winterface",
+        "repo": "Ethereum-Wallet-Recovery",
+        "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+        "path": "wallet/recovery.mjs",
+        "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      },
+      {
+        "id": "observation",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/live-mainnet/data/observations.json.gz",
+        "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      }
+    ],
+    "checks": [
+      {
+        "id": "pinterface",
+        "pinned": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "main": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "ok": true
+      },
+      {
+        "id": "winterface",
+        "pinned": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "main": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "ok": true
+      },
+      {
+        "id": "observation",
+        "pinned": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "main": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "ok": true
+      }
+    ]
+  },
+  "upstream": [
+    {
+      "repo": "Ethereum-research",
+      "sha": "9a7b5bb310533606136c9ae57b9b819cedc80585",
+      "files": [
+        {
+          "path": "research/ex1000/unification/19/Functional.lean",
+          "blob": "17bf4aff68a440bed5a12df2f3b60029363b13c8"
+        },
+        {
+          "path": "research/ex1000/unification/19/Functional.log",
+          "blob": "bc6bd94bebb234f9501975c3a63f69a1ddb2da6b"
+        },
+        {
+          "path": "research/ex1000/unification/19/Observation.lean",
+          "blob": "23769ea7a0c5739474d0ff0a2a620d514464a813"
+        },
+        {
+          "path": "research/ex1000/unification/19/Observation.log",
+          "blob": "52c82d75ac941fcfd1f68ae04e9192edf837532e"
+        },
+        {
+          "path": "research/ex1000/unification/19/README.md",
+          "blob": "ddec99d603e3f95b04b2fba053cd522163cba9f3"
+        },
+        {
+          "path": "research/ex1000/unification/19/Stopped.lean",
+          "blob": "a99f24c9e5fa60ba67d04638ca4818023de457d2"
+        },
+        {
+          "path": "research/ex1000/unification/19/Stopped.log",
+          "blob": "64805bcf6e455b87181e812ee279a4d7e5671af9"
+        },
+        {
+          "path": "research/ex1000/unification/19/audit.log",
+          "blob": "e9ad5ae7d3ee077d38d83d62574d03bb22026f58"
+        },
+        {
+          "path": "research/ex1000/unification/19/audit.py",
+          "blob": "f91b298834eaa9d43be236941c410b5c3ec03525"
+        },
+        {
+          "path": "research/ex1000/unification/19/bridges.tsv",
+          "blob": "87cd0e67854a8ba8bacbb23617626adb60ea4586"
+        },
+        {
+          "path": "research/ex1000/unification/19/count.json",
+          "blob": "58aed57ce76ae8ed62011238fbe1031f6f67eda1"
+        },
+        {
+          "path": "research/ex1000/unification/19/count.py",
+          "blob": "47d8551e0fc18391b657fbd34389c414b83bbf00"
+        },
+        {
+          "path": "research/ex1000/unification/19/coverage.tsv",
+          "blob": "ded872a551db68e2cb2cf6e94f3c705c48439303"
+        },
+        {
+          "path": "research/ex1000/unification/19/remaining.tsv",
+          "blob": "b105f362a905d90203542c99038b9f77beb542d6"
+        }
+      ]
+    },
+    {
+      "repo": "Ethereum-Query-Privacy",
+      "sha": "1aae5a958427feb459867ac7b994b41cf3232487",
+      "files": [
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX05-011.json",
+          "blob": "abb053786fd512a62095063f156af968ef9db7cc"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX05-015.json",
+          "blob": "305bdec304aa8b620f7d23fea2c9856e8b61a7b3"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX05-016.json",
+          "blob": "fe6224064d618523d757c7c1ce332f8c5f1e5dc8"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX05-020.json",
+          "blob": "9f7c404a61025c0600f230731c59bbb3db17d4b3"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX05-021.json",
+          "blob": "15397016a700b61113d3c39a163e8de3c0e42042"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX05-025.json",
+          "blob": "5a249897d3092b2baca69b0571b27c1bd779ebab"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-001.json",
+          "blob": "e8862a696faef24241b5e0574448a1f046f34528"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-005.json",
+          "blob": "07e48d3d53cb2ed6bab34d2bb66f2b484da50bd0"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-006.json",
+          "blob": "4d567cb7f3a4ae62b3fb29f8fbe7eb19030762df"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-010.json",
+          "blob": "591dd8dda30bf2dc873e2ba0f0af6cd3bcb7a338"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-011.json",
+          "blob": "f415c6b5f77bbb1af086f85be6603bd6d4a750f2"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-015.json",
+          "blob": "3fb40f47971e4e8c6fef656a923516a2cd6432ef"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-016.json",
+          "blob": "9d7ea4c212dc1d38d45a0bf57ccc74589dafc94d"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-020.json",
+          "blob": "254ba9c9172db620980e473b7a8a98d64e4c75a3"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-021.json",
+          "blob": "6ce29743577d76a2053da6dd3a4bdd9413754e4d"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/EX06-025.json",
+          "blob": "736af4cfbeb4036984a4878c7f9b8ec771a30c78"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/README.md",
+          "blob": "8e3bde16c482fb2c7dda03605cb24c1e1186b99a"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/benchmark.json",
+          "blob": "05088b9f409325c50e638db47465df1a7647b035"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/benchmark.py",
+          "blob": "6ec990ce208b0c746399f975e2863f895250168a"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/functionality.py",
+          "blob": "93f4f709cabfbccf45be058bf1f37aef3082bb64"
+        },
+        {
+          "path": "reports/06-20261223/ex1000/unification-19/verify.py",
+          "blob": "fcdcdcf890b4550821caba99d0aca20deb755824"
+        }
+      ]
+    }
+  ]
+}

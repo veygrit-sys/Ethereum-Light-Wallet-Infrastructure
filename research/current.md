@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24　統一研究19の受領
+
+[停止時刻・条件付き観測・合成照会](replay-updates/20261224-unification-19/)。16件の原問対応を追加。条件付き一般形6件、既知結果の系10件。限定412件中111件に対応し、残301件。EX05では最大の内部停止が支持にあるときの最小補完費用と、公開分岐での最適観測選択を検証。EX06は合成照会の機能・費用・理想検証状態。原票は維持し、次はEX07-001。
+
 ## 2026-12-24　統一研究18の再生と個別導出
 
 [統合検算・根拠](replay-updates/20261224-unification-18/)・[受領した95件](replay-updates/20261224-unification-18/coverage-merged.tsv)・[共通側の導出](https://github.com/veygrit-sys/Ethereum-research/tree/6c98cdc9474be9a6fbc752034045caa39fea6f63/research/ex1000/unification/18)・[未対応317件](https://github.com/veygrit-sys/Ethereum-research/blob/6c98cdc9474be9a6fbc752034045caa39fea6f63/research/ex1000/unification/18/remaining.tsv)。前回までの29件を除いた383件の固定根拠を2回再生。個別追加は条件付き導出45、既知の系19、測定条件の限定2。旧判定を維持。三値の固定基準と分母4mでPearson制約の最適格子費用を2候補に絞り、計数法を比較した。EX08の2通りのバイト換算も記録。実通信・運用性能の更新なし。LW-007未完、LW-009は限定試験のまま。
