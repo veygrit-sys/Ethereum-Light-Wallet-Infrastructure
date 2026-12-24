@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　分散キャッシュの可視性
+
+10件を個別照合。限定412件中303件、残109件。合成キャッシュの最大版、保持差、事象集合包含を再現。 [統合記録](replay-updates/20261224-unification-37/README.md)。
+
 ## 2026-12-24 JST　入力受理・コピー・世代・期限
 
 10件を個別照合。限定412件中293件、残119件。対照試験の入力幅とコピー量の範囲を記録。 [統合記録](replay-updates/20261224-unification-36/README.md)。
