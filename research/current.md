@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　等間隔の出力長における評価距離
+
+EX08-022の等事前・等分母・固定平均で、連続した等間隔の有限支持なら任意の出力数でHellinger最適解がTV最適。疎な支持には第75回の反例がある。固定版の独立検算と統合回帰を受領。 [統合記録](replay-updates/20261224-unification-76/README.md)。
+
 ## 2026-12-24 JST　等しい事前確率での距離の最適解
 
 EX08-022の3出力の包含を任意の列和制約へ拡張。4出力では、等事前のままHellinger最適解のTVが2/5以上、TV最小が1/5となる例と無限族を証明。 [統合記録](replay-updates/20261224-unification-75/README.md)。

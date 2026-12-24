@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX08-022",
+  "specialist": {
+    "sha": "85262d20f5c9c01413756f9e9af15f3f88d5d472",
+    "main": "85262d20f5c9c01413756f9e9af15f3f88d5d472",
+    "files": {
+      "reports/06-20261223/ex1000/unification-76/README.md": "61bc7d1ed0a6b6db43dff3457f76c68ca1322906",
+      "reports/06-20261223/ex1000/unification-76/Midpoint.lean": "a1d953113da17d5d4dcd652e89cae9ef2d15724d",
+      "reports/06-20261223/ex1000/unification-76/Midpoint.log": "27222165b635377ab83502337753cf2c9ea241f3",
+      "reports/06-20261223/ex1000/unification-76/audit.py": "b0ec0d12fcb5f8e1351631e14c28cc3a1d3643d0",
+      "reports/06-20261223/ex1000/unification-76/audit.log": "45d85d9ef874031b070a4c6be51a94d1d76e9a62",
+      "reports/06-20261223/ex1000/unification-76/midpoint_check.py": "58f0942584117d06b77474edfb4d8b7f69009d18",
+      "reports/06-20261223/ex1000/unification-76/result.json": "f6215fc99e6a679508af6e2b1127e63caf74ad1d",
+      "reports/06-20261223/ex1000/unification-76/bench-all.json": "d9ddf9e435242c37b3ca72323114621b661849c1",
+      "reports/06-20261223/ex1000/unification-76/bench-pruned.json": "79fab5ba07a3407045ab1ccaa0c20bc0152e68ec"
+    }
+  },
+  "previous_common": "139559f6a3ba5ca94b011cd6897135ae098ea53f",
+  "previous_integration": "11dc88c663a0f5bb6dcec8e5dafd38b1e0c7896c",
+  "classification": "metric inclusion for equally spaced supports with fixed cost",
+  "ledger": {
+    "questions": 1000,
+    "unique": 1000,
+    "models": 200,
+    "counts": {
+      "bounded": 412,
+      "proved": 397,
+      "refuted": 191
+    },
+    "split": {
+      "P0": 450,
+      "P1": 550
+    },
+    "pending": {
+      "P0": 0,
+      "P1": 0
+    },
+    "coverage": 412,
+    "coverageUnique": 412,
+    "exactCoverage": true,
+    "coverageKinds": {
+      "known_corollary": 191,
+      "conditional": 190,
+      "previous": 29,
+      "measurement": 2
+    },
+    "blobs": [
+      "a6f9c14128ecd68452c5d38638576cd6f3288826",
+      "0d259f25f45fd465492593322e9f047cd047745b",
+      "08c3925236980f5d0e40eacee6bab422ea8a2b22",
+      "1a26e4b327da576dc9226c0449f79b0ffd423600",
+      "783c6950e9ab7bf1c07977371da9f34aa83087bc",
+      "3e2cc5bb4b0c308f096f085397de95d86ab572af",
+      "d70b6f83f47304a9aac57eba38c0e777293bb329"
+    ]
+  },
+  "evidence": {
+    "lean": 19,
+    "pinned_dependencies": 38,
+    "columns": 201978,
+    "strict_transfers": 82446,
+    "cost_groups": 1560,
+    "cnf": {
+      "sat": 1,
+      "unsat": 8
+    },
+    "smt": {
+      "sat": 1,
+      "unsat": 3
+    },
+    "fixed_replay": true
+  },
+  "limits": "equal priors, equal integer masses, contiguous equally spaced support; sparse counterexample remains",
+  "novelty": "fixed-cost equivalence not confirmed in primary literature",
+  "next": "test sparse supports and row-dependent costs separately",
+  "benchmark": {
+    "all": {
+      "evaluated": 1931,
+      "ms": 91.95
+    },
+    "pruned": {
+      "evaluated": 1254,
+      "ms": 106.29
+    },
+    "same_optimum": true
+  },
+  "common": {
+    "sha": "f71808043668b6d2df6bd163797eb5b9ed9ebc48",
+    "main": "f71808043668b6d2df6bd163797eb5b9ed9ebc48",
+    "files": {
+      "research/ex1000/unification/76-receipt/README.md": "abb61e5227ada9eb9a13a9740849b4564117789a",
+      "research/ex1000/unification/76-receipt/receipt.json": "a3f38da5d047fe17fd4009eb9a92133ff6dacd8a"
+    }
+  },
+  "pins": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "verified": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "verified": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "verified": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "regression": {
+    "path": "integration/ex_checks.py",
+    "blob": "17f4f6e1902e8a3629eb62c210e1de8adb7bb685",
+    "sat_checks": 28,
+    "smt_queries": 3
+  },
+  "paper": {
+    "version": "wallet v2.0 JA/EN",
+    "sections": [
+      21
+    ],
+    "status": "additional model recorded separately; paper decisions and measurements unaffected"
+  }
+}
