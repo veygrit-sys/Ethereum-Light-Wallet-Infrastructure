@@ -1,0 +1,89 @@
+{
+  "id": "EX35-020",
+  "old": "bounded",
+  "count_delta": 0,
+  "final_correspondence": 412,
+  "original_progress": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "prior": {
+    "commit": "8d9861aaa92e5f339070e203719afe6f4c88eda6",
+    "path": "research/ex1000/unification/08/README.md",
+    "blob": "93d0c74ba9e9542b1bd3c57b28b310f613f258b6"
+  },
+  "source": {
+    "repo": "Ethereum-State-Proof-Compression",
+    "sha": "54051e1caa18240966d6ddcff50e732249425e58",
+    "files": [
+      {
+        "path": "research/ex1000/unification-55/FairBits.lean",
+        "blob": "e75f5efaaaf552b81a3656b02c2df5ae796f6781"
+      },
+      {
+        "path": "research/ex1000/unification-55/README.md",
+        "blob": "538b1ca4e4f9c41a01a9b37ab3f0ffd80bb2e83e"
+      },
+      {
+        "path": "research/ex1000/unification-55/audit.log",
+        "blob": "2f0f7e6dd7fc0cd52491b8b7f8b972dce22a474b"
+      },
+      {
+        "path": "research/ex1000/unification-55/audit.py",
+        "blob": "86d17e3c0a0c47defa42d689cd9eb1b81ebb9b69"
+      },
+      {
+        "path": "research/ex1000/unification-55/check.py",
+        "blob": "0e97559154fb31c116c6118ed54409f106a8e4b1"
+      },
+      {
+        "path": "research/ex1000/unification-55/lean.log",
+        "blob": "bb88ad0b04adc3c74077acb2a79db4f04938884c"
+      },
+      {
+        "path": "research/ex1000/unification-55/result.json",
+        "blob": "91aac46f8d831af9257646b177392689f2abd5af"
+      }
+    ]
+  },
+  "verification": {
+    "lean": 8,
+    "exact_depth4_tables": 14827,
+    "original_exponents": 17,
+    "sat": "not_run",
+    "smt": "not_run"
+  },
+  "manuscript": "no change to the sampling probability or original scope",
+  "common": {
+    "sha": "abf8eb0eef1bed956c8f6336cdee328e8551efa6",
+    "files": [
+      {
+        "path": "research/ex1000/unification/55-receipt/README.md",
+        "blob": "b5d5ceff5755a57b7725f3b942a6d00341e8edab"
+      },
+      {
+        "path": "research/ex1000/unification/55-receipt/receipt.json",
+        "blob": "8958743aa4c92f424f1b3bd631d2354ca246fbc3"
+      }
+    ]
+  },
+  "prior_integration": "c85b0623e422761c1e011b5984647c13ed5d1cc3",
+  "baseline": {
+    "sha": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+    "pins": [
+      {
+        "id": "pinterface",
+        "expected": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "latest": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      },
+      {
+        "id": "winterface",
+        "expected": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "latest": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      },
+      {
+        "id": "observation",
+        "expected": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "latest": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      }
+    ]
+  },
+  "original_question_form": "fixed dyadic threshold; fair independent reads"
+}
