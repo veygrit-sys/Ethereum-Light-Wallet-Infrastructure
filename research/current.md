@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　指定期限だけを観測する標本生成
+
+指定深さmまでに終了したかだけを観測する場合、上限となる期限葉の両出力数を2ᵐ⁻ⁿで除した切り捨てが、任意のn≤mで同時達成できる。受理率1/3・m=2では1ビットで半分が終了、2ビットで3/4が終了。実際の停止深さを公開すると1ビット終了は不可能。Lean 13宣言、155条件、SAT 2/2、SMT 4/4。複数期限、一般の期限後継続、実時計測は対象外。 [専門証拠](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/tree/0598a7863627184391664ab53e2244c91cd9895f/research/ex1000/unification-83) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/2123fd794e8f9ab66d52c6a39b010a524744a1ec/research/ex1000/unification/83-receipt) [統合記録](replay-updates/20261224-unification-83/README.md)。
+
 ## 2026-12-24 JST　出力と停止深さの独立を課したビット費用
 
 出力を読取ビット数から独立にする場合、既約分母bに対する最小未終了確率は (2ⁿ mod b)/2ⁿ。全深さで達成する親子ラベルまで確認。受理率1/3で期待値8/3ビット、停止の独立性を課さない場合の2ビットと区別する。Lean 43宣言、58,311接頭辞、SAT 5/3、SMT 9/9。実装計時は合成30,000入力に限定。 [専門証拠](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/tree/82d51a392789e94533eb22e21f955434d704147a/research/ex1000/unification-82) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/a55075fcf095beac754f07bbbeebd61a9d67db52/research/ex1000/unification/82-receipt) [統合記録](replay-updates/20261224-unification-82/README.md)。
