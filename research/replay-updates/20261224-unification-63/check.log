@@ -1,0 +1,4 @@
+Re-read and checked 103 published files against current main plus fixed receipts. Checked original progress and all three reference input blobs.
+12 added Lean declarations and the false sufficiency mutation replayed. 819 exact model pairs and 6174 likelihood ratios matched.
+Replayed the benchmark on the same 12 inputs and reproduced the exact TV 19155097/45360000. Timing is measured independently.
+Integration regression: 28 finite checks and three EX03 SMT queries. Replayed ledger coverage: 1000 IDs, 200 models, 412 bounded correspondences, 17 priorities. P0 and P1 each have zero remaining adjudications.
