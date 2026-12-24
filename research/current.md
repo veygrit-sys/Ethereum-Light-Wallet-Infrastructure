@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　依存関係の閉包・連続休止・期限
+
+8件の個別対応を受領。限定412件中229件、残183件。統一研究19〜28の合計134件。[統合記録](replay-updates/20261224-unification-28/README.md)。
+
 ## 2026-12-24 JST　較正設計・評価分割・巡回配置
 
 8件の個別対応を受領。限定412件中221件、残191件。等費用の周期窓と合成較正の範囲。[統合記録](replay-updates/20261224-unification-27/README.md)。
