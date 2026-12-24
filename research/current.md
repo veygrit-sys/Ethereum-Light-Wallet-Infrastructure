@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　EX39・EX40の原問対応
+
+19件を個別照合し、限定412件の対応を完了。全1,000件の元判定を維持。 [EX39受領](replay-updates/20261224-unification-48/README.md)・[EX40受領](replay-updates/20261224-unification-49/README.md)。
+
 ## 2026-12-24 JST　復帰段階・容量・期限
 
 8件を個別照合。限定412件中393件、残19件。連続する今回の受領は162件。合成期限、段階、可視条件を検証。 [統合記録](replay-updates/20261224-unification-47/README.md)。
