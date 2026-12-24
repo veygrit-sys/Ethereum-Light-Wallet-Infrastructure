@@ -1,5 +1,11 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24　統一研究03形式化・05～07の差分受領
+
+[差分監査・一般形・実装比較](replay-updates/20261224-unification-06-07/) ・ [25固定ファイル](replay-updates/20261224-unification-06-07/pins.tsv) ・ [受領証拠](replay-updates/20261224-unification-06-07/receipt.json)
+
+EX17-017の全長Bellman最適性の形式化と、EX22-015の独立非負整数所要時間・期限残量DPの一般形を追加。50宣言の公理監査、SAT71、SMT12。EX08-022・EX17-020の受領再生も成功（新規加算なし）。元の1000問判定不変。392件は一般化・対応未完の索引数。保存版3入力不変、追加は合成検査器のみ。LW-007未完、LW-009限定、論文再発行なし。次はEX35-020。
+
 ## 2026-12-24　統一研究04
 
 [一般定理・実装比較・再現手順](replay-updates/20261224-unification-04/) ・ [68ファイルの固定先](replay-updates/20261224-unification-04/pins.tsv) ・ [一括検査結果](replay-updates/20261224-unification-04/results.txt)
