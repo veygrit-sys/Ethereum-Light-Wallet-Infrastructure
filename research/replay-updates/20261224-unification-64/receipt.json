@@ -1,0 +1,104 @@
+{
+  "date_jst": "2026-12-24",
+  "common": {
+    "sha": "8b31c2df46ae60db6b0f8c5f6f38d97363270a45",
+    "files": [
+      {
+        "path": "research/ex1000/unification/64-recovery/README.md",
+        "blob": "305b5287382b5326e520a42437569a881056412f"
+      },
+      {
+        "path": "research/ex1000/unification/64-recovery/Recovery.lean",
+        "blob": "408900ab5451b574b05717718824089d19146ce8"
+      },
+      {
+        "path": "research/ex1000/unification/64-recovery/Recovery.log",
+        "blob": "40416a3ba9567b51dee3b6edeea38a467ae6b36b"
+      },
+      {
+        "path": "research/ex1000/unification/64-recovery/audit.log",
+        "blob": "a1599bd1d2e953dd7ec897282991c9cb4ff53c43"
+      },
+      {
+        "path": "research/ex1000/unification/64-recovery/audit.py",
+        "blob": "c4be85174d944b654f06d94722f0bbaf8ce6e952"
+      },
+      {
+        "path": "research/ex1000/unification/64-recovery/check.py",
+        "blob": "4a6a735aa1536e92e624fbeea925d4ff9ba72d67"
+      },
+      {
+        "path": "research/ex1000/unification/64-recovery/result.json",
+        "blob": "8896d694bba8d7bcd029c98f2d832083248ac2d6"
+      }
+    ]
+  },
+  "prior_count_proof": {
+    "commit": "c18cc3f9dcecc11556f3ecb4f92f35c500be5d05",
+    "blob": "f66af2a2c36987f33d78e625595a8594dead737f"
+  },
+  "previous_integration": "c08ee4206b607e2c25323b055fa83c44535718ca",
+  "ledger": {
+    "blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+    "counts": {
+      "proved": 397,
+      "bounded": 412,
+      "refuted": 191
+    },
+    "delta": 0,
+    "p0_remaining": 0,
+    "p1_remaining": 0,
+    "bounded_map": 412,
+    "models": 200
+  },
+  "reference": {
+    "commit": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+    "sources": [
+      {
+        "id": "pinterface",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/replay/proof.py",
+        "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      },
+      {
+        "id": "winterface",
+        "repo": "Ethereum-Wallet-Recovery",
+        "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+        "path": "wallet/recovery.mjs",
+        "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      },
+      {
+        "id": "observation",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/live-mainnet/data/observations.json.gz",
+        "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      }
+    ]
+  },
+  "methods": {
+    "lean": {
+      "added": 5,
+      "replayed": 12
+    },
+    "exact": {
+      "models": 30,
+      "word_probabilities": 630
+    },
+    "smt": {
+      "sat": 1,
+      "unsat": 1
+    },
+    "cnf": "not_run"
+  },
+  "run_total": {
+    "lean": 159,
+    "cnf": 7,
+    "smt": 27
+  },
+  "paper": {
+    "status": "no_revision_trigger",
+    "latest_reviewed": "c58d377016b3db5a8a5ab45bb8ca1facdaecfc22"
+  }
+}

@@ -1,0 +1,4 @@
+Re-read the exact common source and new proof blobs on main. Original progress and the three saved comparison inputs matched their fixed blobs.
+5 added Lean declarations audited from the pinned sources, 12 dependency declarations replayed, modified recovery mass rejected.
+30 exact models, 630 word probabilities, and fixed SMT 1 SAT, 1 UNSAT reproduced.
+Integration regression: 28 finite checks and three EX03 SMT queries. No mismatch.
