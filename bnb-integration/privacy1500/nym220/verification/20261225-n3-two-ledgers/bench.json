@@ -1,0 +1,13 @@
+{
+  "rows": 83334,
+  "roster": 100000,
+  "runs": 7,
+  "sets": {
+    "median_ns": 7443418,
+    "peak_traced_bytes": 4850344
+  },
+  "bitmap": {
+    "median_ns": 11185958,
+    "peak_traced_bytes": 100321
+  }
+}
