@@ -1,0 +1,91 @@
+{
+  "source_commit": "0d5077e0933e8b81875c5048a646fc03c6bc0d12",
+  "common_files": [
+    {
+      "path": "research/ex1000/unification/17/JensenShannon.lean",
+      "blob": "cb5b7a7930362d7b0624147062b1283e514167b4"
+    },
+    {
+      "path": "research/ex1000/unification/17/README.md",
+      "blob": "cc4667b667a4790088593ca47d09610d061d1e15"
+    },
+    {
+      "path": "research/ex1000/unification/17/dependencies.json",
+      "blob": "ffb8ac46d58b20254b6cba834333969a6f16fb29"
+    },
+    {
+      "path": "research/ex1000/unification/17/build_entropy.py",
+      "blob": "a88076800a3f517e45eaa9b16d96501829dc1d61"
+    },
+    {
+      "path": "research/ex1000/unification/17/entropy-plan.tsv",
+      "blob": "f5e2ead9fefc93c23eb5e0c3c0d8d7bdae247d5d"
+    },
+    {
+      "path": "research/ex1000/unification/17/mathlib-entropy.json",
+      "blob": "b75d479a2e998b5ffafb23f5a81e4445b800d548"
+    },
+    {
+      "path": "research/ex1000/unification/17/lean.log",
+      "blob": "c05f633dc0bf9448b06f5abf66aa4c0e3feca568"
+    },
+    {
+      "path": "research/ex1000/unification/17/distance-dependency.log",
+      "blob": "5a3bd7dd7a9b8043687d171b531efe06b76c6f5a"
+    },
+    {
+      "path": "research/ex1000/unification/17/existence-dependency.log",
+      "blob": "673ebee7e2899c658f1f989813baa94dbfd90ebf"
+    },
+    {
+      "path": "research/ex1000/unification/17/hashes.txt",
+      "blob": "1bd76970c2cb75dd31a7953b8d640977490d739f"
+    }
+  ],
+  "specialist_commit": "0f508519106026aa9ee2abd8617d5d011c0e9b67",
+  "specialist_files": [
+    {
+      "path": "reports/06-20261223/ex1000/unification-17/README.md",
+      "blob": "c637b4dfc86a65ef83be0a743e2aeae8fdf4c4c2"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/unification-17/exact_js.py",
+      "blob": "b90b1a8b9fcfa24082a5ec2aa782aae42e6c08ef"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/unification-17/exact-js.json",
+      "blob": "893eaeb860a6627a586b4427079b1f6d5a0ea70e"
+    }
+  ],
+  "links": {
+    "common": "https://github.com/veygrit-sys/Ethereum-research/tree/0d5077e0933e8b81875c5048a646fc03c6bc0d12/research/ex1000/unification/17",
+    "specialist": "https://github.com/veygrit-sys/Ethereum-Query-Privacy/tree/0f508519106026aa9ee2abd8617d5d011c0e9b67/reports/06-20261223/ex1000/unification-17"
+  },
+  "scope": "equal priors, fixed average length, equally spaced finite support, common integer row mass; all Jensen–Shannon minimizers are TV-optimal; convex perspective sufficient condition, objective minimizer exists on each nonempty fiber",
+  "new_lean": 13,
+  "replayed_only_old_declarations": true,
+  "sat": "no new execution for JS",
+  "smt": "no new execution for JS",
+  "exact": {
+    "groups": 666,
+    "ordered_pairs": 376461,
+    "original_pairs": 2025,
+    "original_tv_minimizing_js_pairs": 77,
+    "uneven_control": {
+      "feasible_pairs": 122,
+      "minimizers": 6,
+      "js_minimizers_tv": "1/3",
+      "tv_minimum": "1/6"
+    }
+  },
+  "environment": {
+    "new_missing_modules_built": 59,
+    "manifest_sha256": "5cf779d0999659bbb596ec3e2d3b7807f64f9d0470d316220f857306ef455335",
+    "mathlib_tree": "5cf534e419522d7fdc7fb181577b690adc7170b4",
+    "asserted_pinned_sources_and_artifacts": true
+  },
+  "previous_receipt": "7d980939b2f035b2bf995b4e37b63c81d91077ab",
+  "progress_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "bounded_pending": 383,
+  "notes": "No independent peer review or novelty claim. Save as theory supplement in future revision. Existing RPC v3.0 already integrates the causal delta from 16."
+}
