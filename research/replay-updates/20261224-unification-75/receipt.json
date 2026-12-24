@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX08-022",
+  "specialist": {
+    "sha": "4eedea82976b300dbe46019dc27c6270d98e0cac",
+    "main": "4eedea82976b300dbe46019dc27c6270d98e0cac",
+    "files": {
+      "reports/06-20261223/ex1000/unification-75/README.md": "24333c4d9d5192c9f659ee21d5346ef31318cd57",
+      "reports/06-20261223/ex1000/unification-75/Sparse.lean": "75fed397ae61729193e2b6403674de55cd936df0",
+      "reports/06-20261223/ex1000/unification-75/Sparse.log": "7bcf4eef95dbfac332ef71d55eb975289ca61bec",
+      "reports/06-20261223/ex1000/unification-75/Triple.lean": "92b0378fa5a52f6a04978480e69edab12f78dbd4",
+      "reports/06-20261223/ex1000/unification-75/Triple.log": "8c3638c2bec5d2619afd3224b920fa1404cfb679",
+      "reports/06-20261223/ex1000/unification-75/Balance.lean": "0d56cbf90c196523ff5b9e7e2e1bbdf42dde6637",
+      "reports/06-20261223/ex1000/unification-75/Balance.log": "f0a0d3c4207ea32e749c4205acafea3d7ad7a1e4",
+      "reports/06-20261223/ex1000/unification-75/audit.py": "399c7b75302fc63a3cf34961f8d1fc27ccf6e40d",
+      "reports/06-20261223/ex1000/unification-75/audit.log": "1fb1e197255d2ce8987526a4e321b8d67882be90",
+      "reports/06-20261223/ex1000/unification-75/sparse_check.py": "917748781920023a473ed6e1eb4fbaaa8a20062a",
+      "reports/06-20261223/ex1000/unification-75/result.json": "0d4cc2d65a55cf98be462a9c3c0e36bf079e8cc7",
+      "reports/06-20261223/ex1000/unification-75/bench-rows.json": "9daa6ed38e3eb37b76e46892f6ff136c75a8f84c",
+      "reports/06-20261223/ex1000/unification-75/bench-columns.json": "39cf95e57efde5433cdc3cabeb61ad08ae6e1e02"
+    }
+  },
+  "previous_common": "8cbdbfc33999a94afbf1887ffa5483d341b56054",
+  "previous_integration": "cf97434eacc36f87ee7282370d838e99e6cffaf1",
+  "classification": "three-output generalization with column constraints; four-output equal-prior counterexamples",
+  "ledger": {
+    "questions": 1000,
+    "unique": 1000,
+    "models": 200,
+    "counts": {
+      "bounded": 412,
+      "proved": 397,
+      "refuted": 191
+    },
+    "split": {
+      "P0": 450,
+      "P1": 550
+    },
+    "pending": {
+      "P0": 0,
+      "P1": 0
+    },
+    "coverage": 412,
+    "coverageUnique": 412,
+    "exactCoverage": true,
+    "coverageKinds": {
+      "known_corollary": 191,
+      "conditional": 190,
+      "previous": 29,
+      "measurement": 2
+    },
+    "blobs": [
+      "a6f9c14128ecd68452c5d38638576cd6f3288826",
+      "0d259f25f45fd465492593322e9f047cd047745b",
+      "08c3925236980f5d0e40eacee6bab422ea8a2b22",
+      "1a26e4b327da576dc9226c0449f79b0ffd423600",
+      "783c6950e9ab7bf1c07977371da9f34aa83087bc",
+      "3e2cc5bb4b0c308f096f085397de95d86ab572af",
+      "d70b6f83f47304a9aac57eba38c0e777293bb329"
+    ]
+  },
+  "evidence": {
+    "lean": 23,
+    "pinned_dependencies": 32,
+    "three_column_pairs": 16280,
+    "three_column_cost_groups": 3504,
+    "four_column_inputs": 37,
+    "cnf": {
+      "sat": 4,
+      "unsat": 4
+    },
+    "smt": {
+      "sat": 10,
+      "unsat": 5
+    },
+    "fixed_replay": true
+  },
+  "limits": "equal-prior integer rows; arbitrary column-total constraints for three outputs, sparse supports for counterexample",
+  "novelty": "related metric inequalities; fixed-cost optimizer equivalence in literature unconfirmed",
+  "next": "test midpoint transfers on contiguous supports",
+  "common": {
+    "sha": "139559f6a3ba5ca94b011cd6897135ae098ea53f",
+    "main": "139559f6a3ba5ca94b011cd6897135ae098ea53f",
+    "files": {
+      "research/ex1000/unification/75-receipt/README.md": "c21a6731581f9ef573e9b35c9fd6729d3d56301a",
+      "research/ex1000/unification/75-receipt/receipt.json": "38968dced6932b0f163e7f7ed22f7b3f4189e73e"
+    }
+  },
+  "pins": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "verified": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "verified": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "verified": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "regression": {
+    "path": "integration/ex_checks.py",
+    "blob": "17f4f6e1902e8a3629eb62c210e1de8adb7bb685",
+    "sat_checks": 28,
+    "smt_queries": 3
+  }
+}
