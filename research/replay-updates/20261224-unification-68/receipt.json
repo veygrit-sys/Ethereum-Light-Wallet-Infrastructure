@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-24 JST",
+  "started_at": "2026-12-24T17:46:05+09:00",
+  "id": "EX22-015",
+  "source": {
+    "repository": "veygrit-sys/Ethereum-Wallet-Recovery",
+    "commit": "9326299a94da016a26a06ecfa1408888964281e8",
+    "files": {
+      "research/ex1000/unification-68/README.md": "4a74b6b4786bcc9bcaff626c1d506eecfd4f26cb",
+      "research/ex1000/unification-68/Flow.lean": "4387ea31d1f8541c64a96e33eff997b75618d216",
+      "research/ex1000/unification-68/Flow.log": "e116eac572e800ffab4c22ba1426034cc8d9ce92",
+      "research/ex1000/unification-68/audit.py": "420c19ff4c492ae9df68fb789caa1dbc31e2a50d",
+      "research/ex1000/unification-68/audit.log": "7b70398204f8cf8f57e49302d3f8241cf22a2b52",
+      "research/ex1000/unification-68/check.py": "286ff9c1d728f23404a78661d1527688e0755fea",
+      "research/ex1000/unification-68/result.json": "05b020ca93a16bd48896fc1581f41013de615c9e",
+      "research/ex1000/unification-68/sat.py": "d3638bd94b412cf3721d8fe38c91e4cc3947f866",
+      "research/ex1000/unification-68/sat.json": "6c1192811c544abcc492a21cf73477a13e72636a",
+      "research/ex1000/unification-68/tv.py": "60d5561d70d936bbe5ddb4357913b77f0cf9a6ae",
+      "research/ex1000/unification-68/tv.json": "f2fc68426cbb0fdf2b3e40582764b0d11a86259a",
+      "research/ex1000/unification-68/rescale.py": "50120a6fc8f1979679cb7d9c99f58c83b34d9d0d",
+      "research/ex1000/unification-68/rescale.json": "67c9a00fed63d9158262ec3aa78e7cfc8cb085aa",
+      "research/ex1000/unification-68/benchmark.py": "092377f902981983a083bc89a7983a9847ec052e",
+      "research/ex1000/unification-68/bench-flow.json": "8500eab8f191f66002e22af4290b2cec90f2ac01",
+      "research/ex1000/unification-68/bench-joint.json": "217ae32c5aeb4549045b62e7203868c5b8058a37"
+    }
+  },
+  "earlier_specialist_commits": [
+    "516a1e7c9c539bdd82885af98077eddc163590b2",
+    "fcd89e21349aed31444a9a97a248da2dfb3c1125",
+    "861fbb24ffdb74b5fe0e3561a249be8611fed205"
+  ],
+  "prior_common": "f9803df02ae895d553b71358bbbbb4a5dc9325af",
+  "ledger_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "ledger": {
+    "original_rows": 1000,
+    "original_distinct": 1000,
+    "coverage_rows": 412,
+    "coverage_unique": 412,
+    "ledger_history": 1004,
+    "ledger_distinct": 1000,
+    "missing_original": [],
+    "ledger_extras": [],
+    "models": 200,
+    "models_without_five_roles": [],
+    "total_states": {
+      "proved": 397,
+      "bounded": 412,
+      "refuted": 191
+    },
+    "bounded_missing": [],
+    "coverage_non_bounded": [],
+    "bounded_roles": {
+      "baseline": 195,
+      "reproduce": 200,
+      "counterexample": 9,
+      "optimization": 8
+    },
+    "priority": {
+      "P0": 450,
+      "P1": 550
+    },
+    "remaining": {},
+    "priority_open": {
+      "P0": 0,
+      "P1": 0
+    }
+  },
+  "prior_focus": {
+    "audit_blob": "052152d7a348a3fc7ec0dca80e6c1ee8042c20d3",
+    "selected": 17,
+    "conditional": 16,
+    "measurement_and_separate_proposition": 1,
+    "EX08_022": "original 09:50 full finite-grid formal statement confirmed",
+    "EX17_017": "long-horizon error and finite sum receipts rechecked",
+    "EX17_020": "finite rounding mutation receipt rechecked",
+    "EX35_020": "finite DDG-bit scope receipt rechecked"
+  },
+  "verified_scope": "Fixed stage marginals or constraints on them, arbitrary joint dependence, nonnegative discrete durations, finite serial horizon, integer deadline",
+  "verification": {
+    "new_lean": 19,
+    "new_lean_across_65_to_68": 82,
+    "new_EX_ids": 0,
+    "replayed_blobs": 16,
+    "sat": 12,
+    "unsat": 12,
+    "smt_sat": 40,
+    "smt_unsat": 40,
+    "path_witnesses": 90,
+    "distinct_reconstruction": 62,
+    "time_rescale_word_checks": 65520,
+    "independent_integration_finite": 28,
+    "independent_integration_smt": 3
+  },
+  "source_comparison": "The occupancy-measure construction is related to Manne 1959 / 1960, and the specialized Bernoulli tail thresholds to Rüger 1978; new scientific novelty not established.",
+  "remaining": "Runtime trace validation and implementation applicability; all-model logical equivalences; full individual formalization; independent review; EX22-013 control-comparison verification with fixed original assumptions.",
+  "common_receipt": {
+    "sha": "78e72eed04ac0d031d30bb7a63b019145490adcc",
+    "main": "78e72eed04ac0d031d30bb7a63b019145490adcc",
+    "files": {
+      "research/ex1000/unification/68-receipt/README.md": "4a8af90e9bce5a1143b85234d9053df14b42fed0",
+      "research/ex1000/unification/68-receipt/receipt.json": "a23feecf40ed15ad61ebb1e6db66a383a5bc2955"
+    }
+  },
+  "previous_integration": "cacecec48ec08298d4c2c6b7764d1a894f935d1e",
+  "rounds": [
+    {
+      "round": 65,
+      "expert": "516a1e7c9c539bdd82885af98077eddc163590b2",
+      "census": "267f2d302bb9efa0409305f916e786d8e91d23fc",
+      "prior_integration": "3b8285f7476e8c8a275770c658558c60086f7a24"
+    },
+    {
+      "round": 66,
+      "expert": "fcd89e21349aed31444a9a97a248da2dfb3c1125",
+      "census": "732d3f93ee01b3c392a0fba13553364aa7f87e89",
+      "prior_integration": "307f6d1870957cb0e72a983de531e6d95f6b7785"
+    },
+    {
+      "round": 67,
+      "expert": "861fbb24ffdb74b5fe0e3561a249be8611fed205",
+      "census": "55680440427c489d61358a84f64c91d058dbde9c",
+      "prior_integration": "cacecec48ec08298d4c2c6b7764d1a894f935d1e"
+    },
+    {
+      "round": 68,
+      "expert": "9326299a94da016a26a06ecfa1408888964281e8",
+      "census": "78e72eed04ac0d031d30bb7a63b019145490adcc",
+      "prior_integration": null
+    }
+  ],
+  "fixed_baseline": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "comparison_sources": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "main": "0de8e57a59acf75350614a2729d2b49bc5b4858d",
+      "actual": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "main": "9326299a94da016a26a06ecfa1408888964281e8",
+      "actual": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "main": "0de8e57a59acf75350614a2729d2b49bc5b4858d",
+      "actual": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "lw007": "open",
+  "lw009": "bounded",
+  "paper_revision": "The latest dedicated integrated light-wallet paper v2.0 was reviewed. The operational claims, archived data and measured comparison are unchanged. The separate RPC v3.7 branch of research was checked, unrelated to serial recovery deadline probabilities."
+}

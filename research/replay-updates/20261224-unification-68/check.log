@@ -1,0 +1,6 @@
+Pinned specialist and canonical main: 16 blobs verified. Pinned common receipt: 2 blobs verified.
+19 Lean declarations compiled and audited, wrong absorbing-cap mutation rejected. Replay 4.793 s wall time.
+90 exact path reconstructions and fixed-row QF_LRA (24 SAT, 24 UNSAT). Replay 0.754 s wall time, identical output.
+Variable marginal budgets: 16 SAT and 16 UNSAT. Finite saturation CNF: 12 SAT and 12 UNSAT. Exact time rescaling: 65,520 words. All saved results identical.
+Integration regression: 28 finite checks and three EX03 SMT queries. Three saved comparison input blobs unchanged.
+Canonical current ledger has 1000 ID states from 1004 rows, all original IDs and 412 bounded coverage links verified.
