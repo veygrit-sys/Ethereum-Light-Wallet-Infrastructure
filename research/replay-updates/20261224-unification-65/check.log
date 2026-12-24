@@ -1,0 +1,5 @@
+Pinned specialist and canonical main verified, 14 blobs; pinned common receipt verified, 2 blobs.
+Lean 21 declarations audited, strict lower-bound mutation rejected; replay wall time 12.344 s.
+Exact grid 4618, Z3 12 SAT, 12 UNSAT; replay wall time 2.367 s.
+CaDiCaL 7 SAT, 6 UNSAT; every result cross-checked against 512 Boolean assignments. Replay identical.
+Integration regression: 28 finite checks and 3 EX03 SMT queries. Three saved comparison inputs unchanged.
