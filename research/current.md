@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　隣接分布を保つ期限超過フロー削減
+
+吸収する期限超過のフローを、直前値と当段値ごとの周辺分布から生存フローを引いた残差に置き換えた。隣接表の整合性と生存行・列容量により全履歴と同じ生存終端分布を再現する。合成18工程の範囲は両方式[0,1/5]、変数711→579、7反復中央値27.98→10.43 ms。ラベル消去と容量を等式にする誤変異は別々に検出。Lean 16宣言、厳密225構成、SAT 3/1、SMT 31/31。既存復帰実装とネットワークの測定は対象外。 [専門証拠](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/tree/4e74aaae7865425b7161e7e80fcb2bbf8f5cf2c9/research/ex1000/unification-79) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/adaa8c02579cec876a22194fd779e69d19e24818/research/ex1000/unification/79-receipt) [統合記録](replay-updates/20261224-unification-79/README.md)。
+
 ## 2026-12-24 JST　隣接工程時間の分布を保存する復帰フロー
 
 有限DAGで隣接する工程時間の同時分布を固定した場合、履歴分布と状態遷移フローの間で、全隣接周辺分布および終端状態の分布を両方向に保存する。公平な二値3工程の締切ゼロ達成率は0〜1/4、全工程独立なら1/8。元の独立分布の原問は別に維持。9工程の同一人工入力は19,683変数と306変数で同じ区間[0, 5/12]を再現した。実装の本番速度比較は対象外。固定範囲のLean 11宣言、厳密有理数225照合、SAT 3/5、SMT 16/16、統合回帰28 SAT・3 SMT。 [専門証拠](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/tree/22ed9c49db8345b59139cdeccac403378af49438/research/ex1000/unification-78) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/0dc2de85c9fdec2d28947ef7213fb7ad9f9614a9/research/ex1000/unification/78-receipt) [統合記録](replay-updates/20261224-unification-78/README.md)。
