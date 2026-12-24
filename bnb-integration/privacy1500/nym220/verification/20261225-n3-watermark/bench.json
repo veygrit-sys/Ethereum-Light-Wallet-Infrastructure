@@ -1,0 +1,13 @@
+{
+  "input_rows": 50000,
+  "attempt_domain": 100000,
+  "runs": 9,
+  "set": {
+    "median_ns": 10394324,
+    "peak_traced_bytes": 4328048
+  },
+  "bitmap": {
+    "median_ns": 8345995,
+    "peak_traced_bytes": 102064
+  }
+}

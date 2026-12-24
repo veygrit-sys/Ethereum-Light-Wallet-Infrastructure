@@ -1,0 +1,13 @@
+{
+  "positions_checked": 961,
+  "invalid_inputs_rejected": 5,
+  "unknown_closure_held": true,
+  "example_missing": {
+    "a": 0,
+    "b": 2
+  },
+  "example_P7_D1_U2": [
+    "7/12",
+    "11/12"
+  ]
+}
