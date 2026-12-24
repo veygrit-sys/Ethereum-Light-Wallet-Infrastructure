@@ -1,0 +1,4 @@
+Specialist receipt and common receipt blobs, original progress and three saved baseline inputs matched.
+15 declarations compiled and audited from the pinned source. Reversed KL inequality rejected.
+32 KL product identities, 16 affinity identities, TV n=1..8, and 1 SAT plus 1 UNSAT reproduced.
+Integration regression: 28 finite checks and three EX03 SMT queries. No mismatch.
