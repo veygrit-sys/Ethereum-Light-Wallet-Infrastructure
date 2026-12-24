@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX35-020",
+  "specialist": {
+    "sha": "a68167b18d90ac82eb85304915993517b0876b34",
+    "main": "a68167b18d90ac82eb85304915993517b0876b34",
+    "files": {
+      "research/ex1000/unification-74/README.md": "3f324ddc284581a1bc49727a19ac55e23792224f",
+      "research/ex1000/unification-74/Dyadic.lean": "168211e83835b4cd93dd94709dce97755b05ace1",
+      "research/ex1000/unification-74/Dyadic.log": "fef1ab6a65bb75baea0eba6e15c4cdc376dd7a28",
+      "research/ex1000/unification-74/audit.py": "c164e63a423e008b36c07db556cd7e850e1b0a7c",
+      "research/ex1000/unification-74/audit.log": "300bbe4bfdc080bb7f66c367ecdf0f21abdc9395",
+      "research/ex1000/unification-74/dyadic_check.py": "9c778e46c1a2265953151dca30c66888f0fb11e6",
+      "research/ex1000/unification-74/result.json": "7b62fe2f1a4bea4eede93d729380efa7d5e7ed9c",
+      "research/ex1000/unification-74/benchmark.json": "1dd108a4ec431a13f4149c429c9e771690934820"
+    }
+  },
+  "previous_common": "15aeee0903659c44f35fee70191f16af45b786c3",
+  "previous_integration": "28fd6239d2cc288d79bd6f4bdccd9c60512fad0a",
+  "classification": "two-outcome fair-bit cost optimized over a closed acceptance interval",
+  "ledger": {
+    "questions": 1000,
+    "unique": 1000,
+    "models": 200,
+    "counts": {
+      "bounded": 412,
+      "proved": 397,
+      "refuted": 191
+    },
+    "split": {
+      "P0": 450,
+      "P1": 550
+    },
+    "pending": {
+      "P0": 0,
+      "P1": 0
+    },
+    "coverage": 412,
+    "coverageUnique": 412,
+    "exactCoverage": true,
+    "coverageKinds": {
+      "known_corollary": 191,
+      "conditional": 190,
+      "previous": 29,
+      "measurement": 2
+    },
+    "blobs": [
+      "a6f9c14128ecd68452c5d38638576cd6f3288826",
+      "0d259f25f45fd465492593322e9f047cd047745b",
+      "08c3925236980f5d0e40eacee6bab422ea8a2b22",
+      "1a26e4b327da576dc9226c0449f79b0ffd423600",
+      "783c6950e9ab7bf1c07977371da9f34aa83087bc",
+      "3e2cc5bb4b0c308f096f085397de95d86ab572af",
+      "d70b6f83f47304a9aac57eba38c0e777293bb329"
+    ]
+  },
+  "evidence": {
+    "lean": 11,
+    "pinned_dependencies": 8,
+    "rational_intervals": 1200,
+    "truth_tables": 65536,
+    "cnf": {
+      "sat": 13,
+      "unsat": 11
+    },
+    "smt": {
+      "sat": 52,
+      "unsat": 8
+    },
+    "fixed_replay": true
+  },
+  "limits": [
+    "independent fair single-bit draws",
+    "finite decision trees",
+    "no claim about fixed seeds, physical calls or other observables"
+  ],
+  "novelty": "specialized application of known entropy-optimal sampling",
+  "common": {
+    "sha": "8cbdbfc33999a94afbf1887ffa5483d341b56054",
+    "main": "8cbdbfc33999a94afbf1887ffa5483d341b56054",
+    "files": {
+      "research/ex1000/unification/74-receipt/README.md": "516159ae587b3e99d35b75fcdae946979d389b55",
+      "research/ex1000/unification/74-receipt/receipt.json": "4ee8bcc7ac215fb445f670f56032f091838e7ede"
+    }
+  },
+  "pins": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "verified": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "verified": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "verified": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "regression": {
+    "path": "integration/ex_checks.py",
+    "blob": "17f4f6e1902e8a3629eb62c210e1de8adb7bb685",
+    "sat_checks": 28,
+    "smt_queries": 3
+  }
+}
