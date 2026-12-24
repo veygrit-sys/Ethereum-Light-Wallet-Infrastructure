@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　更新過程・固定位相・観測分割
+
+8件の個別対応を受領。限定412件中203件、残209件。観測と補完を固定した合成モデルの範囲。[統合記録](replay-updates/20261224-unification-25/README.md)。
+
 ## 2026-12-24 JST　補助情報の歪みと単位時間配置
 
 16件の個別対応を受領。限定412件中195件、残217件。合成の離散格子、単位時間の配置、固定真偽表の範囲。[統合記録](replay-updates/20261224-unification-24/README.md)。
