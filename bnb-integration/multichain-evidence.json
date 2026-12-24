@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25 JST",
+  "baselineCommit": "ec0615ee4a2e822565283d4740dffb6c39bb7531",
+  "node": "24.24.0",
+  "newNetworkIds": [8453, 84532, 196, 1952, 2818, 2910],
+  "sdkTests": {"passed": 37, "failed": 0},
+  "syntheticRecovery": {"contexts": 12, "mockVerifier": true, "pinnedBlobVerified": true},
+  "proxyHostnameRejectionTests": {"passed": 10, "realNym": "not_run"},
+  "liveReadOnly": [
+    {"network":"base","curlCode":6,"responseBytes":0},
+    {"network":"base-sepolia","curlCode":6,"responseBytes":0},
+    {"network":"xlayer","curlCode":6,"responseBytes":0},
+    {"network":"xlayer-testnet","curlCode":6,"responseBytes":0},
+    {"network":"morph","curlCode":6,"responseBytes":0},
+    {"network":"morph-hoodi","curlCode":6,"responseBytes":0}
+  ],
+  "liveStatus": "blocked by DNS, no network performance or chain verification asserted",
+  "benchmark": {
+    "slotEvaluations": 10000000,
+    "scope": "deterministic synthetic grid, same existing benchmark, not live RPC",
+    "oneSlotTV": [0.4, 0.3, 0.2, 0.1, 0],
+    "idleCover": [0, 0.25, 0.5, 0.75, 1],
+    "maximumObservedRssBytes": 75235328
+  },
+  "lean": "not_run; sealed environment unavailable",
+  "finalityAndProof": "not verified on any new chain",
+  "paidContracts": 0,
+  "realTransactions": 0,
+  "hostedCI": "not_run"
+}

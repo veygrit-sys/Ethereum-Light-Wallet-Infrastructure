@@ -2,6 +2,10 @@
 
 Development bootstrap, 2026-12-25 JST. Read-only, no secrets, transactions, paid endpoints, or installation of paid services. The existing integration hub and four specialist repositories retain ownership. No new repository or duplicated upstream implementation. All five repositories are private; publication requires separate review and authorization.
 
+## Multi-chain extension
+
+The existing adapter now includes Base, X Layer and Morph mainnet/testnet. See [network registry, roadmap and boundaries](MULTICHAIN.md) and [extension test receipt](multichain-evidence.json). The original BNB receipt below is retained as historical evidence.
+
 ## Reproduce
 
 Node 24.24.0 and curl; no npm dependencies, no package download. TypeScript runs using built-in stripping (not a full static type check).
@@ -31,7 +35,7 @@ See audit-pins.json for inspected commits and blob IDs. The integration project'
 
 ## Functional boundary
 
-The registry supports BSC 56/97 and opBNB 204/5611 (main/test); Ethereum 1 and Sepolia 11155111 are available for injected transport tests only. Public BNB endpoints follow the official BSC and opBNB docs. No account keys or transaction APIs. An observed balance is an untrusted RPC observation only, even when chain ID and block hash agree. Never display as verified or use as a trusted root. BSC validator/finality verification and opBNB settlement/output-root verification are separate future gates; EIP-1186 proof validation and cross-chain cache keys also require independent fixtures.
+The registry supports BSC 56/97, opBNB 204/5611, Base 8453/84532, X Layer 196/1952 and Morph 2818/2910 (main/test); Ethereum 1 and Sepolia 11155111 are available for injected transport tests only. Public RPC endpoints follow the official network docs. No account keys or transaction APIs. An observed balance is an untrusted RPC observation only, even when chain ID and block hash agree. Never display as verified or use as a trusted root. Each network's validator/finality or settlement/output-root verification is a separate future gate; EIP-1186 proof validation and cross-chain cache keys also require independent fixtures.
 
 Nym standalone SOCKS5 client can supply a loopback SOCKS endpoint. The transport uses SOCKS5 hostname forwarding and refuses fallback, redirects and transaction methods. Test verifies proxy receipt of target hostname and rejection of an unavailable path. It does not establish that the proxy is a Nym client. See the official developer docs; use an already available free/authorized client only. No live mixnet test, account creation, or paid subscription here.
 

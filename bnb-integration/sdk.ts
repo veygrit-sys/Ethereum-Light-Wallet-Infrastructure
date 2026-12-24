@@ -7,7 +7,14 @@ export const networks = Object.freeze({
   'bsc-testnet': { chainId: 97, rpc: 'https://bsc-testnet-dataseed.bnbchain.org' },
   'opbnb': { chainId: 204, rpc: 'https://opbnb-mainnet-rpc.bnbchain.org' },
   'opbnb-testnet': { chainId: 5611, rpc: 'https://opbnb-testnet-rpc.bnbchain.org' },
+  'base': { chainId: 8453, rpc: 'https://mainnet.base.org' },
+  'base-sepolia': { chainId: 84532, rpc: 'https://sepolia.base.org' },
+  'xlayer': { chainId: 196, rpc: 'https://rpc.xlayer.tech' },
+  'xlayer-testnet': { chainId: 1952, rpc: 'https://testrpc.xlayer.tech/terigon' },
+  'morph': { chainId: 2818, rpc: 'https://rpc-bgw.morph.network' },
+  'morph-hoodi': { chainId: 2910, rpc: 'https://rpc-hoodi-bgw.morph.network' },
 } as const);
+for (const cfg of Object.values(networks)) Object.freeze(cfg);
 export type Network = keyof typeof networks;
 export type Transport = (body: string) => Promise<string>;
 const methods = new Set(['eth_chainId', 'eth_blockNumber', 'eth_getBlockByNumber', 'eth_getBalance', 'eth_getProof']);

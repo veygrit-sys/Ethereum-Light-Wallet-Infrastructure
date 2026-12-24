@@ -33,6 +33,38 @@ test('wrong chain and reorg rejected', async () => {
   await assert.rejects(createReader('bsc', fixture(1)).observe(addr), /chain mismatch/);
   await assert.rejects(createReader('bsc', fixture(56,true)).observe(addr), /block changed/);
 });
+test('unique chain IDs and immutable HTTPS endpoint registry', () => {
+  const all = Object.values(networks);
+  assert.equal(new Set(all.map(c => c.chainId)).size, all.length);
+  assert.ok(Object.isFrozen(networks));
+  for (const cfg of all) {
+    assert.ok(Object.isFrozen(cfg));
+    if (cfg.rpc) {
+      const u = new URL(cfg.rpc);
+      assert.equal(u.protocol, 'https:');
+      assert.equal(u.username + u.password + u.search + u.hash, '');
+    }
+  }
+  assert.equal(networks['xlayer-testnet'].rpc, 'https://testrpc.xlayer.tech/terigon');
+  assert.equal(networks['morph-hoodi'].chainId, 2910);
+  assert.equal(networks['base-sepolia'].chainId, 84532);
+});
+for (const [name, cfg] of Object.entries(networks)) {
+  if (!cfg.rpc) continue;
+  test('strict wrong-chain rejection and raw transaction denial: ' + name, async () => {
+    const key = name as keyof typeof networks;
+    let chainCalls = 0;
+    const wrong = fixture(cfg.chainId + 1);
+    await assert.rejects(createReader(key, async body => {
+      chainCalls++;
+      return wrong(body);
+    }).observe(addr), /chain mismatch/);
+    assert.equal(chainCalls, 1);
+    await assert.rejects(curlTransport(key,'direct')(JSON.stringify({
+      jsonrpc:'2.0',id:1,method:'eth_sendRawTransaction',params:['0x00']
+    })), /read-only/);
+  });
+}
 test('forbidden call rejected before transport', async () => {
   let called = 0;
   const reader = createReader('bsc', async () => { called++; return ''; });
@@ -52,7 +84,9 @@ test('cover baseline never skips real requests over bounded grid', () => {
   assert.equal(coverSlot(false,1,0.999),true);
   assert.throws(()=>coverSlot(false,NaN,0));
 });
-test('SOCKS5 hostname forwarded and proxy rejection fails closed', async () => {
+for (const [name, cfg] of Object.entries(networks)) {
+  if (!cfg.rpc) continue;
+  test('SOCKS5 hostname forwarded and failure closed: ' + name, async () => {
   let received = '';
   const server = net.createServer(socket => {
     let state = 0;
@@ -71,7 +105,9 @@ test('SOCKS5 hostname forwarded and proxy rejection fails closed', async () => {
   await new Promise<void>(resolve=>server.listen(0,'127.0.0.1',resolve));
   try {
     const port = (server.address() as net.AddressInfo).port;
-    await assert.rejects(createReader('bsc',curlTransport('bsc','nym-socks',port)).observe(addr), /transport failed/);
-    assert.equal(received,'bsc-dataseed.bnbchain.org');
+    const key = name as keyof typeof networks;
+    await assert.rejects(createReader(key,curlTransport(key,'nym-socks',port)).observe(addr), /transport failed/);
+    assert.equal(received,new URL(cfg.rpc!).hostname);
   } finally { await new Promise<void>((resolve,reject)=>server.close(e=>e?reject(e):resolve())); }
-});
+  });
+}

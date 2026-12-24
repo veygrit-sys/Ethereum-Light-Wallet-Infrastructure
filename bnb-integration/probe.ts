@@ -1,8 +1,9 @@
 import { networks, createReader, curlTransport } from './sdk.ts';
 import { performance } from 'node:perf_hooks';
 const [name, mode, flag] = process.argv.slice(2);
-if (!name || !Object.hasOwn(networks,name) || !['direct','nym-socks'].includes(mode) || flag !== '--live-read-only')
-  throw new Error('usage: node probe.ts bsc|bsc-testnet|opbnb|opbnb-testnet direct|nym-socks --live-read-only');
+const available = Object.entries(networks).filter(([, cfg]) => cfg.rpc).map(([key]) => key);
+if (!name || !available.includes(name) || !['direct','nym-socks'].includes(mode) || flag !== '--live-read-only')
+  throw new Error('usage: node probe.ts ' + available.join('|') + ' direct|nym-socks --live-read-only');
 const network = name as keyof typeof networks;
 const underlying = curlTransport(network, mode as 'direct'|'nym-socks', Number(process.env.NYM_SOCKS_PORT ?? '1080'));
 let calls=0, requestBytes=0, responseBytes=0;

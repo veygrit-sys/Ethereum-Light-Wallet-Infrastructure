@@ -27,4 +27,4 @@ for(const {chainId} of Object.values(networks)){
   trust={finalized:{...anchor,revision:2},committed:anchor};
   assert.equal(check.read(),null);
 }
-console.log('PASS: pinned upstream recovery policy, 6 synthetic chain contexts; mock verifier only');
+console.log('PASS: pinned upstream recovery policy, ' + Object.keys(networks).length + ' synthetic chain contexts; mock verifier only');
