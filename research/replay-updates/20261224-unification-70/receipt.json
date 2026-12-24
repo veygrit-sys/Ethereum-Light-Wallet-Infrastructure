@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX22-015",
+  "classification": "conditional extension to fixed precedence DAG; original adjudication preserved",
+  "original_progress_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "parent_common": "78e72eed04ac0d031d30bb7a63b019145490adcc",
+  "specialist": {
+    "sha": "996f119541bb11d0ec6015bb72e72b180beb83b2",
+    "main": "996f119541bb11d0ec6015bb72e72b180beb83b2",
+    "files": {
+      "research/ex1000/unification-70/README.md": "fd4cb1c446cd8bd76d83305f3bad4ec67ac8b5b0",
+      "research/ex1000/unification-70/Frontier.lean": "9b79d9b0e5b14ad1dbcc09526da6c7b36439fdaa",
+      "research/ex1000/unification-70/Frontier.log": "7792f28d6cbe2e5e8846599cad6eca53dc65890d",
+      "research/ex1000/unification-70/audit.py": "09e22315f664fde7dae9cda6f03680ad09d33a1f",
+      "research/ex1000/unification-70/audit.log": "9d83ee82bc35ec05f4eb490c6630efe10cf9f947",
+      "research/ex1000/unification-70/check.py": "19033f3525d41257631f721de239f2751a48954b",
+      "research/ex1000/unification-70/result.json": "d8990fedf2e3735581ee0d2e292d3181783a683a",
+      "research/ex1000/unification-70/sat.py": "7e4be43285ec6849c8d4bd587bbd4351e2202207",
+      "research/ex1000/unification-70/sat.json": "0fc73fb9f6002f6a513d3129af28a4b3d3b13661",
+      "research/ex1000/unification-70/benchmark.py": "9cbbea458951954d5f6b3af4070e3b23d0a8d7db",
+      "research/ex1000/unification-70/bench-flow.json": "f7b65b82126e3d2b2c5a3a75d8fa33fb384aa959",
+      "research/ex1000/unification-70/bench-joint.json": "6c0c578c9b53d3f5050312d4f408de468c0b5533",
+      "research/ex1000/unification-70/gate.json": "c53f828feea0e3bbb7caa0fd075cae1ffa283616",
+      "research/ex1000/unification-70/gate-pins.json": "fdec2d6ce68a9c28d8e3b517659dbab52b9132db",
+      "research/ex1000/unification-70/overlay.json": "d831b32e41f075f05cf70f1b6040524443378a6e"
+    }
+  },
+  "comparison": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "verification": {
+    "lean_added": 7,
+    "pinned_lean_rechecked": 19,
+    "dags": 75,
+    "deadline_events": 48267,
+    "rational_reconstructions": 60,
+    "cnf": {
+      "sat": 12,
+      "unsat": 12
+    },
+    "lra": {
+      "sat": 20,
+      "unsat": 20
+    },
+    "replay": "proof, exact results and SAT certificates reproduced from specialist blobs"
+  },
+  "novelty": "related primary work; exact literature equivalence unresolved",
+  "next": "check whether the absorbing failure row can be eliminated with exact marginal reconstruction",
+  "common": {
+    "sha": "813e1213f49875c5d352d1339b5cc6b30b0dc28d",
+    "main": "813e1213f49875c5d352d1339b5cc6b30b0dc28d",
+    "files": {
+      "research/ex1000/unification/70-receipt/README.md": "dacc5a2cdb6ea11d8ccba5f079b0ded5bfdaaab3",
+      "research/ex1000/unification/70-receipt/receipt.json": "e6b0e76c338fbbbe4b1c26f62a5b67e282809cb8"
+    }
+  },
+  "baseline": {
+    "commit": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+    "docs_blob": "b6a746510a7a49c54a154ddb100bd8242c1b59b9",
+    "inputs": [
+      {
+        "id": "pinterface",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/replay/proof.py",
+        "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "verified": [
+          "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+          "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+        ]
+      },
+      {
+        "id": "winterface",
+        "repo": "Ethereum-Wallet-Recovery",
+        "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+        "path": "wallet/recovery.mjs",
+        "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "verified": [
+          "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+          "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+        ]
+      },
+      {
+        "id": "observation",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/live-mainnet/data/observations.json.gz",
+        "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "verified": [
+          "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+          "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+        ]
+      }
+    ],
+    "status": "all three saved inputs match latest main blobs; no input replay needed"
+  },
+  "regression": {
+    "path": "integration/ex_checks.py",
+    "blob": "17f4f6e1902e8a3629eb62c210e1de8adb7bb685",
+    "sat": 28,
+    "smt": 3
+  },
+  "paper": "no revised empirical comparison or operational validation"
+}
