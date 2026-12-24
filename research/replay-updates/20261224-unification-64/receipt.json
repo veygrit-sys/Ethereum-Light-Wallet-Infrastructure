@@ -100,5 +100,30 @@
   "paper": {
     "status": "no_revision_trigger",
     "latest_reviewed": "c58d377016b3db5a8a5ab45bb8ca1facdaecfc22"
+  },
+  "priority_replay": {
+    "id": "EX17-017",
+    "kind": "existing inverse and deterministic label sufficiency/necessity in its small odds range",
+    "commit": "8b31c2df46ae60db6b0f8c5f6f38d97363270a45",
+    "files": [
+      {
+        "path": "research/ex1000/unification/causal-20261224/inverse/Inverse.lean",
+        "blob": "e64695ce74e7d5d086dcba77d142a64bfb04c48e"
+      },
+      {
+        "path": "research/ex1000/unification/causal-20261224/inverse/verify.py",
+        "blob": "f0c88c8c6246ecc6e660badbb363b48bfc162f73"
+      },
+      {
+        "path": "research/ex1000/unification/causal-20261224/inverse/lean.log",
+        "blob": "6cb3e4b18542c3bdca50f118b63aa17f2f611c1e"
+      },
+      {
+        "path": "research/ex1000/unification/causal-20261224/inverse/results.txt",
+        "blob": "d4adb68fab47b33ec17416d266f1308ab9821583"
+      }
+    ],
+    "lean": 56,
+    "new_count": 0
   }
 }
