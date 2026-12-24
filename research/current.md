@@ -1,5 +1,11 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　EX17-020　周辺率区間と交換可能な対照分布
+
+任意有限長での候補縮約と二枠の厳密な最適値をLeanで検証。周辺率区間 [1/20,3/4] のとき基準率2/5、最悪TV 59/100。実装評価と旧判定の更新は対象外。
+
+[共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/4b38cec98f9ffb83c197f1241cf26adc9c10e0d6/research/ex1000/unification/86-receipt) [統合記録](replay-updates/20261224-unification-86/README.md)。
+
 ## 2026-12-24 JST　EX17-020　固定周辺率と交換可能な観測列
 
 任意有限長の交換可能な二値列で、TVの最大化を高々二つの成功回数に縮約。二枠で周辺率1/2の例は最適最悪TV 1/2。条件付き独立の第80回とは観測分布の許容範囲が異なる。原問の判定を維持し、実装の性能評価は保留。
