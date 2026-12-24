@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX08-022",
+  "specialist": {
+    "sha": "47d2df5acebf5c65b99eb028b0842136daf1e5f5",
+    "head": "47d2df5acebf5c65b99eb028b0842136daf1e5f5",
+    "files": {
+      "reports/06-20261223/ex1000/unification-77/README.md": "f69c7394a8298d8f0fa7fd3aa51e653dedccf140",
+      "reports/06-20261223/ex1000/unification-77/Constraints.lean": "18903c13af5dc2aaf0f7411b5472c1a536551359",
+      "reports/06-20261223/ex1000/unification-77/lean.log": "2abf88a67615756e5329db718ee9d01bf16a72ce",
+      "reports/06-20261223/ex1000/unification-77/audit.py": "1172fb2dad8905e8e3bd9fe74147b65e5c61a9b0",
+      "reports/06-20261223/ex1000/unification-77/audit.log": "ea4e9e84d355a0f0308417c2670ef30f8ec8ea74",
+      "reports/06-20261223/ex1000/unification-77/check.py": "5a33cba324f1397ce127eabd8c7b885a8795e776",
+      "reports/06-20261223/ex1000/unification-77/result.json": "cdf3522c741a50d8dbbd171a359c9b565c84dcad",
+      "reports/06-20261223/ex1000/unification-77/bench-enumerate.json": "e037b09d25480e00eee4d662cfc8e31bfbec43c2",
+      "reports/06-20261223/ex1000/unification-77/bench-formula.json": "d3d3d7a47dac326154b797667f124932a439cff8",
+      "reports/06-20261223/ex1000/unification-77/gate.json": "b555e5fad905212e98b87ce153bc3d1409087832"
+    }
+  },
+  "lean": 9,
+  "dependency_lean": 57,
+  "cnf": [
+    2,
+    3
+  ],
+  "smt": [
+    1,
+    3
+  ],
+  "groups": 13786,
+  "row_examples": 128,
+  "ledger": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "assumptions": "equal priors and integer row totals; fixed total moment for midpoint criterion; separately fixed row moments for counterexample",
+  "common": {
+    "sha": "3c79c025ac8a58ac273fda9cadbc1edf44722d22",
+    "head": "3c79c025ac8a58ac273fda9cadbc1edf44722d22",
+    "files": {
+      "research/ex1000/unification/77-receipt/README.md": "6aaaf498ffe713d9f31ff8ad53faf4db5c81ea2f",
+      "research/ex1000/unification/77-receipt/receipt.json": "0635d068917276dd9b3edae9f8db16261c8659d8"
+    }
+  },
+  "pins": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "verified": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "verified": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "verified": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "baseline": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "integration_regression": {
+    "sat": 28,
+    "smt": 3
+  }
+}

@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　疎な出力長と行別費用
+
+中点条件を満たす疎な支持でもTV最適解包含が成立。行別費用を固定すると等間隔3出力でも包含が崩れる。固定版のLean・SAT・SMTを再生し、既存実測への適用は保留。 [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/3c79c025ac8a58ac273fda9cadbc1edf44722d22/research/ex1000/unification/77-receipt)。 [統合記録](replay-updates/20261224-unification-77/README.md)。
+
 ## 2026-12-24 JST　等間隔の出力長における評価距離
 
 EX08-022の等事前・等分母・固定平均で、連続した等間隔の有限支持なら任意の出力数でHellinger最適解がTV最適。疎な支持には第75回の反例がある。固定版の独立検算と統合回帰を受領。 [統合記録](replay-updates/20261224-unification-76/README.md)。
