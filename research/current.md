@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　枠別の独立率に対する補完率
+
+枠ごとに事前指定した率が条件付き独立なら、共通区間の最悪TVは上端の個数0,…,nの代表で厳密に計算できる。二枠の可変率では同一率最適点33/100の最悪TVが2457/5000になり、全域最適率は (15−3√7)/20、最適TVは (273−30√7)/400。式・達成・変異をLean 44宣言、メッシュ5,878件、SAT 2/2、SMT 3/3で確認。同一人工9枠の評価頂点は512→10。相関・実装性能・追加観測は別。 [専門証拠](https://github.com/veygrit-sys/Ethereum-Query-Privacy/tree/88faed531f1722651e31a4d19f315447c954e30f/reports/06-20261223/ex1000/unification-80) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/abc8e84145e14a12bf66730b6f6366642e10015f/research/ex1000/unification/80-receipt) [統合記録](replay-updates/20261224-unification-80/README.md)。
+
 ## 2026-12-24 JST　隣接分布を保つ期限超過フロー削減
 
 吸収する期限超過のフローを、直前値と当段値ごとの周辺分布から生存フローを引いた残差に置き換えた。隣接表の整合性と生存行・列容量により全履歴と同じ生存終端分布を再現する。合成18工程の範囲は両方式[0,1/5]、変数711→579、7反復中央値27.98→10.43 ms。ラベル消去と容量を等式にする誤変異は別々に検出。Lean 16宣言、厳密225構成、SAT 3/1、SMT 31/31。既存復帰実装とネットワークの測定は対象外。 [専門証拠](https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/tree/4e74aaae7865425b7161e7e80fcb2bbf8f5cf2c9/research/ex1000/unification-79) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/adaa8c02579cec876a22194fd779e69d19e24818/research/ex1000/unification/79-receipt) [統合記録](replay-updates/20261224-unification-79/README.md)。

@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX17-020",
+  "specialist": {
+    "sha": "88faed531f1722651e31a4d19f315447c954e30f",
+    "head": "88faed531f1722651e31a4d19f315447c954e30f",
+    "files": {
+      "reports/06-20261223/ex1000/unification-80/README.md": "ae62d6ef8241b3b9ac53f6064fed01d48043486f",
+      "reports/06-20261223/ex1000/unification-80/Box.lean": "f3e9cf2b5c19993b03097601ff198b452a6c9301",
+      "reports/06-20261223/ex1000/unification-80/lean.log": "982b50c7e49eb8723f334f2b1ed26d0dc11a261d",
+      "reports/06-20261223/ex1000/unification-80/audit.py": "8e97dc52b6ac16d5d229912e7a625ee472b2513e",
+      "reports/06-20261223/ex1000/unification-80/audit.log": "2bd33cef37ec611ee42a89d36baf60b49b0ef3ba",
+      "reports/06-20261223/ex1000/unification-80/check.py": "8a9d47b1c9cd03481eaa2c17a6d82fbd81f6e46f",
+      "reports/06-20261223/ex1000/unification-80/result.json": "ebff421fff4888b5118d5c9c9f0d8830eb4e0274",
+      "reports/06-20261223/ex1000/unification-80/bench-all.json": "82bd00c042255f837905a43952caa32f3f186429",
+      "reports/06-20261223/ex1000/unification-80/bench-classes.json": "540b6e820eb54f65a26ae7c78de8d3c756781b94",
+      "reports/06-20261223/ex1000/unification-80/bench-counts.json": "e451d1bd9d375920ab55f34e96dcdf8260f84e95"
+    }
+  },
+  "lean": 44,
+  "cnf": {
+    "sat": 2,
+    "unsat": 2
+  },
+  "smt": {
+    "sat": 3,
+    "unsat": 3
+  },
+  "rectangle_cases": 120,
+  "mesh_evaluations": 5878,
+  "corner_permutation_checks": 945,
+  "ledger": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "scope": "Independent Bernoulli frames with rates fixed before observation in closed coordinate intervals. Exchangeability yields n+1 when the intervals are identical. Explicit two-slot continuous optimum.",
+  "common": {
+    "sha": "abc8e84145e14a12bf66730b6f6366642e10015f",
+    "head": "abc8e84145e14a12bf66730b6f6366642e10015f",
+    "files": {
+      "research/ex1000/unification/80-receipt/README.md": "e2f75ab875f535ea724a3549810c7d8441740415",
+      "research/ex1000/unification/80-receipt/receipt.json": "3308136faceeb3b6e86db80780179c1afa28ff1b"
+    }
+  },
+  "pins": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "verified": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "verified": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "verified": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "baseline": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "integration_regression": {
+    "sat": 28,
+    "smt": 3
+  }
+}
