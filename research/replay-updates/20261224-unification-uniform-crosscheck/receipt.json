@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-24 JST",
+  "ids": ["EX22-013", "EX22-015"],
+  "evidence_kind": "independent cross-check of two accepted representations",
+  "baseline_common_commit": "f744edd7e3c99f4e0a67036fae5ee7defef3b42d",
+  "baseline_capacity_blob": "e1f6f7a9f6576636a2603b66e9befb119699c050",
+  "flow_artifact_commit": "9326299a94da016a26a06ecfa1408888964281e8",
+  "common_receipt_commit": "78e72eed04ac0d031d30bb7a63b019145490adcc",
+  "previous_integration_commit": "8a6a7c5c4e53c218b452718d6e2a10171a383316",
+  "compact_lp_cases": 343,
+  "direct_joint_lp_cases": 55,
+  "exact_smt_sat": 26,
+  "exact_smt_unsat": 26,
+  "exact_smt_unknown": 0,
+  "new_lean_declarations": 0,
+  "new_ex_acceptances": 0,
+  "elapsed_seconds": 4.694
+}
