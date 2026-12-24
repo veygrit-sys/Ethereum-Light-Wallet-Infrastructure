@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX22-015",
+  "prior_common": "732d3f93ee01b3c392a0fba13553364aa7f87e89",
+  "source": {
+    "repository": "veygrit-sys/Ethereum-Wallet-Recovery",
+    "commit": "861fbb24ffdb74b5fe0e3561a249be8611fed205",
+    "files": {
+      "research/ex1000/unification-67/README.md": "d1be06c9636f33ca0bb35f96047545d89751b070",
+      "research/ex1000/unification-67/Pairing.lean": "093aae432b4166e623f1afe001194b23468380a2",
+      "research/ex1000/unification-67/Pairing.log": "8d095e330332bad5fb8f8aa1e8772679cfdfd56b",
+      "research/ex1000/unification-67/Lower.lean": "44b83ff9aff6ef6acede1d44218add02b881ddc1",
+      "research/ex1000/unification-67/Lower.log": "31ead2fe85f2db1e06482cd2fbb06b96754f210a",
+      "research/ex1000/unification-67/audit.py": "fe88adbd091abbdffa57c673589ca5f6b9be9954",
+      "research/ex1000/unification-67/audit.log": "c84677b94ec61c48a7ba5276d20efe973090ba39",
+      "research/ex1000/unification-67/check.py": "0c91d3cc4fa2d188d99bcf089fdaf8fec87c52a8",
+      "research/ex1000/unification-67/result.json": "b744d2f240b888a66adf1d9144251ca13676049e",
+      "research/ex1000/unification-67/benchmark.py": "e133d263047f2c23e64775dcbb3127d030743e12",
+      "research/ex1000/unification-67/bench-formula.json": "6a35e631a17be0dda8cbd5bf84131eb8876dda29",
+      "research/ex1000/unification-67/bench-lp.json": "03a0cb315578943df6f35531bb8fbf6fe1c79498"
+    }
+  },
+  "pinned_upper": {
+    "repository": "veygrit-sys/Ethereum-Wallet-Recovery",
+    "commit": "fcd89e21349aed31444a9a97a248da2dfb3c1125",
+    "files": {
+      "research/ex1000/unification-66/README.md": "dc49204711b3d6b7e5ed033f3993af7e07d5e677",
+      "research/ex1000/unification-66/ManyStages.lean": "d84aa4790b7391d003638b351d715f737130dd73",
+      "research/ex1000/unification-66/ManyStages.log": "3b8cd9e66690728ff00f745e32c3c66fdb544ad1",
+      "research/ex1000/unification-66/audit.py": "7b50a1b010b4cc8904c84fe846f8d506734518bc",
+      "research/ex1000/unification-66/audit.log": "8536a4ca1d7d084891e0c60650aec7007d76a677",
+      "research/ex1000/unification-66/check.py": "4263d3fe53554f268f928da3b9429f668b679567",
+      "research/ex1000/unification-66/result.json": "2ba0fc07bbd9be0c326258cf773fbcb068128e0b",
+      "research/ex1000/unification-66/sat.py": "4b64ba961ad261af85f14bb6cee63625a5964a0f",
+      "research/ex1000/unification-66/sat.json": "a0d31e62c59c29d15aa34e291a55088f8e0460a1",
+      "research/ex1000/unification-66/benchmark.py": "746529fa5344fd537e50578a27fe6f5fbc2c4eec",
+      "research/ex1000/unification-66/bench-sorted.json": "8bf58b0e9d1a1ac82e2e6b7bdee5b6a9ec3451c2",
+      "research/ex1000/unification-66/bench-exhaustive.json": "43ff7339eed18b966ae3681acbf882a5f0533628"
+    }
+  },
+  "original": {
+    "path": "research/ex1000/questions-3.tsv",
+    "blob": "08c3925236980f5d0e40eacee6bab422ea8a2b22",
+    "reference_case": "Independent uniform completion probability 4/27",
+    "model": "Three consecutive stages, durations 1–3, deadline 4, fixed stage-specific marginals, arbitrary joint dependence"
+  },
+  "ledger": {
+    "blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+    "proved": 397,
+    "bounded": 412,
+    "refuted": 191,
+    "p0_remaining": 0,
+    "p1_remaining": 0,
+    "prior_original_mapped": 412,
+    "unmapped": 0,
+    "new_ex_ids": 0,
+    "new_general_theorem_count": 1
+  },
+  "verified_scope": "All achievable deadline probabilities in the three-time-value, arbitrary finite serial stage count, deadline n+1, fixed heterogeneous marginals",
+  "verification": {
+    "lean": 23,
+    "replayed_upper_lean": 19,
+    "replayed_blobs": 12,
+    "lower_grid_witnesses": 1555,
+    "new_smt_sat": 14,
+    "new_smt_unsat": 7,
+    "new_cnf": 0,
+    "prior_cnf_reused": true
+  },
+  "prior_work": {
+    "ruger_1978": "10.1007/BF02204362, Bernoulli event count bounds match the relevant threshold terms",
+    "mixed_three_value_theorem": "identity with published result not established"
+  },
+  "paper": "No change to the integrated paper's measured or operational scope",
+  "common_receipt": {
+    "sha": "55680440427c489d61358a84f64c91d058dbde9c",
+    "main": "55680440427c489d61358a84f64c91d058dbde9c",
+    "files": {
+      "research/ex1000/unification/67-receipt/README.md": "9fe06873214babef1cd1532aa0cda2c63d4ab991",
+      "research/ex1000/unification/67-receipt/receipt.json": "a0af8ce14f1c51d638a3ed51cbb8d2aaa90e1d04"
+    }
+  },
+  "previous_integration": "307f6d1870957cb0e72a983de531e6d95f6b7785",
+  "pinned_saved_comparison": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "baseline_sources": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "matches_fixed_and_main": true
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "matches_fixed_and_main": true
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "matches_fixed_and_main": true
+    }
+  ],
+  "regression": {
+    "finite_checks": 28,
+    "smt_checks": 3
+  },
+  "lw007": "open",
+  "lw009": "bounded"
+}

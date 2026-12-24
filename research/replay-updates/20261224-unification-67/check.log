@@ -1,0 +1,4 @@
+Pinned specialist and canonical main: 12 blobs verified. Pinned common receipt: 2 blobs verified.
+23 added Lean declarations audited; pinned 19 upper declarations replayed; false strict lower endpoint rejected. Replay 10.857 s wall time.
+Circular witness 1555 exact groups, Z3 14 SAT, 7 UNSAT. Replay 1.240 s wall time. Output matched fixed source.
+Integration regression: 28 finite checks and three EX03 SMT queries. Three saved comparison inputs unchanged.
