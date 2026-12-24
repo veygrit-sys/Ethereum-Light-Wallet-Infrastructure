@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　復旧制御と終端条件
+
+10件を個別照合。限定412件中263件、残149件。終端を守るBellman比較、確率制約の混合、有限種子の時刻費用を検算。 [統合記録](replay-updates/20261224-unification-33/README.md)。
+
 ## 2026-12-24 JST　二観測と予算付き混合
 
 10件を個別照合。限定412件中253件、残159件。2行利得の最適区間、公開タグのTV、型別価格を厳密算術とソルバーで確認。 [統合記録](replay-updates/20261224-unification-32/README.md)。
