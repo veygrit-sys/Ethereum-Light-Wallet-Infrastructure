@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　出力と停止深さの独立を課したビット費用
+
+出力を読取ビット数から独立にする場合、既約分母bに対する最小未終了確率は (2ⁿ mod b)/2ⁿ。全深さで達成する親子ラベルまで確認。受理率1/3で期待値8/3ビット、停止の独立性を課さない場合の2ビットと区別する。Lean 43宣言、58,311接頭辞、SAT 5/3、SMT 9/9。実装計時は合成30,000入力に限定。 [専門証拠](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/tree/82d51a392789e94533eb22e21f955434d704147a/research/ex1000/unification-82) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/a55075fcf095beac754f07bbbeebd61a9d67db52/research/ex1000/unification/82-receipt) [統合記録](replay-updates/20261224-unification-82/README.md)。
+
 ## 2026-12-24 JST　非二進有理受理率の最小停止尾
 
 二進有理数でない受理率では有限の接頭辞で全枝を確定できず、未終了確率は各深さで2⁻ⁿ以上。閾値法は各深さで等号を達成し、受理質量が目標確率へ収束、期待消費は2ビット。Lean 25宣言、厳密53,144接頭辞、SAT 5/3、SMT 9/5。長い一致を意図した合成60入力の整数区間と剰余更新の中央値は103.16→9.37 msで、同じ1,025ビット目に決着した。実装の通常条件や出力と停止時刻の独立性は対象外。 [専門証拠](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/tree/815e05cdbfa47d32e7f8e8ad60d3af6465944927/research/ex1000/unification-81) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/75b187624e2fad1aed06f642183215853b2ae557/research/ex1000/unification/81-receipt) [統合記録](replay-updates/20261224-unification-81/README.md)。
