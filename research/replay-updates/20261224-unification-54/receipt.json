@@ -1,0 +1,104 @@
+{
+  "id": "EX22-015",
+  "old": "bounded",
+  "count_delta": 0,
+  "final_correspondence": 412,
+  "original_progress": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "previous_proof": {
+    "commit": "8d9861aaa92e5f339070e203719afe6f4c88eda6",
+    "path": "research/ex1000/unification/07/Deadline.lean",
+    "blob": "ef6fd9543fba3c1bc9274f9f09d78697dec7366e"
+  },
+  "source": {
+    "repo": "Ethereum-Wallet-Recovery",
+    "sha": "ffdb701d48193135f6e4065cf28a601d41bff094",
+    "files": [
+      {
+        "path": "research/ex1000/unification-54/README.md",
+        "blob": "053db1115719e79075f468a686215f9ba697f968"
+      },
+      {
+        "path": "research/ex1000/unification-54/RobustDeadline.lean",
+        "blob": "ede895525f7f85d96ee468c4d9cece4982a3ec66"
+      },
+      {
+        "path": "research/ex1000/unification-54/audit.log",
+        "blob": "0f0ecdd04737d1f87f2e912e9fe73032f26f29c3"
+      },
+      {
+        "path": "research/ex1000/unification-54/audit.py",
+        "blob": "5e9e0e2993301a6b25cfafcb409990e37d896bf2"
+      },
+      {
+        "path": "research/ex1000/unification-54/check.py",
+        "blob": "65463cb69bcd79cdaeef9367dc6f6efa6fe94136"
+      },
+      {
+        "path": "research/ex1000/unification-54/lean.log",
+        "blob": "1e3c3fb6921296fa6f8924ae7e78b0e365635e69"
+      },
+      {
+        "path": "research/ex1000/unification-54/result.json",
+        "blob": "b70c3cc468ae73b113242872ee50dd12671886d2"
+      }
+    ]
+  },
+  "scope": {
+    "independent": "exact CDF envelope of marginal TV balls",
+    "coupled": "sharp fixed nominal three-job interval"
+  },
+  "results": {
+    "baseline": "4/27",
+    "independent_radius": "1/6",
+    "independent": [
+      "7/216",
+      "3/8"
+    ],
+    "coupled": [
+      "0",
+      "1/2"
+    ],
+    "lean": 23,
+    "smt": {
+      "sat": 2,
+      "unsat": 2
+    },
+    "grid_cdf_comparisons": 2529137
+  },
+  "common": {
+    "sha": "08d94fab466a3472c2c4b476fe1a84b4a6822448",
+    "files": [
+      {
+        "path": "research/ex1000/unification/54-receipt/README.md",
+        "blob": "13bb7c385f0ff3daf60bb2a9e9037691b7aa0bec"
+      },
+      {
+        "path": "research/ex1000/unification/54-receipt/receipt.json",
+        "blob": "33040eec1a9abec99221a6f9cd0d4e3eb4785b12"
+      }
+    ]
+  },
+  "prior_integration": "f02e7ba49fb7a9f459f13f064e06b32d07ae5d7f",
+  "baseline": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "matched_inputs": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "previous": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "current": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "previous": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "current": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "previous": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "current": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+    }
+  ],
+  "privacy_unchanged_since_last_receipt": "5392dd919c482e23bb32e60cd21e73a534d90272"
+}
