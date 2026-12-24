@@ -1,0 +1,4 @@
+Specialist and common blobs, original progress and three saved baseline inputs matched.
+9 added Lean declarations and 8 fixed dependency declarations replayed. Inclusive-cutoff mutation rejected.
+32906 truth tables, 196608 word examples, CNF 1 SAT and 1 UNSAT, SMT 1 SAT and 1 UNSAT reproduced.
+Integration regression: 28 finite checks and three EX03 SMT queries. No mismatch.
