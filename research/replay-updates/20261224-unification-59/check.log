@@ -1,0 +1,4 @@
+Specialist and common blobs, original progress and three saved baseline inputs matched the fixed and main trees.
+15 Lean declarations audited from the pinned source. Mutated strict inequality rejected.
+454 marginal settings and 13170 feasible bases replayed. Z3 10 SAT and 5 UNSAT.
+Integration regression: 28 finite checks and three EX03 SMT queries. No mismatch.
