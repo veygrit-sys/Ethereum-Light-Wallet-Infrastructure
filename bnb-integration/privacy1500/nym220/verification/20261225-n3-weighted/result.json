@@ -1,0 +1,18 @@
+{
+  "cases": 13824,
+  "assignments": 216000,
+  "benchmark": {
+    "operations": 10,
+    "slots": 8,
+    "assignments": 65536,
+    "runs": 9,
+    "enumeration": {
+      "median_ns": 49553790,
+      "peak_traced_bytes": 1376
+    },
+    "ordered_matching": {
+      "median_ns": 11447,
+      "peak_traced_bytes": 3656
+    }
+  }
+}
