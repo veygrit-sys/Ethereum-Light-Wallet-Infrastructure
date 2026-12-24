@@ -1,0 +1,12 @@
+id	title	url	known_and_question
+L01	Scholars@Duke publication: From the Information Bottleneck to the Privacy Funnel	https://scholars.duke.edu/publication/1649512	情報と効用の最適化は既知。属性更新前後の分割と代理受取の誤確定を照合する。
+L02	The Loopix Anonymity System	https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/piotrowska	カバー通信と遅延は既知。SDKの複合照会と中断位置を併せて測る。
+L03	Zanzibar: {Google’s} Consistent, Global Authorization System	https://www.usenix.org/conference/atc19/presentation/pang	整合した認可管理は既知。端末失効世代と用途別委任の競合を比較する。
+L04	{GAZELLE}: A Low Latency Framework for Secure Neural Network Inference	https://www.usenix.org/conference/usenixsecurity18/presentation/juvekar	秘匿推論と通信費は既知。送料境界の差分更新と全再計算を比較する。
+L05	AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents	https://papers.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html	ツール利用時の安全性評価は既知。予約から実行までの権限縮小を独立変数にする。
+L06	{zkLedger}: {Privacy-Preserving} Auditing for Distributed Ledgers	https://www.usenix.org/conference/nsdi18/presentation/narula	秘密を守る会計監査は既知。返品・再通知による重複計上を調べる。
+L07	APOD: Anonymous Physical Object Delivery	https://www.cs.columbia.edu/~smb/papers/APOD_PETS09.pdf#page=1	匿名配送は既知。担当交代と旧経路への再通知を組み合わせる。
+L08	SoK: Communication Across Distributed Ledgers	https://www.iog.io/papers/sok-communication-across-distributed-ledgers	台帳間通信の信頼条件は既知。観測網の切替と古い応答の採用を分ける。
+L09	A Survey of Rollback-Recovery Protocols	https://www.cs.utexas.edu/~lorenzo/papers/SurveyFinal.pdf#page=1	チェックポイント復旧は既知。再開位置の開示量を復旧正確性と同時に測る。
+L10	MonPoly (Basin, Klaedtke, Zălinescu)	https://people.inf.ethz.ch/~basin/pubs/rvcubes17.pdf#page=1	時相的ログ監視は既知。同時刻訂正を含む最小証跡の選択を調べる。
+L02b	NetShaper	https://www.usenix.org/conference/usenixsecurity24/presentation/sabzi	トラフィック整形自体は既知。本試験では差分プライバシーを保証しない。

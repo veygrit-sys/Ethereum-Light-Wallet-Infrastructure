@@ -1,0 +1,204 @@
+{
+  "scope": "synthetic SDK only; no network",
+  "faults": 36,
+  "traces": [
+    {
+      "chain": "bsc",
+      "op": 0,
+      "seq": [
+        "eth_chainId",
+        "eth_blockNumber"
+      ]
+    },
+    {
+      "chain": "bsc",
+      "op": 1,
+      "seq": [
+        "eth_chainId",
+        "eth_getBlockByNumber"
+      ]
+    },
+    {
+      "chain": "bsc",
+      "op": 2,
+      "seq": [
+        "eth_chainId",
+        "eth_getBlockByNumber",
+        "eth_getBalance",
+        "eth_getBlockByNumber",
+        "eth_chainId"
+      ]
+    },
+    {
+      "chain": "bsc-testnet",
+      "op": 0,
+      "seq": [
+        "eth_chainId",
+        "eth_blockNumber"
+      ]
+    },
+    {
+      "chain": "bsc-testnet",
+      "op": 1,
+      "seq": [
+        "eth_chainId",
+        "eth_getBlockByNumber"
+      ]
+    },
+    {
+      "chain": "bsc-testnet",
+      "op": 2,
+      "seq": [
+        "eth_chainId",
+        "eth_getBlockByNumber",
+        "eth_getBalance",
+        "eth_getBlockByNumber",
+        "eth_chainId"
+      ]
+    },
+    {
+      "chain": "opbnb",
+      "op": 0,
+      "seq": [
+        "eth_chainId",
+        "eth_blockNumber"
+      ]
+    },
+    {
+      "chain": "opbnb",
+      "op": 1,
+      "seq": [
+        "eth_chainId",
+        "eth_getBlockByNumber"
+      ]
+    },
+    {
+      "chain": "opbnb",
+      "op": 2,
+      "seq": [
+        "eth_chainId",
+        "eth_getBlockByNumber",
+        "eth_getBalance",
+        "eth_getBlockByNumber",
+        "eth_chainId"
+      ]
+    },
+    {
+      "chain": "opbnb-testnet",
+      "op": 0,
+      "seq": [
+        "eth_chainId",
+        "eth_blockNumber"
+      ]
+    },
+    {
+      "chain": "opbnb-testnet",
+      "op": 1,
+      "seq": [
+        "eth_chainId",
+        "eth_getBlockByNumber"
+      ]
+    },
+    {
+      "chain": "opbnb-testnet",
+      "op": 2,
+      "seq": [
+        "eth_chainId",
+        "eth_getBlockByNumber",
+        "eth_getBalance",
+        "eth_getBlockByNumber",
+        "eth_chainId"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "buckets": [
+        2,
+        5
+      ],
+      "counts": [
+        2,
+        2,
+        5
+      ],
+      "bits": 0.9182958340544896,
+      "extra": 0
+    },
+    {
+      "buckets": [
+        3,
+        5
+      ],
+      "counts": [
+        3,
+        3,
+        5
+      ],
+      "bits": 0.9182958340544896,
+      "extra": 2
+    },
+    {
+      "buckets": [
+        4,
+        5
+      ],
+      "counts": [
+        4,
+        4,
+        5
+      ],
+      "bits": 0.9182958340544896,
+      "extra": 4
+    },
+    {
+      "buckets": [
+        5
+      ],
+      "counts": [
+        5,
+        5,
+        5
+      ],
+      "bits": 0,
+      "extra": 6
+    }
+  ],
+  "frontier": [
+    {
+      "budget": 0,
+      "p": 0,
+      "q": 0,
+      "bits": 0.9182958340544896,
+      "meanCalls": 3
+    },
+    {
+      "budget": 0.5,
+      "p": 0.25,
+      "q": 0.25,
+      "bits": 0.4591479170272448,
+      "meanCalls": 3.5
+    },
+    {
+      "budget": 1,
+      "p": 0.5,
+      "q": 0.5,
+      "bits": 0.2516291673878229,
+      "meanCalls": 4
+    },
+    {
+      "budget": 1.5,
+      "p": 0.75,
+      "q": 0.75,
+      "bits": 0.10917033867559889,
+      "meanCalls": 4.5
+    },
+    {
+      "budget": 2,
+      "p": 1,
+      "q": 1,
+      "bits": 0,
+      "meanCalls": 5
+    }
+  ]
+}
