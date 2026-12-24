@@ -1,0 +1,4 @@
+'CompletionLog.monotone' depends on axioms: [propext, Quot.sound]
+'CompletionLog.preserve' depends on axioms: [propext, Quot.sound]
+'CompletionLog.replay' depends on axioms: [propext, Quot.sound]
+'CompletionLog.stale' depends on axioms: [propext, Quot.sound]
