@@ -1,0 +1,22 @@
+{
+  "0": {
+    "CaDiCaL": "UNSAT",
+    "Z3": "UNSAT"
+  },
+  "1": {
+    "CaDiCaL": "SAT",
+    "Z3": "SAT"
+  },
+  "2": {
+    "CaDiCaL": "SAT",
+    "Z3": "SAT"
+  },
+  "3": {
+    "CaDiCaL": "SAT",
+    "Z3": "SAT"
+  },
+  "4": {
+    "CaDiCaL": "UNSAT",
+    "Z3": "UNSAT"
+  }
+}
