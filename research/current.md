@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24　統一研究08の追加受領
+
+[離散受理率の検証・差分監査](replay-updates/20261224-unification-08/)：EX35-020の整数比較と理想確率の一致条件を区別。16宣言、SAT40、SMT9、原seed全経路64。元の16手数値を維持し、20bit超の指数で破綻する例と補正を確認。合成検査器比較のみ。一般化・対応未完391件。下の06/07以前の受領、保存版、原票、論文を保持。
+
 ## 2026-12-24　統一研究03形式化・05～07の差分受領
 
 [差分監査・一般形・実装比較](replay-updates/20261224-unification-06-07/) ・ [25固定ファイル](replay-updates/20261224-unification-06-07/pins.tsv) ・ [受領証拠](replay-updates/20261224-unification-06-07/receipt.json)
