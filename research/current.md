@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　補助情報の歪みと単位時間配置
+
+16件の個別対応を受領。限定412件中195件、残217件。合成の離散格子、単位時間の配置、固定真偽表の範囲。[統合記録](replay-updates/20261224-unification-24/README.md)。
+
 ## 2026-12-24 JST　抽象木の開示位置と型付き受理条件
 
 20件の個別対応を受領。限定412件中179件、残233件。合成の位置計数と型検査の範囲。[統合記録](replay-updates/20261224-unification-23/README.md)。
