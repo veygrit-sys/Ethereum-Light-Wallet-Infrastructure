@@ -1,4 +1,11 @@
 # Current GitHub research snapshot (2026-12-24 JST)
+
+## 2026-12-24　統一研究04
+
+[一般定理・実装比較・再現手順](replay-updates/20261224-unification-04/) ・ [68ファイルの固定先](replay-updates/20261224-unification-04/pins.tsv) ・ [一括検査結果](replay-updates/20261224-unification-04/results.txt)
+
+重点17件中16件に条件付きの一般形を記録。計時1件は別に誤差モデルを検証。未知の要求率に対する整数1個の送信規則、2ブロックのキャッシュ選択、容量付き負荷配分を比較した。全640条件の再生に成功。圧縮後に悪化する条件と再計算時の費用も報告した。従来のEX判定は不変。LW-007未完、LW-009限定。
+
 ## EX1000 成果還元と一般化・統一研究への引継ぎ（2026-12-24 JST）
 [共通成果と17重点候補](https://github.com/veygrit-sys/Ethereum-research/blob/2ab0d59bcb00b7cb42346b4e05bc2abc2184fb30/research/ex1000/handoff-20261224.md)（blob 26832faf9a6aa813b244ec8b49fbb4fb8d31e346）。専門側の原本・実装は保持し、以下の還元索引を固定する。
 

@@ -1,0 +1,20 @@
+verified before execution 68 {'Ethereum-research': 49, 'Ethereum-State-Proof-Compression': 8, 'Ethereum-Wallet-Recovery': 6, 'Ethereum-Query-Privacy': 4, 'Ethereum-Light-Wallet-Infrastructure': 1}
+Index, 200 models, 412 limited records: PASS
+cache PASS
+capacity PASS
+latent PASS
+meter PASS
+anneal PASS
+queue PASS
+SMT 5 pairs PASS
+Horizon.lean axiom reports 2
+Coverage.lean axiom reports 17
+Transport.lean axiom reports 10
+Latent.lean axiom reports 8
+Timing.lean axiom reports 4
+Step.lean axiom reports 12
+Lean 53 declared results PASS
+Query privacy: policy distribution and mutation controls PASS
+Wallet: allocation tests and plan equivalence PASS
+State proof: robust exact replay PASS
+State proof: replay exact replay PASS
