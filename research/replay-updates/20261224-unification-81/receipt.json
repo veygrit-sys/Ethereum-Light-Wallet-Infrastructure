@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX35-020",
+  "specialist": {
+    "sha": "815e05cdbfa47d32e7f8e8ad60d3af6465944927",
+    "head": "815e05cdbfa47d32e7f8e8ad60d3af6465944927",
+    "files": {
+      "research/ex1000/unification-81/README.md": "fca3bf3bbddf445eca3b5814c17c6294d8f4f816",
+      "research/ex1000/unification-81/Tail.lean": "8b989de8d7098537e90170a5c936654ba2c0d67f",
+      "research/ex1000/unification-81/lean.log": "72d66247bf4d2aecbe4a54df01d6da406fa36bc3",
+      "research/ex1000/unification-81/audit.py": "b9c12097f63d83266f82bdbccbc86778a4bf1f00",
+      "research/ex1000/unification-81/audit.log": "91e124371e298d318209e247e0a33846c186c5df",
+      "research/ex1000/unification-81/check.py": "5a3f29b434166a5d65d50b27095dadaf9beba4d3",
+      "research/ex1000/unification-81/result.json": "421198da891ce06101e521a27c8a6281749204cb",
+      "research/ex1000/unification-81/bench-interval.json": "0252603a6f3bf1294062e7375e2a6fea97ea23de",
+      "research/ex1000/unification-81/bench-remainder.json": "be7925ede3e9d7dc17bc1a3b467e417c1a7118f7"
+    }
+  },
+  "lean": 25,
+  "dependency_lean": 19,
+  "cnf": {
+    "sat": 5,
+    "unsat": 3
+  },
+  "smt": {
+    "sat": 9,
+    "unsat": 5
+  },
+  "rational_cases": 104,
+  "depth_laws": 936,
+  "explicit_prefixes": 53144,
+  "ledger": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "scope": "Ideal fair independent bits, exact probability not a dyadic rational, abstract prefix law, optimal tail at every cap and limiting expected reads.",
+  "common": {
+    "sha": "75b187624e2fad1aed06f642183215853b2ae557",
+    "head": "75b187624e2fad1aed06f642183215853b2ae557",
+    "files": {
+      "research/ex1000/unification/81-receipt/README.md": "b2b6669481e1e7c77e2f2288967c19d2d9579a26",
+      "research/ex1000/unification/81-receipt/receipt.json": "94fa786673b70610374d099f1096eb8b7dfd3f89"
+    }
+  },
+  "pins": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "verified": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "verified": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "verified": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "baseline": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "integration_regression": {
+    "sat": 28,
+    "smt": 3
+  }
+}

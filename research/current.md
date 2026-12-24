@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　非二進有理受理率の最小停止尾
+
+二進有理数でない受理率では有限の接頭辞で全枝を確定できず、未終了確率は各深さで2⁻ⁿ以上。閾値法は各深さで等号を達成し、受理質量が目標確率へ収束、期待消費は2ビット。Lean 25宣言、厳密53,144接頭辞、SAT 5/3、SMT 9/5。長い一致を意図した合成60入力の整数区間と剰余更新の中央値は103.16→9.37 msで、同じ1,025ビット目に決着した。実装の通常条件や出力と停止時刻の独立性は対象外。 [専門証拠](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/tree/815e05cdbfa47d32e7f8e8ad60d3af6465944927/research/ex1000/unification-81) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/75b187624e2fad1aed06f642183215853b2ae557/research/ex1000/unification/81-receipt) [統合記録](replay-updates/20261224-unification-81/README.md)。
+
 ## 2026-12-24 JST　枠別の独立率に対する補完率
 
 枠ごとに事前指定した率が条件付き独立なら、共通区間の最悪TVは上端の個数0,…,nの代表で厳密に計算できる。二枠の可変率では同一率最適点33/100の最悪TVが2457/5000になり、全域最適率は (15−3√7)/20、最適TVは (273−30√7)/400。式・達成・変異をLean 44宣言、メッシュ5,878件、SAT 2/2、SMT 3/3で確認。同一人工9枠の評価頂点は512→10。相関・実装性能・追加観測は別。 [専門証拠](https://github.com/veygrit-sys/Ethereum-Query-Privacy/tree/88faed531f1722651e31a4d19f315447c954e30f/reports/06-20261223/ex1000/unification-80) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/abc8e84145e14a12bf66730b6f6366642e10015f/research/ex1000/unification/80-receipt) [統合記録](replay-updates/20261224-unification-80/README.md)。
