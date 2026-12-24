@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-24 JST",
+  "slot": "10:50",
+  "previous": "ec2ca1351937f940c54a06fb5c2242178e0c06f0",
+  "heads": {
+    "veygrit-sys/Ethereum-Light-Wallet-Infrastructure": "ec2ca1351937f940c54a06fb5c2242178e0c06f0",
+    "veygrit-sys/Ethereum-research": "2d20de9397404148a136b23c91c120509b6e0c22",
+    "veygrit-sys/Ethereum-State-Proof-Compression": "5a6657407e84ea4726d8051c318207463a494fae",
+    "veygrit-sys/Ethereum-Wallet-Recovery": "b758b46e4eadaa66c93b77d041ee9a6b076ac8e8",
+    "veygrit-sys/Ethereum-Query-Privacy": "5e1a0563838c25af2324c6f7d33b8380cbf0ea7c"
+  },
+  "pins": [
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/09/HitLaw.lean",
+      "ref": "2d20de9397404148a136b23c91c120509b6e0c22",
+      "fixed": "456f38b2951820c4b60180a1e494cec10800e99d",
+      "main": "456f38b2951820c4b60180a1e494cec10800e99d",
+      "local": "456f38b2951820c4b60180a1e494cec10800e99d",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/09/lean.log",
+      "ref": "2d20de9397404148a136b23c91c120509b6e0c22",
+      "fixed": "3c62fee2a241fdde0698e0243be2c8e9c8c3282d",
+      "main": "3c62fee2a241fdde0698e0243be2c8e9c8c3282d",
+      "local": "3c62fee2a241fdde0698e0243be2c8e9c8c3282d",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/09/README.md",
+      "ref": "2d20de9397404148a136b23c91c120509b6e0c22",
+      "fixed": "5c8fd38c941d8dd598e49add18fb38a8e405222d",
+      "main": "5c8fd38c941d8dd598e49add18fb38a8e405222d",
+      "local": "5c8fd38c941d8dd598e49add18fb38a8e405222d",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/unification-09/hit.py",
+      "ref": "5a6657407e84ea4726d8051c318207463a494fae",
+      "fixed": "b8d2fb80897150fae01198b8c8e5e2797f017767",
+      "main": "b8d2fb80897150fae01198b8c8e5e2797f017767",
+      "local": "b8d2fb80897150fae01198b8c8e5e2797f017767",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/unification-09/results.json",
+      "ref": "5a6657407e84ea4726d8051c318207463a494fae",
+      "fixed": "6b94c605368c5913e691c4ca132c47f1531de533",
+      "main": "6b94c605368c5913e691c4ca132c47f1531de533",
+      "local": "6b94c605368c5913e691c4ca132c47f1531de533",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-State-Proof-Compression",
+      "path": "research/ex1000/unification-09/README.md",
+      "ref": "5a6657407e84ea4726d8051c318207463a494fae",
+      "fixed": "3957407846218133acf16220f8f82a356355cadb",
+      "main": "3957407846218133acf16220f8f82a356355cadb",
+      "local": "3957407846218133acf16220f8f82a356355cadb",
+      "match": true
+    }
+  ],
+  "source_ledger_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "original_counts": {
+    "proved": 397,
+    "bounded": 412,
+    "refuted": 191
+  },
+  "original_changes": 0,
+  "remaining_generalization_or_mapping": 390,
+  "baseline": [
+    {
+      "path": "benchmarks/replay/proof.py",
+      "sha": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "matched": true
+    },
+    {
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "sha": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "matched": true
+    }
+  ],
+  "baseline_change": "none; specialist only synthetic checker adds",
+  "new_research": {
+    "id": "EX35-016",
+    "lean": {
+      "declarations": 9,
+      "elapsed_s": 1.64,
+      "scope": "finite kernel exact absorption and probability range; direct numeric comparison"
+    },
+    "exact": {
+      "original_baselines": 5,
+      "short_direct_conditions": 157
+    },
+    "sat": {
+      "sat": 11,
+      "unsat": 8
+    },
+    "smt": {
+      "sat": 11,
+      "unsat": 8
+    },
+    "scope": "finite synthetic; original budget and metric comparison"
+  },
+  "total_slot_new": {
+    "lean": 75,
+    "sat": 130,
+    "smt": 40
+  },
+  "paper": "paper baseline unchanged; no reissue",
+  "next": "other same-model candidate from original index"
+}
