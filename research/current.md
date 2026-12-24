@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　較正設計・評価分割・巡回配置
+
+8件の個別対応を受領。限定412件中221件、残191件。等費用の周期窓と合成較正の範囲。[統合記録](replay-updates/20261224-unification-27/README.md)。
+
 ## 2026-12-24 JST　多状態の長さ・公開停止・遷移係数
 
 10件の個別対応を受領。限定412件中213件、残199件。合成の多状態・較正・停止モデルの範囲。[統合記録](replay-updates/20261224-unification-26/README.md)。
