@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　複数期限の観測と期限後の最小ビット費用
+
+固定した複数の観測期限について、次の観測期限から逆算する上界を各深さで同時達成する。期限後も含む正確な生成・停止確率・最小期待ビット費をLean 35宣言で監査。受理率1/3・期限3の期待費用は17/8で、各未確定枝で同じ閾値法を続ける9/4より小さい。補助検算は656組、SAT 3/3、SMT 6/12。実通信と本番性能は未評価。 [専門証拠](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/tree/a1a165a66ae99746b8e3c172d009c7b19d8c9f32/research/ex1000/unification-84) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/b145ee7be31447439e236d18ff63676f9bfe9623/research/ex1000/unification/84-receipt) [統合記録](replay-updates/20261224-unification-84/README.md)。
+
 ## 2026-12-24 JST　指定期限だけを観測する標本生成
 
 指定深さmまでに終了したかだけを観測する場合、上限となる期限葉の両出力数を2ᵐ⁻ⁿで除した切り捨てが、任意のn≤mで同時達成できる。受理率1/3・m=2では1ビットで半分が終了、2ビットで3/4が終了。実際の停止深さを公開すると1ビット終了は不可能。Lean 13宣言、155条件、SAT 2/2、SMT 4/4。複数期限、一般の期限後継続、実時計測は対象外。 [専門証拠](https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/tree/0598a7863627184391664ab53e2244c91cd9895f/research/ex1000/unification-83) [共通受領](https://github.com/veygrit-sys/Ethereum-research/tree/2123fd794e8f9ab66d52c6a39b010a524744a1ec/research/ex1000/unification/83-receipt) [統合記録](replay-updates/20261224-unification-83/README.md)。

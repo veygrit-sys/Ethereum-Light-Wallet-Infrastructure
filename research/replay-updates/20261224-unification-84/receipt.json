@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-24 JST",
+  "id": "EX35-020",
+  "specialist": {
+    "sha": "a1a165a66ae99746b8e3c172d009c7b19d8c9f32",
+    "head": "a1a165a66ae99746b8e3c172d009c7b19d8c9f32",
+    "files": {
+      "research/ex1000/unification-84/README.md": "dec2fd0df51772617e70b68de502418f1b591865",
+      "research/ex1000/unification-84/Deadlines.lean": "7af0d37eceafc314876463bce151560bfb0b79a9",
+      "research/ex1000/unification-84/lean.log": "b586adca8d73c3754c6da07b43291b2b3badef69",
+      "research/ex1000/unification-84/audit.py": "c253219fca99f73ac2b324cfbbc8ac24fdc03fa2",
+      "research/ex1000/unification-84/audit.log": "ac081ea71f147ec0a016e55bf0c21c7833b8b9e0",
+      "research/ex1000/unification-84/finite.py": "bad00b986c1c378c8c350956ed9f71aca13c8722",
+      "research/ex1000/unification-84/finite.json": "5bfefd7feb16663f99c81deb9d863fa0b8eee9df",
+      "research/ex1000/unification-84/crosscheck.py": "797916484c014e91835c0575f2561a1994dc6016",
+      "research/ex1000/unification-84/solvers.json": "04a4489004bbf653fc04a5de5f00c60233d82454",
+      "research/ex1000/unification-84/benchmark.json": "80585a4cb5990d74dc1dadab0a7995720058fa23",
+      "research/ex1000/unification-84/gate.json": "48096f2c66eee3ddb8873f825c832052b9eb3657"
+    }
+  },
+  "lean": 35,
+  "dependency_lean": 100,
+  "cnf": {
+    "sat": 3,
+    "unsat": 3
+  },
+  "smt": {
+    "sat": 6,
+    "unsat": 12
+  },
+  "rational_inputs": 41,
+  "schedules": 16,
+  "finite_cases": 656,
+  "censuses": 27874,
+  "ledger": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "scope": "Finite or infinite fixed sets of observed deadlines; optimal fair-bit Bernoulli completion throughout and eventual convergence.",
+  "common": {
+    "sha": "b145ee7be31447439e236d18ff63676f9bfe9623",
+    "head": "b145ee7be31447439e236d18ff63676f9bfe9623",
+    "files": {
+      "research/ex1000/unification/84-receipt/README.md": "662b0beea262f30d43dd7265f2374ea13d0f2320",
+      "research/ex1000/unification/84-receipt/receipt.json": "10e46374b52ad95ea581e98c11fe63aa0f2aeca8"
+    }
+  },
+  "pins": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "verified": [
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      ]
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "verified": [
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      ]
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "verified": [
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      ]
+    }
+  ],
+  "baseline": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "integration_regression": {
+    "sat": 28,
+    "smt": 3
+  }
+}
