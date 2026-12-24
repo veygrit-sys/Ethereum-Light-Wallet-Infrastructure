@@ -1,4 +1,6 @@
 # Privacy / VeyChain / Hackathon / 追加研究 4,800件
+
+[既知の数理の正本](https://github.com/veygrit-sys/Mathematical-Knowledge-Base/tree/a667c91d4f4edbddaa1f14c6fee9314ac0f38942/integrated) ・ [元ID別の導出・参照先](knowledge-1309.tsv) ・ [適用条件と訂正](https://github.com/veygrit-sys/Mathematical-Knowledge-Base/tree/a667c91d4f4edbddaa1f14c6fee9314ac0f38942/integrated/review.tsv)。IDをキーに参照し、分類と検証範囲を区別する。
 各リポジトリの index.tsv を ID で和集合にする。P 1500 は従来の privacy1500/questions.tsv、V 1500 は Veygrit-Research の vey-1.md 〜 vey-5.md と veychain.tsv、H 800 と X 1000 は各 cross4800/questions.tsv に本体がある。ideas.md は H 原案。最初は P の Nym 220 件。試験は合成データ限定。課題登録は解決を意味しない。
 
 |veygrit-sys 配下|ブランチ|ディレクトリ|担当ID|うち新規|
