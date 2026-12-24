@@ -1,5 +1,9 @@
 # Current GitHub research snapshot (2026-12-24 JST)
 
+## 2026-12-24 JST　多状態の長さ・公開停止・遷移係数
+
+10件の個別対応を受領。限定412件中213件、残199件。合成の多状態・較正・停止モデルの範囲。[統合記録](replay-updates/20261224-unification-26/README.md)。
+
 ## 2026-12-24 JST　更新過程・固定位相・観測分割
 
 8件の個別対応を受領。限定412件中203件、残209件。観測と補完を固定した合成モデルの範囲。[統合記録](replay-updates/20261224-unification-25/README.md)。
