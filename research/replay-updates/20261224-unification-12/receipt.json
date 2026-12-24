@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-24 JST",
+  "slot": "11:50",
+  "previous_integration": "36176787aecd45a282387517a266bb786247de45",
+  "heads": {
+    "Ethereum-State-Proof-Compression": "5a6657407e84ea4726d8051c318207463a494fae",
+    "Ethereum-Query-Privacy": "c295af1ebeba37c88014c64f11d4d5699c51548a",
+    "Ethereum-Light-Wallet-Infrastructure": "36176787aecd45a282387517a266bb786247de45",
+    "Ethereum-Wallet-Recovery": "3a79fb6ec69c6ddf12f4e36fa268d47c75e2ac25",
+    "Ethereum-research": "6cac06664a26aee99282cc2fae1c1d0987f42646"
+  },
+  "pins": [
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/12/Comparator.lean",
+      "ref": "6cac06664a26aee99282cc2fae1c1d0987f42646",
+      "fixed": "8f79633e778b899d6005e8dfb11461cb31bac685",
+      "main": "8f79633e778b899d6005e8dfb11461cb31bac685",
+      "local": "8f79633e778b899d6005e8dfb11461cb31bac685",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/12/lean.log",
+      "ref": "6cac06664a26aee99282cc2fae1c1d0987f42646",
+      "fixed": "62c8e0630c341456910bb9b3e848a16806a08981",
+      "main": "62c8e0630c341456910bb9b3e848a16806a08981",
+      "local": "62c8e0630c341456910bb9b3e848a16806a08981",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/12/README.md",
+      "ref": "6cac06664a26aee99282cc2fae1c1d0987f42646",
+      "fixed": "eb7cec0f6d81b4bd966bffd1865f57ae394a4075",
+      "main": "eb7cec0f6d81b4bd966bffd1865f57ae394a4075",
+      "local": "eb7cec0f6d81b4bd966bffd1865f57ae394a4075",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-12/compare.py",
+      "ref": "c295af1ebeba37c88014c64f11d4d5699c51548a",
+      "fixed": "c51e036aee88691fd26590667874ec55fa0e5cc9",
+      "main": "c51e036aee88691fd26590667874ec55fa0e5cc9",
+      "local": "c51e036aee88691fd26590667874ec55fa0e5cc9",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-12/results.json",
+      "ref": "c295af1ebeba37c88014c64f11d4d5699c51548a",
+      "fixed": "22dcd09657b39259613c879778bdfac6f9ed7d3b",
+      "main": "22dcd09657b39259613c879778bdfac6f9ed7d3b",
+      "local": "22dcd09657b39259613c879778bdfac6f9ed7d3b",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-12/README.md",
+      "ref": "c295af1ebeba37c88014c64f11d4d5699c51548a",
+      "fixed": "99d6f76b75f69c99ac7705255f2b83780e114648",
+      "main": "99d6f76b75f69c99ac7705255f2b83780e114648",
+      "local": "99d6f76b75f69c99ac7705255f2b83780e114648",
+      "match": true
+    }
+  ],
+  "gate": "reuse same-slot unification/11/gate.json; pinned environment unchanged",
+  "source_ledger_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "original_counts": {
+    "proved": 397,
+    "bounded": 412,
+    "refuted": 191
+  },
+  "priority_counts": {
+    "P0": {
+      "total": 450,
+      "open": 0
+    },
+    "P1": {
+      "total": 550,
+      "open": 0
+    }
+  },
+  "original_changes": 0,
+  "remaining_generalization_or_mapping": {
+    "before": 388,
+    "after": 387
+  },
+  "baseline": [
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "wallet/recovery.mjs",
+      "old": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "current": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "match": true
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "benchmarks/replay/proof.py",
+      "old": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "current": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "match": true
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "old": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "current": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "match": true
+    }
+  ],
+  "baseline_change": "none; new synthetic comparator only",
+  "new_research": {
+    "id": "EX08-025",
+    "classification": "independent reproduction and general termination bound; known consequence; partial Lean scope",
+    "lean": {
+      "declarations": 12,
+      "elapsed_s": 1.985,
+      "scope": "product-bound, enclosure, decision and cap; sign-product polynomial integrality hand proof"
+    },
+    "exact": {
+      "row_pairs": 4916,
+      "groups": 152,
+      "comparisons": 180554,
+      "ties": 3926,
+      "inversions": 7236
+    },
+    "sat": {
+      "sat": 8,
+      "unsat": 8,
+      "scope": "small integer square-root floors"
+    },
+    "smt": {
+      "sat": 8,
+      "unsat": 16,
+      "scope": "8 concrete radical expressions, 3 signs each"
+    },
+    "checker_elapsed_s": 3.1102450659964234
+  },
+  "total_slot_new": {
+    "lean": 27,
+    "sat": 331,
+    "smt": 339,
+    "original_count_changes": 0,
+    "mapped_original_ids": 2
+  },
+  "paper": "no reissue; synthetic model only, no revised main measurements",
+  "next": "equally spaced multicolumn range extension without original ID count, then same-model remaining bounded IDs"
+}
