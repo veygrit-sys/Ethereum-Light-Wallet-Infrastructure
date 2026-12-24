@@ -1,0 +1,5 @@
+EX09-011 RLP 83 149 315 EX09-015 1/8, occupied slot mutation 0/8
+star counts, 2..16 occupied slots 905
+obligation mask checks 20481
+trees 300 subsets 61380 budget cells and witnesses 10770
+PASS both greedy failures, overlapping nonnested supports rejected

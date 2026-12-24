@@ -1,0 +1,9 @@
+caps (4, 4, 4, 4, 4) feasible 70 cost_sum 1232 best 5 winners [(0, 1, 1, 1, 1), (1, 1, 1, 1, 0)]
+caps (1, 2, 1, 2, 1) feasible 18 cost_sum 200 best 5 winners [(0, 1, 1, 1, 1), (1, 1, 1, 1, 0)]
+caps (1, 2, 0, 2, 1) feasible 8 cost_sum 110 best 6 winners [(1, 1, 0, 1, 1)]
+four modes + aggregated totals vs independent enumeration 12286
+free vs bounded aggregate 210
+envelope vs scan scalar queries 60060 three or more ties 939
+negative controls: triple tie, 111-bit input, 12 invalid inputs PASS
+seeded differential cases 250 external 04 baseline True
+PASS

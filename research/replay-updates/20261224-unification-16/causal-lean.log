@@ -1,0 +1,7 @@
+'PrivateStream.make' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateStream.runOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateStream.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateStream.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateStream.optimumLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateStream.stickyOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateStream.stickyAffinity' depends on axioms: [propext, Classical.choice, Quot.sound]

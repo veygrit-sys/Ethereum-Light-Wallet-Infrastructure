@@ -1,0 +1,281 @@
+{
+  "date_jst": "2026-12-24 12:50枠",
+  "baseline": {
+    "ref": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+    "matched_inputs": [
+      {
+        "id": "pinterface",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/replay/proof.py",
+        "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "fixed": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "head": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      },
+      {
+        "id": "winterface",
+        "repo": "Ethereum-Wallet-Recovery",
+        "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+        "path": "wallet/recovery.mjs",
+        "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "fixed": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "head": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      },
+      {
+        "id": "observation",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/live-mainnet/data/observations.json.gz",
+        "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "fixed": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "head": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      }
+    ],
+    "unchanged_complete_baseline_replay": "not repeated",
+    "new_delta_replayed": true
+  },
+  "limits": {
+    "LW_007": "未完",
+    "LW_009": "限定試験"
+  },
+  "links": {
+    "common": "https://github.com/veygrit-sys/Ethereum-research/tree/aa767bc666419e79d39bc6d5a9ab469d05c5dabb/research/ex1000/unification/16",
+    "privacy": "https://github.com/veygrit-sys/Ethereum-Query-Privacy/tree/e9a808f4ae47f0c8e27545398cdd361a2eabb879/reports/06-20261223/ex1000/unification-16",
+    "storage": "https://github.com/veygrit-sys/Ethereum-State-Proof-Compression/tree/e48ce6306b22a7db6cae5f029702dce0d6a2baca/research/ex1000/unification-causal-20261224",
+    "recovery": "https://github.com/veygrit-sys/Ethereum-Wallet-Recovery/tree/03215ba6627fdcc4d9c57a1c14bf7eee90588a27/research/ex1000/unification-causal-20261224",
+    "causal": "https://github.com/veygrit-sys/Ethereum-research/tree/0ce50792caba27e4c4929316eeed224a51128084/research/ex1000/unification/causal-limit"
+  },
+  "original": {
+    "progress_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+    "proved": 397,
+    "bounded": 412,
+    "refuted": 191,
+    "p0_remaining": 0,
+    "p1_remaining": 0
+  },
+  "coverage": {
+    "bounded_mapped": 29,
+    "bounded_pending": 383,
+    "pending_baseline": 189,
+    "pending_reproduce": 194,
+    "ex08_023": "already refuted, newly generalized, outside bounded count"
+  },
+  "distance": {
+    "commit": "aa767bc666419e79d39bc6d5a9ab469d05c5dabb",
+    "blobs": [
+      {
+        "path": "research/ex1000/unification/16/Threshold.lean",
+        "blob": "29074c2909df8b1de93e0a5ca7492696d20a5e02"
+      },
+      {
+        "path": "research/ex1000/unification/16/OriginalThreshold.lean",
+        "blob": "21b167504186afd4cf3cb22dd3880f1102238a9d"
+      },
+      {
+        "path": "research/ex1000/unification/16/README.md",
+        "blob": "84a2cd3c114dd7ee943c7cd7f5ad2f4816009d7f"
+      },
+      {
+        "path": "research/ex1000/unification/16/dependencies.json",
+        "blob": "472d19162fdc4d7957d974bc146565dbe4bb01fc"
+      },
+      {
+        "path": "research/ex1000/unification/16/gate.json",
+        "blob": "c6f11f7c7bce68898661b7a3003d9d5d6c3abfd0"
+      },
+      {
+        "path": "research/ex1000/unification/16/lean.log",
+        "blob": "26cbad55a794e5342ec70996907af18f89198620"
+      },
+      {
+        "path": "research/ex1000/unification/16/dependency-replay.log",
+        "blob": "dcab8a8fae03b308ea91a2fba6f8f877e93655f9"
+      },
+      {
+        "path": "research/ex1000/unification/16/hashes.txt",
+        "blob": "2b2ee5417a2bba5e2b35f6a06cad068b5c8617ae"
+      }
+    ],
+    "specialist_commit": "e9a808f4ae47f0c8e27545398cdd361a2eabb879",
+    "specialist_blobs": [
+      {
+        "path": "reports/06-20261223/ex1000/unification-16/README.md",
+        "blob": "4d33185e3feaa030b772148da530444fd12208c8"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-16/check.py",
+        "blob": "5b7b83ae34d03ddbe1b7f8bdbbcbdf550c206ccf"
+      },
+      {
+        "path": "reports/06-20261223/ex1000/unification-16/results.json",
+        "blob": "a70ef9debc9b7d37e6125984401c3716434ee4e6"
+      }
+    ],
+    "lean_declarations": 31,
+    "sat": {
+      "sat": 38,
+      "unsat": 58
+    },
+    "smt": {
+      "unsat": 3
+    },
+    "exact_row_pairs": 17160,
+    "strict_tv_comparisons": 72588
+  },
+  "storage": {
+    "commit": "e48ce6306b22a7db6cae5f029702dce0d6a2baca",
+    "files": [
+      {
+        "path": "research/ex1000/unification-causal-20261224/README.md",
+        "blob": "2d5e244eb76902d7bd8227af59246f61af206e82"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/bench.py",
+        "blob": "f1cbe874bf44778b27cf731114455a97d9f13bfa"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/results.txt",
+        "blob": "3d0bf0580df3dfa2eaee98d59ac4a0bdd28a0654"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/sat.py",
+        "blob": "c016d0d9eace3e8a018c311346924894948ff748"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/sat.txt",
+        "blob": "3844aef9060d9b99610a03c6efcec20b5f790549"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/storage.py",
+        "blob": "d5f6c3a364c271727d69f691b5d29dfa947aa94f"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/test_storage.py",
+        "blob": "aea89af1cf1ea37d3e808608529b8a784ddece5b"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/tests.txt",
+        "blob": "63f77aaa5e7ea3e23c1352fc3f2d943969b4d554"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/timing.txt",
+        "blob": "84bfc30163f71a4826655c65f9426a73994edf58"
+      }
+    ],
+    "cache_table_blob": "5433bcce2f7f9a1c5fb4f48a44d1e0d9a8b60d4b",
+    "two_saved_blocks": true,
+    "byte_identical_replay": true,
+    "selector_frames": 48,
+    "older_frame_crosschecks": 32,
+    "score_cells": 197171,
+    "dense_median_milliseconds": 55.297,
+    "compact_median_milliseconds": 23.702,
+    "dense_peak_traced_bytes": 119915156,
+    "compact_peak_traced_bytes": 12730597,
+    "sat_replayed": 16
+  },
+  "recovery": {
+    "commit": "03215ba6627fdcc4d9c57a1c14bf7eee90588a27",
+    "files": [
+      {
+        "path": "research/ex1000/unification-causal-20261224/README.md",
+        "blob": "1dc23cdad31311b5578178e25e5b8213d361a091"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/bench.py",
+        "blob": "d2f9c5f8e0b7725bae4f279d7ffa5078a5364afa"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/metrics.txt",
+        "blob": "d820a44feaa19c81b1e67c2a6146136846484c07"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/quadratic.py",
+        "blob": "b97fe73c56dd096149a5c6c3cc682527fe2bb6a5"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/results.txt",
+        "blob": "33a421446eb17520a5f43f41e75788dbb1ab2e75"
+      },
+      {
+        "path": "research/ex1000/unification-causal-20261224/verify.py",
+        "blob": "f1790dc4858465c7f98fae28874d0be7fdc52cf9"
+      }
+    ],
+    "baseline_blob": "61709467d0adc54663bd9acc99c923e93b62e017",
+    "test_log_matches": true,
+    "cases": 12286,
+    "local_queries": 60060,
+    "seeded_cases": 250,
+    "large_case": {
+      "n": 8,
+      "capacity": 52,
+      "total": 133,
+      "center_zero": true,
+      "prior_milliseconds": 175.67822,
+      "auto_milliseconds": 10.19484,
+      "prior_peak_traced_bytes": 4280592,
+      "auto_peak_traced_bytes": 829552
+    }
+  },
+  "causal": {
+    "commit": "0ce50792caba27e4c4929316eeed224a51128084",
+    "files": [
+      {
+        "path": "research/ex1000/unification/causal-limit/Limit.lean",
+        "blob": "4242c8287a9930e240910f18c8ed2a8eb20e7370"
+      },
+      {
+        "path": "research/ex1000/unification/causal-limit/README.md",
+        "blob": "1e6e40f8d84fc664b36f52591e684b64fed58018"
+      },
+      {
+        "path": "research/ex1000/unification/causal-limit/chains.py",
+        "blob": "39656ec3bb8ec5530a84884a61920491d12d3897"
+      },
+      {
+        "path": "research/ex1000/unification/causal-limit/chains.txt",
+        "blob": "b7e55295820096d5aef679cbfb926ff25d0cb6cb"
+      },
+      {
+        "path": "research/ex1000/unification/causal-limit/finite.py",
+        "blob": "42efa290dd3a16e402e7fe264210a74f59dbe103"
+      },
+      {
+        "path": "research/ex1000/unification/causal-limit/finite.txt",
+        "blob": "d3b29b73bcc743097ea896c3a501272ebd22d330"
+      },
+      {
+        "path": "research/ex1000/unification/causal-limit/fixed.py",
+        "blob": "3ab63c8182a3e6abad8ad89fa0f3ee9fac0f506c"
+      },
+      {
+        "path": "research/ex1000/unification/causal-limit/fixed.txt",
+        "blob": "a99b0b376a0e369e4dc960bebb4c0696093c5ccb"
+      },
+      {
+        "path": "research/ex1000/unification/causal-limit/lean.log",
+        "blob": "7218867d0da0191a8964256f7fcbf3ab3f4777f8"
+      },
+      {
+        "path": "research/ex1000/unification/causal-limit/witness.json",
+        "blob": "ff19766b19a8180c50d0a5b46cb4e5e7d9e23cca"
+      },
+      {
+        "path": "research/ex1000/unification/causal-stream/compact.py",
+        "blob": "6ab11ed7e3d2bad612f53f7c8774cbdc1fa8675a"
+      },
+      {
+        "path": "research/ex1000/unification/causal-horizon/policy.json",
+        "blob": "06daf652fcb9f5763053ca02ad2d2fc8be3f39db"
+      }
+    ],
+    "witness_blob_regenerated": "ff19766b19a8180c50d0a5b46cb4e5e7d9e23cca",
+    "three_log_replays_match": true,
+    "lean_axiom_log_matches": true,
+    "existing_lean_declarations_replayed": 7,
+    "scope": "finite synthetic policies and iid limit proof. Markov and several hypotheses have hand proofs with bounded numerical replays; not complete formal semantics."
+  },
+  "paper": "JA/EN v2.0 (22pp) and newer RPC-integrated v3.0 (30pp) read. v3.0 already includes latest causal limit/8-slot result. EX08-023 is a supplement candidate. New cache budget and recovery replays merit integration in next paper revision; paper editing was already being performed separately, so no duplicate PDF was published here.",
+  "novelty": "prior identity not confirmed"
+}

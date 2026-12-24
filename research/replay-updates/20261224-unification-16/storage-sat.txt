@@ -1,0 +1,4 @@
+CaDiCaL 2.1.2
+occupied 2 SAT masks [7] SAT 1 UNSAT 7
+occupied 3 SAT masks [] SAT 0 UNSAT 8
+PASS synthetic EX09-015 only
