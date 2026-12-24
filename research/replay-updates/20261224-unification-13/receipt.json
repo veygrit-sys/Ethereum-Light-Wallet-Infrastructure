@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-24 JST",
+  "slot": "11:50",
+  "previous_integration": "4758b50ed68692723197ecaf3f11c3d228e62283",
+  "heads": {
+    "Ethereum-State-Proof-Compression": "5a6657407e84ea4726d8051c318207463a494fae",
+    "Ethereum-Query-Privacy": "dc0fc7cd8c6a66ed6204a59c08a61c80318b8754",
+    "Ethereum-Light-Wallet-Infrastructure": "4758b50ed68692723197ecaf3f11c3d228e62283",
+    "Ethereum-Wallet-Recovery": "3a79fb6ec69c6ddf12f4e36fa268d47c75e2ac25",
+    "Ethereum-research": "94db3ecd9c3769ccede767204c3a9c9eb147ddd6"
+  },
+  "pins": [
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/13/Support.lean",
+      "ref": "94db3ecd9c3769ccede767204c3a9c9eb147ddd6",
+      "fixed": "b5f411828c5816a5d1d29db4bea6c2c14522dbcb",
+      "main": "b5f411828c5816a5d1d29db4bea6c2c14522dbcb",
+      "local": "b5f411828c5816a5d1d29db4bea6c2c14522dbcb",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/13/Bridge.lean",
+      "ref": "94db3ecd9c3769ccede767204c3a9c9eb147ddd6",
+      "fixed": "c377da7817b2e361ab181bee87137b6fc3056898",
+      "main": "c377da7817b2e361ab181bee87137b6fc3056898",
+      "local": "c377da7817b2e361ab181bee87137b6fc3056898",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/13/lean.log",
+      "ref": "94db3ecd9c3769ccede767204c3a9c9eb147ddd6",
+      "fixed": "7a28a73f8b6b99104fdf07d9ef8a164b24168730",
+      "main": "7a28a73f8b6b99104fdf07d9ef8a164b24168730",
+      "local": "7a28a73f8b6b99104fdf07d9ef8a164b24168730",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/13/bridge.log",
+      "ref": "94db3ecd9c3769ccede767204c3a9c9eb147ddd6",
+      "fixed": "e3d29ffd3b3f838aa23e58fc2c5dbad9b28179e7",
+      "main": "e3d29ffd3b3f838aa23e58fc2c5dbad9b28179e7",
+      "local": "e3d29ffd3b3f838aa23e58fc2c5dbad9b28179e7",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/13/build11.log",
+      "ref": "94db3ecd9c3769ccede767204c3a9c9eb147ddd6",
+      "fixed": "744edb5805495a6bd3893c911c59fa52d190a65d",
+      "main": "744edb5805495a6bd3893c911c59fa52d190a65d",
+      "local": "744edb5805495a6bd3893c911c59fa52d190a65d",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/13/build13.log",
+      "ref": "94db3ecd9c3769ccede767204c3a9c9eb147ddd6",
+      "fixed": "9146c17aa1541dad88ab25a37c33ba824a5d4e0b",
+      "main": "9146c17aa1541dad88ab25a37c33ba824a5d4e0b",
+      "local": "9146c17aa1541dad88ab25a37c33ba824a5d4e0b",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-research",
+      "path": "research/ex1000/unification/13/README.md",
+      "ref": "94db3ecd9c3769ccede767204c3a9c9eb147ddd6",
+      "fixed": "7aafdf36b993f566b7a183af6996a799dfb2d280",
+      "main": "7aafdf36b993f566b7a183af6996a799dfb2d280",
+      "local": "7aafdf36b993f566b7a183af6996a799dfb2d280",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-13/check.py",
+      "ref": "dc0fc7cd8c6a66ed6204a59c08a61c80318b8754",
+      "fixed": "d8ecfb0449f8c9b49b1558f39788c724129db36e",
+      "main": "d8ecfb0449f8c9b49b1558f39788c724129db36e",
+      "local": "d8ecfb0449f8c9b49b1558f39788c724129db36e",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-13/summary.json",
+      "ref": "dc0fc7cd8c6a66ed6204a59c08a61c80318b8754",
+      "fixed": "36e2c34098385638a90779892936a4c3353e41d1",
+      "main": "36e2c34098385638a90779892936a4c3353e41d1",
+      "local": "36e2c34098385638a90779892936a4c3353e41d1",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-13/sat.jsonl",
+      "ref": "dc0fc7cd8c6a66ed6204a59c08a61c80318b8754",
+      "fixed": "f4f1b907072b6571e2e93ffa3e275fc20fbb385d",
+      "main": "f4f1b907072b6571e2e93ffa3e275fc20fbb385d",
+      "local": "f4f1b907072b6571e2e93ffa3e275fc20fbb385d",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-13/smt.jsonl",
+      "ref": "dc0fc7cd8c6a66ed6204a59c08a61c80318b8754",
+      "fixed": "c1d369b1a2655c31dfb35a889ff33f993ecc90b7",
+      "main": "c1d369b1a2655c31dfb35a889ff33f993ecc90b7",
+      "local": "c1d369b1a2655c31dfb35a889ff33f993ecc90b7",
+      "match": true
+    },
+    {
+      "repo": "veygrit-sys/Ethereum-Query-Privacy",
+      "path": "reports/06-20261223/ex1000/unification-13/README.md",
+      "ref": "dc0fc7cd8c6a66ed6204a59c08a61c80318b8754",
+      "fixed": "09fcf425b74ac97fe16908268c1d60412c1bb73f",
+      "main": "09fcf425b74ac97fe16908268c1d60412c1bb73f",
+      "local": "09fcf425b74ac97fe16908268c1d60412c1bb73f",
+      "match": true
+    }
+  ],
+  "gate": "reuse same-slot unification/11/gate.json; pinned environment unchanged",
+  "source_ledger_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "original_counts": {
+    "proved": 397,
+    "bounded": 412,
+    "refuted": 191
+  },
+  "priority_counts": {
+    "P0": {
+      "total": 450,
+      "open": 0
+    },
+    "P1": {
+      "total": 550,
+      "open": 0
+    }
+  },
+  "original_changes": 0,
+  "remaining_generalization_or_mapping": {
+    "before": 387,
+    "after": 387
+  },
+  "baseline": [
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "path": "wallet/recovery.mjs",
+      "old": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "current": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "match": true
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "benchmarks/replay/proof.py",
+      "old": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "current": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "match": true
+    },
+    {
+      "repo": "Ethereum-State-Proof-Compression",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "old": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "current": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "match": true
+    }
+  ],
+  "baseline_change": "none; new abstract support theorem only",
+  "new_research": {
+    "id": "EX08-021 (already mapped in 11)",
+    "classification": "strictly wider model theorem plus two-way bridge; no new EX ID; novelty unconfirmed",
+    "lean": {
+      "declarations": 41,
+      "elapsed_s": 4.088,
+      "scope": "complete iff arbitrary equally spaced finite support, normalized TV, one/two column boundaries, original 3-column equivalence; existing Range 15 replay not added"
+    },
+    "exact": {
+      "row_pairs": 376460,
+      "membership": 4095,
+      "witnesses": 2310,
+      "larger_witnesses": 255
+    },
+    "sat": {
+      "sat": 119,
+      "unsat": 206,
+      "scope": "M=0..4 N=1..2"
+    },
+    "smt": {
+      "sat": 119,
+      "unsat": 206,
+      "scope": "QF_LIA same finite range"
+    },
+    "checker_elapsed_s": 4.536081528000068
+  },
+  "total_slot_new": {
+    "lean": 68,
+    "sat": 656,
+    "smt": 664,
+    "original_count_changes": 0,
+    "mapped_original_ids": 2
+  },
+  "paper": "no reissue in current slot; theory supplement candidate, no change to main operational data or benchmark, current proof scope explicit",
+  "next": "Hellinger optimizer inclusion under more than 3 equally spaced lengths; separate candidate, not yet established"
+}
