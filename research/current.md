@@ -277,3 +277,8 @@ P0 397→345、全体947→895。52件（有限49、証明2、反証1）。168 b
 EX08-014の固定ベルヌーイ3点について、対数余りからFisher二次近似の誤差区間・順序を形式証明。標準公理のみの新規Lean9宣言と、別表現による有理区間3件・負例6件。固定Mathlibの不足モジュールは隔離構築し、メタimport一行を明示した。対数本体へのSAT/SMTは対象外。共通ゲートは別に再生した。[専門側の証明と再現](https://github.com/veygrit-sys/Ethereum-Query-Privacy/tree/977527f077b553b631012343d5dbae00fb807383/reports/06-20261223/ex1000/residual-kl-20261224-0550)。
 
 全P0原IDの受入450、残0（証明175・有限189・反証86）。全EX1000残550はP1。終端重複0、中核／代表の残キュー0。最終回帰で固定692 blob、圧縮14件、復帰6件、EX1000再集計と既存ソルバー条件を確認。今回の証明パッケージは固定取得版とmainを照合して再生。外部査読、実装一般、数学的新規性は保留。[共通台帳](https://github.com/veygrit-sys/Ethereum-research/blob/123dcfcdc93e46ea3ae1987387920d897df3e3ae/research/ex1000/progress.tsv)・[最終監査](https://github.com/veygrit-sys/Ethereum-research/blob/123dcfcdc93e46ea3ae1987387920d897df3e3ae/research/ex1000/runs/final-audit-20261224-0550.json)・[先行研究](https://github.com/veygrit-sys/Ethereum-research/blob/123dcfcdc93e46ea3ae1987387920d897df3e3ae/research/ex1000/prior450/mapping.tsv)・[統合回帰](verification_latest.json)。
+
+
+## 2026-12-24 11:50 JST枠・距離選択の一般化（追加受領15）
+
+[共通固定定理](https://github.com/veygrit-sys/Ethereum-research/tree/e0474273f6f9d14e900c3302c7e65b393a6a9780/research/ex1000/unification/15)・[検証受領](replay-updates/20261224-unification-15/receipt.json)。等間隔有限支持・共通整数質量・固定平均費用の3局所損失条件からTV最小解への含意を一般化。TV、Hellinger、三角識別度に適用。Lean12宣言と独立厳密有理数28,034行対、局所4,160件。SAT/SMTは14の既存条件を超えて実行していない。本枠累計の新規監査はLean130・SAT682・SMT690。一般化/対応未完387、P0/P1残0、原判定変更なし。本文の日英v1.1は既存の実測結論を変更しないため保持、数理補足は次回改訂候補。新規性未確認。

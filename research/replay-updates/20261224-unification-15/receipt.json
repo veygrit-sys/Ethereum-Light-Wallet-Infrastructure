@@ -1,0 +1,79 @@
+{
+  "jst": "2026-12-24 11:50 slot",
+  "source_commit": "e0474273f6f9d14e900c3302c7e65b393a6a9780",
+  "source_url": "https://github.com/veygrit-sys/Ethereum-research/tree/e0474273f6f9d14e900c3302c7e65b393a6a9780/research/ex1000/unification/15",
+  "previous_receipt": "eca905a5ef9f1ff6c1b35229ebd5454f581a882c",
+  "files": [
+    {
+      "path": "research/ex1000/unification/15/Distance.lean",
+      "pin": "373f6bc0ef4c4bcd2dd34e981781b830803c345d",
+      "main": "373f6bc0ef4c4bcd2dd34e981781b830803c345d",
+      "local": "373f6bc0ef4c4bcd2dd34e981781b830803c345d",
+      "ok": true
+    },
+    {
+      "path": "research/ex1000/unification/15/README.md",
+      "pin": "3fd36960e77cd16348714fd6743e52a4af6ba5d0",
+      "main": "3fd36960e77cd16348714fd6743e52a4af6ba5d0",
+      "local": "3fd36960e77cd16348714fd6743e52a4af6ba5d0",
+      "ok": true
+    },
+    {
+      "path": "research/ex1000/unification/15/check.py",
+      "pin": "bbe1e2a01138592e71d192643a4fd3cab1ccf738",
+      "main": "bbe1e2a01138592e71d192643a4fd3cab1ccf738",
+      "local": "bbe1e2a01138592e71d192643a4fd3cab1ccf738",
+      "ok": true
+    },
+    {
+      "path": "research/ex1000/unification/15/results.json",
+      "pin": "527f139c38ab34aa65e0eba062ec7997328b6923",
+      "main": "527f139c38ab34aa65e0eba062ec7997328b6923",
+      "local": "527f139c38ab34aa65e0eba062ec7997328b6923",
+      "ok": true
+    },
+    {
+      "path": "research/ex1000/unification/15/lean.log",
+      "pin": "4baa09479d85337154c082cf731722d8632195c1",
+      "main": "4baa09479d85337154c082cf731722d8632195c1",
+      "local": "4baa09479d85337154c082cf731722d8632195c1",
+      "ok": true
+    },
+    {
+      "path": "research/ex1000/unification/15/hashes.txt",
+      "pin": "b6c3730c63d4914f8311151b776d4a365563f88b",
+      "main": "b6c3730c63d4914f8311151b776d4a365563f88b",
+      "local": "b6c3730c63d4914f8311151b776d4a365563f88b",
+      "ok": true
+    }
+  ],
+  "new_lean_declarations": 12,
+  "lean_elapsed_s": 11.185,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exact_replay": "exact replay PASS {'pairs': 28034, 'cost_groups': 325, 'tri_optima': 806, 'local': 4160}\n",
+  "sat": "not run for this abstract extension, parity evidence 14 unchanged",
+  "smt": "not run for this abstract extension, rational arithmetic and Lean; no extra solver claim",
+  "scope": "equal priors, equal integer row mass, equally spaced finite support, fixed mean; sufficient local loss laws; TV/Hellinger/triangular discrimination instances; no unequal priors or arbitrary support",
+  "progress_blob": "d70b6f83f47304a9aac57eba38c0e777293bb329",
+  "generalization_mapping_pending": 387,
+  "old_classification": {
+    "proved": 397,
+    "bounded": 412,
+    "refuted": 191,
+    "P0_remaining": 0,
+    "P1_remaining": 0
+  },
+  "slot_totals": {
+    "lean": 130,
+    "sat": 682,
+    "smt": 690,
+    "new_mapping_original_ids": 2
+  },
+  "baseline": "same three inputs as 14, no new live samples or operational benchmark",
+  "paper": "read both v1.1 current 14-page papers; no operational value/claim correction; material theory supplement, not reissued in this slot; separate daily task",
+  "newness": "known distances, exact constrained optimizer theorem unconfirmed prior identity"
+}

@@ -1,0 +1,3 @@
+# 2026-12-24 unification 15
+
+[Common fixed theorem and evidence](https://github.com/veygrit-sys/Ethereum-research/tree/e0474273f6f9d14e900c3302c7e65b393a6a9780/research/ex1000/unification/15). Six blobs fixed/main/local match. New sufficient local loss rule, TV/Hellinger/triangular discrimination. Twelve Lean declarations, 28,034 finite ordered pairs and 4,160 local exact checks, no new solver execution or original EX acceptance. Generalization/mapping pending 387. Current v1.1 bilingual papers read; no operational conclusion changed. Preserve them; consider mathematical supplement in next substantive revision. Baseline and concurrent manual-delta limitations from 14 preserved.
