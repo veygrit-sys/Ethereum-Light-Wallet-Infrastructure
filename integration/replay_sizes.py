@@ -49,7 +49,7 @@ def _apply(lengths, ceilings, fresh):
     }
 
 
-def check_sizes(proof, rows, targets):
+def check_sizes(proof, rows, targets, expected_cases=None):
     """Use the caller's verified specialist module and immutable observations."""
     if len(rows) != 2 or len(targets) != 2:
         raise ValueError("expected two observations and their corresponding views")
@@ -75,13 +75,18 @@ def check_sizes(proof, rows, targets):
         reference.append(expected)
         full.append(len(frame))
 
-    def replay(indices, output):
+    observed = {}
+
+    def replay(indices, output, design):
         base = proof.View(rows[0], indices)
         for i, target in enumerate(targets):
             frame = proof.packet(target, [base])
             decoded = proof.decode(frame, target.root, panel, base.cache)
             if decoded != reference[i]:
                 raise ValueError(f"decoded bytes differ at target {i}, subset {indices}")
+            if expected_cases is not None:
+                key = (design, 'AB'[i], len(indices), len(output[i]))
+                observed[key] = len(frame)
             output[i].append(len(frame))
 
     circular = {}
@@ -91,7 +96,7 @@ def check_sizes(proof, rows, targets):
         for start in range(size):
             indices = tuple((start + j) % size for j in range(width))
             seen.add(frozenset(indices))
-            replay(indices, lengths)
+            replay(indices, lengths, "circular")
         circular[width] = lengths
     if len(seen) != size * len(_WIDTHS):
         raise ValueError("repeated circular subset")
@@ -111,8 +116,14 @@ def check_sizes(proof, rows, targets):
         if subset in seen:
             raise ValueError("held-out subset overlaps a circular or earlier test subset")
         seen.add(subset)
-        replay(indices, held_out)
+        replay(indices, held_out, "held_out")
 
+    if expected_cases is not None:
+        for key, length in observed.items():
+            if expected_cases.get(key) != length:
+                raise ValueError(f"paper cache row mismatch {key}: decoded {length} bytes")
+        if len(observed) != len(expected_cases):
+            raise ValueError("unexpected paper cache rows")
     summary = []
     for i, fresh in enumerate(full):
         for width, pair in circular.items():

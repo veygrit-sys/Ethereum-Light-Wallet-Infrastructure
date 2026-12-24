@@ -66,9 +66,10 @@ def main():
     if args.checkout_root or args.snapshot_root:
         flag = '--checkout-root' if args.checkout_root else '--snapshot-root'
         folder = (args.checkout_root or args.snapshot_root).resolve()
-        require(json.loads(run(*python, 'integration/replay.py', flag, str(folder))) == receipt,
+        require(json.loads(run(*python, 'integration/replay.py', flag, str(folder),
+                               "--check-cases", str(PAPER / "data/cache.csv"))) == receipt,
                 'specialist receipt mismatch')
-        print('PASS specialist | 71 allowed / 71 held | 8 packets | 640 decodes')
+        print('PASS specialist | 71 allowed / 71 held | 8 packets | 640 decodes matched row by row')
     else:
         print('SKIP specialist replay (supply --checkout-root or --snapshot-root)')
 

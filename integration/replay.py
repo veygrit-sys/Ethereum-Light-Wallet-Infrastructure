@@ -1,5 +1,6 @@
 """Offline LW-007 and LW-009 replay. Use pinned local inputs, with no RPC access."""
 import argparse
+import csv
 import gzip
 import hashlib
 import importlib.util
@@ -108,7 +109,7 @@ def receive(tmp, i, n):
     return {"context": ctx, "fields": typed(proof, panel, answers)}
 
 
-def replay(tmp):
+def replay(tmp, expected_cases=None):
     from replay_sizes import check_sizes
     proof, rows = load(tmp)
     targets = [proof.View(row, range(64)) for row in rows]
@@ -133,7 +134,7 @@ def replay(tmp):
         input=json.dumps(meta).encode()))
     return {"source_blobs": {p["id"]: p["blob"] for p in LOCK},
             "scope": "Archived headers and tags. No live finality, UI, or network.",
-            "LW-007": wallet, "LW-009": check_sizes(proof, rows, targets)}
+            "LW-007": wallet, "LW-009": check_sizes(proof, rows, targets, expected_cases)}
 
 
 def main():
@@ -143,6 +144,7 @@ def main():
     group.add_argument("--checkout-root", type=Path, help="parent of sibling Git checkouts")
     group.add_argument("--receive", nargs=3, help=argparse.SUPPRESS)
     parser.add_argument("--measure", action="store_true", help="print results without comparing receipt")
+    parser.add_argument("--check-cases", type=Path, help="compare every decoded frame size with cache.csv")
     args = parser.parse_args()
     if args.receive:
         tmp, index, count = args.receive
@@ -150,7 +152,16 @@ def main():
         return
     with TemporaryDirectory() as tmp:
         stage(args, Path(tmp))
-        result = replay(Path(tmp))
+        cases = None
+        if args.check_cases:
+            cases = {}
+            with args.check_cases.open(newline="", encoding="utf8") as fh:
+                for row in csv.DictReader(fh):
+                    key = (row["design"], row["target"], int(row["cached_accounts"]), int(row["subset_id"]))
+                    check(key not in cases, "duplicate paper cache row")
+                    cases[key] = int(row["raw_B"])
+            check(len(cases) == 640, "expected 640 paper cache rows")
+        result = replay(Path(tmp), cases)
     if not args.measure:
         expected = json.loads(BASE.with_suffix(".json").read_text())
         check(result == expected, "receipt differs, compare --measure output and zlib versions")

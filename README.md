@@ -14,6 +14,27 @@ Start with Python 3.10+ alone. Expect 640 cache cases and 52 → 2 wins on held-
 
 上記は集計の検算です。証明の復元とウォレットの読取り判定まで確認する場合は、専門2件を隣に配置して `python3 -B check_paper.py --checkout-root ..` を実行してください。100万口座は合成試験記録を再集計します。
 
+## EX1000 final dispositions / 1,000問の最終判定 · 2026-12-24
+
+| Priority | Proved under stated assumptions | Bounded | Refuted | Total |
+|---|---:|---:|---:|---:|
+| P0 | 175 | 189 | 86 | 450 |
+| P1 | 222 | 223 | 105 | 550 |
+| Total | 397 | 412 | 191 | 1,000 |
+
+[Handoff and 17 candidates](https://github.com/veygrit-sys/Ethereum-research/blob/04765d56ce7bbe27e4994ffca736af83b56f60ea/research/ex1000/handoff-20261224.md) · [Offline recount](check_ex1000.py) · [Integration status](research/current.md)
+
+With access to the separate Ethereum-research repository, run one of the following from this root. The first reads Git objects without switching branches. The second accepts the extracted [pinned archive](https://github.com/veygrit-sys/Ethereum-research/archive/04765d56ce7bbe27e4994ffca736af83b56f60ea.zip).
+
+```sh
+python3 -B check_ex1000.py --repo ../Ethereum-research
+python3 -B check_ex1000.py --snapshot /path/to/extracted-repository
+```
+
+The checker verifies seven Git blob IDs, joins five question files to 1,004 history rows by ID and checks final dispositions against the archived counts. This recount does not rerun proofs or establish novelty. The paper remains a separate two-block experiment. Full specialist replay through check_paper.py compares all 640 unpadded frame sizes with cache.csv by design, target, cache width and subset ID.
+
+原票5件、履歴、最終集計を固定し、同じIDは最終判定のみを集計します。限定検証412問と反証191問を一般証明に含めません。次の候補は一般定理化・理論統一・先行研究との照合です。P2は未着手です。
+
 ## Research ownership
 
 | Report | Source of truth | Integration objective |
