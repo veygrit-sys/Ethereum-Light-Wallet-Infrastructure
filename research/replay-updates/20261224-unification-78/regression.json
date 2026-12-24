@@ -1,0 +1,9 @@
+{
+  "sat_checks": 28,
+  "smt_queries": {
+    "strictly_cheaper_counterexample": "unsat",
+    "equality_witness": "sat",
+    "positive_middle_length_at_optimum": "unsat"
+  },
+  "scope": "finite seed cardinality; fractional 0/16/32B real model; excludes headers and timing; Lean not executed"
+}
