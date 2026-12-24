@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-24 JST",
+  "prior_integration": "2534feced0465545c48c60e382efc0fea028c964",
+  "prior_common": "0f95aef024b2b82bfea1112afd1c309af5c4e9ba",
+  "prior_coverage": {
+    "coverage": "5d709efe371e7b3ddc54087c7c2ae46e9de58368",
+    "remaining": "10f2b4e48636fadc96b328a487ffa368a305b0d0"
+  },
+  "original_progress": {
+    "path": "research/ex1000/progress.tsv",
+    "blob": "d70b6f83f47304a9aac57eba38c0e777293bb329"
+  },
+  "baseline": {
+    "commit": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+    "owner": "veygrit-sys",
+    "sources": [
+      {
+        "id": "pinterface",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/replay/proof.py",
+        "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+      },
+      {
+        "id": "winterface",
+        "repo": "Ethereum-Wallet-Recovery",
+        "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+        "path": "wallet/recovery.mjs",
+        "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+      },
+      {
+        "id": "observation",
+        "repo": "Ethereum-State-Proof-Compression",
+        "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+        "path": "benchmarks/live-mainnet/data/observations.json.gz",
+        "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+      }
+    ],
+    "checks": [
+      {
+        "id": "pinterface",
+        "pinned": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "main": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+        "ok": true
+      },
+      {
+        "id": "winterface",
+        "pinned": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "main": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+        "ok": true
+      },
+      {
+        "id": "observation",
+        "pinned": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "main": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+        "ok": true
+      }
+    ]
+  },
+  "original_specialist_files": [
+    {
+      "path": "research/ex1000/p1-20261224-0750n/README.md",
+      "commit": "18f11eb7c1f398c0d83672c1286f59ff09bd0a63",
+      "local": "ex26/README.md",
+      "blob": "1c9ac50f06262ef0251805b5c6c8d2ec52269acd"
+    },
+    {
+      "path": "research/ex1000/p1-20261224-0750n/results.log",
+      "commit": "18f11eb7c1f398c0d83672c1286f59ff09bd0a63",
+      "local": "ex26/results.log",
+      "blob": "18dbb8b40ab2a1b588e10d0f6c4e68feb87a647b"
+    },
+    {
+      "path": "research/ex1000/p1-20261224-0750n/check.py",
+      "commit": "18f11eb7c1f398c0d83672c1286f59ff09bd0a63",
+      "local": "ex26/check.py",
+      "blob": "c96df617232127e855596f8a488a3a6302077ef2"
+    },
+    {
+      "path": "research/ex1000/unification-21/certificates.py",
+      "blob": "077e2ff5e1c3e823d1c57546e5fddc38f55ac8e7",
+      "commit": "fb8fad5acc824d325adb247d00254c6797ab6f5b",
+      "local": "adapters/certificates-21.py"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/ex01-007/pareto.py",
+      "blob": "1f874b5b2e9052cbd72f97ac6af39376f724e9d4",
+      "commit": "57eb329bc98b1cc18d483c761473ea2d954235c2",
+      "local": "adapters/pareto.py"
+    },
+    {
+      "path": "reports/06-20261223/ex1000/core-t01-t03-20261224-0235/verify_core.py",
+      "blob": "7acb946ff517fd9a1e987343126efb3ac2957225",
+      "commit": "57eb329bc98b1cc18d483c761473ea2d954235c2",
+      "local": "adapters/verify_core.py"
+    }
+  ],
+  "upstream": [
+    {
+      "repo": "Ethereum-research",
+      "sha": "25e93eae8d67db0ddde2b426c362a0338d348aae",
+      "files": [
+        {
+          "path": "research/ex1000/unification/35/README.md",
+          "blob": "ee1670dc8caaf5cddcba7c23d81e79e80100cf7c"
+        },
+        {
+          "path": "research/ex1000/unification/35/RecoveryState.lean",
+          "blob": "fe83a9bac80814033255a9b11db2c88ef564ffc9"
+        },
+        {
+          "path": "research/ex1000/unification/35/RecoveryState.log",
+          "blob": "023ce2b3cad929795b00010744c58435c565ece6"
+        },
+        {
+          "path": "research/ex1000/unification/35/audit.log",
+          "blob": "fba22b59e227e250d6814aa8ed01b21babf9b9de"
+        },
+        {
+          "path": "research/ex1000/unification/35/audit.py",
+          "blob": "a7b9aa2d2d01cd57ed6fbde380b7068ed9e42ac7"
+        },
+        {
+          "path": "research/ex1000/unification/35/bridges.tsv",
+          "blob": "1bb5920a85cc91302b82a8004c24f9a568bf8e3d"
+        },
+        {
+          "path": "research/ex1000/unification/35/count.json",
+          "blob": "87b453fce49860e5373820a8bf727e959f4d6cb3"
+        },
+        {
+          "path": "research/ex1000/unification/35/count.py",
+          "blob": "1c0540830db5e1d1807f2c03a9ab1b29a86a71b0"
+        },
+        {
+          "path": "research/ex1000/unification/35/coverage.tsv",
+          "blob": "285bca72a5efd7fc85dd337a1929b3cbd2b01b50"
+        },
+        {
+          "path": "research/ex1000/unification/35/remaining.tsv",
+          "blob": "541ab524426fb9d6b2261c22fcb7a5976d57040b"
+        }
+      ]
+    },
+    {
+      "repo": "Ethereum-Wallet-Recovery",
+      "sha": "291dbe9ea13b2da9f0bdcbd93bab869a109826aa",
+      "files": [
+        {
+          "path": "research/ex1000/unification-35/EX26-001.json",
+          "blob": "c651977a1f071eae9aaaf462ad772963854add32"
+        },
+        {
+          "path": "research/ex1000/unification-35/EX26-005.json",
+          "blob": "b8db7d5a0a7e2dfd8acce18add5e99ebb7796682"
+        },
+        {
+          "path": "research/ex1000/unification-35/EX26-006.json",
+          "blob": "0783d3c1e168b846a0c43af50ac88c4aad78b1b0"
+        },
+        {
+          "path": "research/ex1000/unification-35/EX26-010.json",
+          "blob": "f80b27a3a2b75f9d30c51b48961e20be0f347ddb"
+        },
+        {
+          "path": "research/ex1000/unification-35/EX26-011.json",
+          "blob": "af2c5c4f5931f2f480cb9e2c4e96dfb906c9fd88"
+        },
+        {
+          "path": "research/ex1000/unification-35/EX26-015.json",
+          "blob": "e4f7007b534ccfacf65baee36cfec874819bba5c"
+        },
+        {
+          "path": "research/ex1000/unification-35/EX26-016.json",
+          "blob": "e5eec349a0fe51110b5ba4afb198bda2a342c5f9"
+        },
+        {
+          "path": "research/ex1000/unification-35/EX26-020.json",
+          "blob": "937ea0c58c7614488961d00ffcbb7d2f63a77a2b"
+        },
+        {
+          "path": "research/ex1000/unification-35/EX26-021.json",
+          "blob": "bd8fe74f79122b66fbb4e7df7fac751cf986f3d8"
+        },
+        {
+          "path": "research/ex1000/unification-35/EX26-025.json",
+          "blob": "4ec1c83210239e355f6a2328e1dc95c804babc4c"
+        },
+        {
+          "path": "research/ex1000/unification-35/README.md",
+          "blob": "11cc4c80f50d52cac3a032c2e41d80fc0a0a9f65"
+        },
+        {
+          "path": "research/ex1000/unification-35/benchmark.json",
+          "blob": "8382c74fe66c5f53488c31b448244f811d8af1c3"
+        },
+        {
+          "path": "research/ex1000/unification-35/benchmark.py",
+          "blob": "b9923b35e7d22a9e98c78459871bda484f9c7a8b"
+        },
+        {
+          "path": "research/ex1000/unification-35/check.py",
+          "blob": "db0e93786a8b5d21f7306514e03133b2968b6488"
+        },
+        {
+          "path": "research/ex1000/unification-35/solvers.json",
+          "blob": "75b90ebc82413adbba089ec137afce08dd3a847d"
+        },
+        {
+          "path": "research/ex1000/unification-35/solvers.py",
+          "blob": "f8e5f95717eef38ae0c2653090db5a8b39ef6163"
+        }
+      ]
+    }
+  ],
+  "tests": {
+    "lean": 9,
+    "sat": 2,
+    "smt": 4
+  }
+}
