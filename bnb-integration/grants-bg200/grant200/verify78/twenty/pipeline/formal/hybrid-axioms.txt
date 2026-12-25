@@ -1,0 +1,10 @@
+'Hybrid.canonicalUnique' depends on axioms: [propext, Quot.sound]
+'Hybrid.disabledUnique' does not depend on any axioms
+'Hybrid.insertSafe' depends on axioms: [propext, Quot.sound]
+'Hybrid.insertExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid.emptyExact' depends on axioms: [propext, Quot.sound]
+'Hybrid.advanceSafe' depends on axioms: [propext, Quot.sound]
+'Hybrid.stepRefines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid.runRefines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid.fullHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid.publishedBytes' depends on axioms: [propext, Classical.choice, Quot.sound]

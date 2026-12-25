@@ -2,7 +2,15 @@
 
 [日本語論文](BNB_Payment_Evidence_JA.pdf) · [English paper](BNB_Payment_Evidence_EN.pdf) · [全計測値](trials.csv) · [集計表](summary.csv) · [追加実験と継続目標](../../bnb-integration/grants-bg200/grant200/verify78/allfit/)
 
-2026-12-25 · Research supplement 03 · Private research draft. This is a separate application study. It does not change the Ethereum light-wallet paper, its 11-page evidence map, or any claims about wallet communication. Both papers cover local measurements. No claims about actual service throughput, network finality or external audit.
+2026-12-25 · Research supplement 04 · Private research draft. This is a separate application study. It does not change the Ethereum light-wallet paper, its 11-page evidence map, or any claims about wallet communication. Both papers cover local measurements. No claims about actual service throughput, network finality or external audit.
+
+## 第4版の検証 / Parallel output and mixed identifiers
+
+[追加実装と実測条件](../../bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/) · [判定表](../../bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/audit.csv) · [39定理](../../bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/formal/)
+
+日英各15ページ。13〜15ページにファイル出力の並行化、バッファーの受け渡し、任意IDと数値IDを併用する場合の検証を追加した。主試験の10条件で最大RSSは半減、安定20倍は4条件。追試の大整数・変動額・拒否混在は引き続き未達。Rustは未測定。旧版の結果はそのまま残した。
+
+The fourth supplement adds 1,872 file observations, including a separately labelled UTF-8 pilot and two balanced follow-ups. The offline audit recomputes the new tables and checks the 39 theorem dependency records. Timing is specific to the adapter and the host. The C++ numeric-only results do not establish a Rust speed ratio.
 
 ## 第3版の検証 / Mixed-policy review
 

@@ -1,0 +1,7 @@
+'DecimalLane.hundredsExact' depends on axioms: [propext, Quot.sound]
+'DecimalLane.tensExact' depends on axioms: [propext, Quot.sound]
+'DecimalLane.hundredsSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalLane.asciiSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalLane.quadExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalLane.octetExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalLane.limbExact' depends on axioms: [propext, Classical.choice, Quot.sound]

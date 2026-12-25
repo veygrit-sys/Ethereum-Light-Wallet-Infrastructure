@@ -245,6 +245,25 @@ def check():
  assert {r['id'] for r in ledger if r['current']=='OPEN'}=={'G200-B17','G200-C20'}
  assert sum(int(r['cases']) for r in ledger)==5686
  return summary
+def pipeline_trials():
+ import importlib.util
+ d=FILES/'pipeline'
+ spec=importlib.util.spec_from_file_location('pipeline_evidence',d/'analyze.py')
+ module=importlib.util.module_from_spec(spec)
+ spec.loader.exec_module(module)
+ assert subprocess.check_output([sys.executable,'-B',str(d/'analyze.py')])==(d/'audit.csv').read_bytes()
+ a=module.load()
+ b=module.load(True)
+ keys=module.keys
+ workload=[(k,r) for k in keys for r in (1,2)]
+ def count(metric,other):
+  return sum(float(a[k,r,'review'][metric])<float(a[k,r,other][metric]) for k,r in workload)
+ assert [count(m,'previous') for m in ('ms','mad','p95')]==[18,15,12]
+ assert count('ms','serial')==20
+ assert sum(all(a[k,r,'review']['stable']=='1' for r in (1,2)) for k in keys)==4
+ assert all(float(a[k,r,'review']['sdk_ratio'])>20 and int(a[k,r,'review']['half']) for k,r in workload)
+ return a,b,module.load(2),module.verified()
+
 if __name__=='__main__':
  import io,sys
  s=io.StringIO();out=csv.writer(s,lineterminator='\n')
@@ -261,6 +280,8 @@ if __name__=='__main__':
   file_trials(memory=True,accelerated=True)
   file_trials(accelerated=True)
   ledger_evidence()
+  pipeline_trials()
+  print('OK: 1872 file observations and 39 added theorem records')
   print('OK: 144 prior + 144 crossed observations, 8 table rows, 78 scoped criteria')
   print('OK: 264 follow-up, 192 native JSON, 288 buffer reuse and 128 component observations, numeric samples, archived QA and theorem logs')
   print('OK: 480 file + 480 in-memory + 576 suffix-index observations, 64 round summaries, mixed ledger checks and theorem logs')

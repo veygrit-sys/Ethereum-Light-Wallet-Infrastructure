@@ -1,3 +1,5 @@
+import itertools
+from check import pipeline_trials
 """Render both supplement PDFs. Fonts are provided by the Debian Noto CJK package."""
 from check import check, HERE, evidence, followup, components
 from check import file_trials, ledger_evidence, PROFILES, AMOUNTS
@@ -48,6 +50,7 @@ ram,_=file_trials(memory=True)
 suffix,_=file_trials(memory=True,accelerated=True)
 disk_suffix,_=file_trials(accelerated=True)
 cross=ledger_evidence()
+pipe,target,transfer,rust_trial=pipeline_trials()
 def txt(x,y,t,size=11,col=ink,f='R',align='l'):
  if not t.isascii():f='JP'
  c.setFont(f,size);c.setFillColor(HexColor(col))
@@ -69,12 +72,12 @@ def para(y,t,size=11.6,lead=18,x=40,w=515,col=ink):
  return y
 def start(page,heading,tag):
  txt(40,34,'BNB   /   PAYMENT EVIDENCE',10,teal,'H')
- txt(555,34,'RESEARCH SUPPLEMENT    '+('01' if page<=3 else '02' if page<=7 else '03')+'     /     25 DEC 2026',9,dim,'H','r')
+ txt(555,34,'RESEARCH SUPPLEMENT    '+('01' if page<=3 else '02' if page<=7 else '03' if page<=12 else '04')+'     /     25 DEC 2026',9,dim,'H','r')
  rule(40,46,515,teal,1.4)
  txt(40,78,tag,10,teal,'H')
  txt(40,112,heading,21 if ja else 22,ink,'H')
  rule(40,789,515);txt(40,811,'HUSKY    /    INTERNAL RESEARCH     +     OFFLINE MEASUREMENTS',8.2,dim,'H')
- txt(555,811,f'{page}   /   12',9,teal,'H','r')
+ txt(555,811,f'{page}   /   15',9,teal,'H','r')
 def label(y,t):txt(40,y,t,14,teal,'H')
 def either(a,b):return a if ja else b
 def second():
@@ -394,6 +397,83 @@ def indexed_file_io():
  txt(40,771,'verify78/twenty/accelerated/files/    /    compare.py    /    observations.csv    /    results.csv',9.6,dim)
  c.showPage()
 
+def pipeline_comparison():
+ L=either
+ start(13,L('ファイル出力と予算判定の並行化','Overlapping file writes and budget checks'),'13    /    ORDERED FILE OUTPUT')
+ assert para(147,L('10条件の全てで、既存SDKと検査処理を合わせた時間の中央値は新版の20倍を超えた。2回とも12組中11組以上が20倍に達したのは4条件。非連番IDの全件受理と単一受取先の大整数で、固定額・変動額とも安定基準を満たした。','Median ratios against the SDK adapter exceeded 20x in both rounds for all ten workloads. Four met the stability test of 11 or more wins out of 12 in each round. All-accepted sparse IDs and single-recipient wide amounts passed with both fixed and varying payments.'),11.3,16.8)<210
+ xs=[44,225,337,438,550]
+ section_row(238,xs,L(['条件','新版の時間 (ms)','対SDK倍率','20倍以上の組数','最大RSS削減'],['Workload','Time (ms)','vs SDK','Wins at 20x','Peak RSS saved']))
+ for i,(f,k) in enumerate(itertools.product(PROFILES,AMOUNTS)):
+  key=f+'-'+k
+  a,b=[pipe[key,r,'review'] for r in (1,2)]
+  both=a['stable']==b['stable']=='1'
+  def twin(metric,fmt='.2f'):return ' / '.join(format(float(z[metric]),fmt) for z in (a,b))
+  items=[trial_name(f,k),twin('ms'),twin('sdk_ratio'),twin('wins20','.0f'),twin('saved_pct','.1f')+'%']
+  y=264+23*i
+  for j,(x,t) in enumerate(zip(xs,items)):
+   txt(x,y,t,10.2,(teal if both else gold) if j==3 else ink,'R','r' if j else 'l')
+  rule(40,y+6,515)
+ txt(40,500,L('各列は初回 / 追試。1回につき10万件を12組測定。速度比は各実装の中央値の比。','Round 1 / round 2. Each round had 12 pairs of 100,000 requests. Speedups use ratios of medians.'),10,dim)
+ label(538,L('同じ入力と出力を保った比較','Matched inputs and complete outputs'))
+ assert para(565,L('8〜9ページと同じ入力で、SDK、12ページの旧版、新しい索引の逐次版、新版の4方式を測った。24通りの実行順を1度ずつ使った。RAM上のファイルを開いてから全件の判定・残高・受理履歴を出力し、ファイル名を確定するまでを測定した。起動、永続化の待ち時間、通信は含まない。','We used the same files as on pages 8–9. All 24 orders of four implementations ran once per workload. They were the SDK adapter, the prior indexed executable, a serial control with the new ID router, and the new writer. Timing includes file open, decisions, balances, accepted history and final rename on a RAM filesystem. Startup, durable sync and network operations are excluded.'),10.9,15.7)<661
+ assert para(691,L('新版は2,048件ごとに判定結果を渡す。最大8ブロックの待ち行列で出力順を保ち、1本の書き込み処理が384 KiBずつ出力する。大整数の十進変換には16桁単位で並列演算を使う。全入力の検証が終わるまで一時ファイルを出力先に移さない。','The reviewer hands off groups of 2,048 decisions through an eight-block queue. One writer emits ordered chunks of 384 KiB. A vectorized conversion formats 16 decimal places at a time. Only a fully validated batch can replace the target file.'),10.7,15.7,col=dim)<758
+ txt(40,777,'verify78/twenty/pipeline/    /    study.py    /    results.csv    /    observations.csv',9.5,dim)
+ c.showPage()
+
+def latency_and_transfer():
+ L=either
+ start(14,L('遅延のばらつきと追加の書き込み試験','Latency variation and a second queue'),'14    /    REPEATED MIXED WORKLOADS')
+ assert para(146,L('13ページの10条件を2回ずつ比較した。旧版より新版の中央値が短かったのは20回中18回、絶対偏差の中央値が小さかったのは15回、p95が短かったのは12回。各12組のため、p95は最大値に等しい。','In 20 comparisons against the prior executable on page 13, the new writer lowered the median in 18, median absolute deviation in 15 and p95 in 12. With 12 observations per round, the nearest-rank p95 is the maximum.'),11.1,16)<198
+ label(219,L('複合・変動額の遅延  (ms)','Combined varying amounts in milliseconds'))
+ xs=[45,250,397,545]
+ section_row(251,xs,L(['実装','中央値','絶対偏差の中央値','p95'],['Implementation','Median','Median abs. deviation','p95']))
+ def twin(data,key,method,field,digits=2):
+  return ' / '.join(format(float(data[key,r,method][field]),f'.{digits}f') for r in (1,2))
+ for j,(m,t) in enumerate(zip(['previous','serial','review'],L(['旧版','新版の逐次処理','並行処理'],['Prior','Serial control','Overlapped']))):
+  y=277+j*22
+  for i,(x,v) in enumerate(zip(xs,[t]+[twin(pipe,'combined-varied',m,f) for f in ('ms','mad','p95')])):
+   txt(x,y,v,10.2,ink,'R','r' if i else 'l')
+  rule(40,y+6,515)
+ label(361,L('追加試験　固定額と変動額の比較','Follow-up trials on both amount patterns'))
+ assert para(388,L('8受取先、大整数、拒否混在のまま、金額とIDを変えた。試験Aでは出力を待ち行列にコピーし、試験Bではバッファーを渡す。両試験は別測定で、各行は同じ回のSDKとの比較。各セルは初回 / 追試。','Both trials use eight recipients, wide amounts and mixed decisions. Trial A copies output into a second queue. Trial B transfers buffer ownership. Each row compares against the SDK adapter in its own round. Cells show round 1 / round 2.'),10.5,15.2)<444
+ xs=[45,253,365,455,549]
+ section_row(472,xs,L(['試験 / ID / 金額','時間 (ms)','倍率','20倍の組数','両基準'],['Trial / IDs / amount','Time (ms)','vs SDK','20x wins','Both']))
+ idx=0
+ for data,mode,name in [(target,'queued','A'),(transfer,'pool','B')]:
+  for profile,k in itertools.product(['combined','utf8'],AMOUNTS):
+   key=profile+'-'+k
+   ok=all(int(data[key,r,mode][f]) for r in (1,2) for f in ('stable','half'))
+   title=name+' / '+('UTF8' if profile=='utf8' else L('数値末尾','Suffix'))+' / '+L('固定' if k=='fixed' else '変動',k)
+   items=[title,twin(data,key,mode,'ms'),twin(data,key,mode,'sdk_ratio'),twin(data,key,mode,'wins20',0),L('合格','Pass') if ok else L('未達','Miss')]
+   y=497+idx*20
+   for i,(x,v) in enumerate(zip(xs,items)):txt(x,y,v,10,(teal if ok else gold) if i==4 else ink,'R','r' if i else 'l')
+   rule(40,y+6,515)
+   idx+=1
+ assert para(678,L('UTF8は日本語や記号などを含む。順序の偏った予備試験は別にし、A・Bで全24順列を使った。Aのコピー方式は固定額・数値末尾で合格したが、Bで同方式を再測定すると8組・11組で未達だった。各試験の合格数は合算しない。','UTF8 includes Japanese and punctuation. The pilot had unbalanced order and stays separate. A and B used all 24 permutations. Retesting the copy method from A in B gave only 8 and 11 wins on fixed suffix IDs. Its earlier pass did not repeat. Counts cannot be pooled.'),10.6,15.2,col=dim)<749
+ txt(40,774,'pipeline/    /    audit.csv    /    target/results.csv    /    pool/results.csv',9.5,dim)
+ c.showPage()
+
+def extensions():
+ L=either
+ start(15,L('索引の正しさと検証範囲','Identifier equality and verification scope'),'15    /    CORRECTNESS AND LIMITS')
+ label(151,L('文字列を比較して重複を判定','Full-string replay checks'))
+ assert para(180,L('共通接頭辞と規定の数値末尾を持つIDにはビットマップを使い、その他は8枠のバケットで管理する。短いタグが一致したら長さと文字列全体を比較し、満杯なら別の集合に記録する。受理時だけIDを登録する。表記が非標準なら一括で既存のJSON処理に戻す。','A fixed classifier uses the bitmap for canonical numeric suffixes. Other IDs go through eight-slot buckets. Matching tags require a full length and byte comparison. A full bucket spills into a separate set. Only accepted IDs enter the index. Noncanonical spelling returns the batch to the original JSON parser.'),11,16.5)<264
+ label(287,L('Leanによる追加の39定理','39 additional Lean theorems'))
+ assert para(316,L('22定理がバイト列の識別、衝突処理、履歴、順序を保つ分割出力を扱う。10定理が索引の併用を扱う。残る7定理は十進16桁の算術を検証する。数値キーは異なるIDを区別し、振り分けはバッチ内で固定し、出力の順序を保つと仮定する。JSON解析、機械命令、スレッド制御やOSの書き込みは証明対象外。','There are 22 theorems on byte labels, overflow, histories and ordered output, 10 on combining the two indexes and 7 on decimal arithmetic. Proofs assume a fixed classifier, injectivity on numeric hits, and ordered blocks with the same encoders. They do not certify JSON parsing, machine instructions, thread synchronization or OS writes.'),10.9,16.3)<422
+ assert para(430,L('索引の照合1,494件でLean、C++、Pythonの結果は一致した。IDの文字列70,157件と、強制衝突を含む445,170回の検索を検査した。独立した統合試験では200,511行が一致した。検証終盤の入力異常12件で出力先は変化しなかった。','All 1,494 index queries agreed across Lean, C++ and Python. The ID helper covered 70,157 strings and 445,170 probes including forced collisions. Integration checks matched on 200,511 rows. Twelve late input failures left the destination unchanged.'),10.6,15.5,col=dim)<505
+ label(536,L('RustとC++の同条件試験','Matched Rust and C++ harness'))
+ assert para(565,L('同じ入力・出力配列と独立整数計算を使う。ローカル環境にRustコンパイラがないため、下記はC++だけの測定である。10万件、予備4回、実測24回。入力は展開済みでファイルとJSONを含まず、20倍の合否から除外した。','Both kernels have the same buffers and integer oracle. Only C++ was measured because no local Rust compiler was available. Each case used 100,000 decoded requests, four warmups and 24 samples. These timings exclude files and JSON and do not count toward the 20x target.'),10.7,15.5)<633
+ xs=[45,283,422,547]
+ section_row(657,xs,L(['C++の条件','受理数','中央値 (ms)','p95 (ms)'],['C++ case','Accepted','Median (ms)','p95 (ms)']))
+ for i,(key,row) in enumerate(rust_trial['cases'].items()):
+  title=L(['固定・全件受理','固定・拒否混在','変動・全件受理','変動・拒否混在'][i],['Fixed, all fit','Fixed, mixed','Varied, all fit','Varied, mixed'][i])
+  y=682+i*21
+  for j,(x,v) in enumerate(zip(xs,[title,f"{row['counts'][0]:,}"]+[f"{row['ns']['cpp'][f]/1e6:.3f}" for f in ('median','p95')])):
+   txt(x,y,v,10.2,ink,'R','r' if j else 'l')
+  rule(40,y+6,515)
+ txt(40,774,'pipeline/    /    formal/    /    id/    /    rust/    /    replay.sh',9.5,dim)
+ c.showPage()
+
 def render(lang):
  global c,ja
  ja=lang=='JA';L=either
@@ -401,7 +481,7 @@ def render(lang):
  c.setTitle(L('決済予算の一括判定における処理時間の比較','Batch budget review for agent payments'))
  c.setAuthor('Husky | Internal research')
  start(1,L('決済予算の一括判定における処理時間の比較','Batch budget review for agent payments'),'01    /    RESULTS')
- txt(555,78,L('追試は4・5・7頁、追加実験は8–12頁','Follow-ups on pp. 4, 5 and 7. File and memory trials on pp. 8-12.'),9.5,teal,'H','r')
+ txt(555,78,L('最新の結果は13–15頁','Latest results on pp. 13-15.'),9.5,teal,'H','r')
  assert para(148,L('AIエージェントの支出要求を10万件ずつ処理し、既存SDKと履歴を残す最適化版を比較した。金額を固定しても変えても、すべて予算内に収まると既存SDKが速く、後半の半数が上限を超えると最適化版が速かった。','We compared a session budget tracker with a batch reviewer that retains decision history. At 100,000 requests, the upstream SDK was faster when all requests fit. The optimized reviewer was faster when the second half exceeded the budget. Both patterns held with constant and varying amounts.'))<228
  label(241,L('図1　受理条件ごとの処理時間','Figure 1. Time by acceptance pattern'))
  txt(40,263,L('各12回の中央値、単位はミリ秒。短いほど速い。','Median of 12 runs in milliseconds. Shorter is faster.'),10,dim)
@@ -466,5 +546,8 @@ def render(lang):
  memory_comparison()
  file_checks()
  indexed_file_io()
+ pipeline_comparison()
+ latency_and_transfer()
+ extensions()
  c.save()
 for lang in ('EN','JA'):render(lang)
