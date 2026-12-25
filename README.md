@@ -2,6 +2,12 @@
 
 A reproducible integration research hub for proof compression, offline recovery and query privacy. The specialist repositories remain the source of truth. This is not a production wallet or a claim of submission readiness.
 
+## Try the offline lab
+
+[Open the English guide](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/tree/847dd211e636eb0ef7af0ffbf1437bb842564a8d/reviewer) · [Download the standalone HTML](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/raw/847dd211e636eb0ef7af0ffbf1437bb842564a8d/reviewer/index.html) · [Review all SDK results](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/blob/847dd211e636eb0ef7af0ffbf1437bb842564a8d/reviewer/summary.txt)
+
+Save the HTML and open it locally. Run synthetic BSC and opBNB budget checks, compare 88 saved BNB SDK trials or explore Ethereum proof sizes. No wallet or API key is needed. The browser reference and the SDK benchmark are separate. The candidate did not beat SDK reserve alone.
+
 ## Verify the paper / 論文を検証する
 
 [English paper](paper/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語論文](paper/Ethereum_Light_Wallet_Paper_JA.pdf) · [Reproduction guide / 追試手順](paper/) · [CSV](paper/data/)
