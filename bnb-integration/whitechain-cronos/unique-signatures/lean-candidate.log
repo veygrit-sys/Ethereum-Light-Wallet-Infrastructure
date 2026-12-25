@@ -1,0 +1,5 @@
+'duplicate_no_change' depends on axioms: [propext, Quot.sound]
+'step_conservation' depends on axioms: [propext, Quot.sound]
+'step_no_overdraft' depends on axioms: [propext, Quot.sound]
+'batch_conservation' depends on axioms: [propext, Quot.sound]
+'batch_no_overdraft' depends on axioms: [propext, Quot.sound]

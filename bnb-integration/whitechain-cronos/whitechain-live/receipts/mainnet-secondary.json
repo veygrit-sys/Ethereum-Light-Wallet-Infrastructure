@@ -1,0 +1,1 @@
+{"network":"mainnet","endpoint":"https://eth.llamarpc.com","matches":false,"independent_consensus":false,"error":"RPC transport: curl: (22) The requested URL returned error: 403\n"}

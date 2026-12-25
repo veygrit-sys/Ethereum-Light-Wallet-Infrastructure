@@ -1,0 +1,1 @@
+{"network":"testnet","endpoint":"https://rpc.sepolia.org","matches":false,"independent_consensus":false,"error":"RPC transport: curl: (22) The requested URL returned error: 404\n"}

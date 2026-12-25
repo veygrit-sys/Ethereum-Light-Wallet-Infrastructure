@@ -1,0 +1,14 @@
+rustc-1.86.0-x86_64-unknown-linux-gnu.tar.xz: OK
+install: creating uninstall script at [local Rust prefix]/lib/rustlib/uninstall.sh
+install: installing component 'rustc'
+
+    rustc installed.
+
+rust-std-1.86.0-x86_64-unknown-linux-gnu.tar.xz: OK
+install: creating uninstall script at [local Rust prefix]/lib/rustlib/uninstall.sh
+install: installing component 'rust-std-x86_64-unknown-linux-gnu'
+
+    rust std installed.
+
+rustc 1.86.0 (05f9846f8 2025-03-31)
+exit=0

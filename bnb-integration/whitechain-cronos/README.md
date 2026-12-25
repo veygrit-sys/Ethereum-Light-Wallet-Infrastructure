@@ -57,3 +57,7 @@ Cronosでは、既存TS/WASM予算カーネルを使いつつ別チェーン・�
 ## Million-row streaming and repeated-authorization SDK experiment (2026-12-26 JST)
 
 [SDK streaming research, reproducible million-row checks and measured limitations](sdk-stream/README.md). Scoped full-materialization memory reductions; repeated-signature speedups are not unique-signature or official SDK results.
+
+## Actual Whitechain proof / Super Root experiment and unique-signature follow-up (2026-12-26 JST)
+
+[Whitechain real state proofs, Super Root matching and testnet SDK](whitechain-live/README.md) and [one million unique digest signatures, Rust/C++ and official SDK comparison](unique-signatures/README.md). Provider-reported finality is not independently established; see exact benchmark scopes and open gates.

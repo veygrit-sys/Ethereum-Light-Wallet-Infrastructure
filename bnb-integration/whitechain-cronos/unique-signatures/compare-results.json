@@ -1,0 +1,29 @@
+{
+  "unique_digests": 1000000,
+  "unique_r": 1000000,
+  "reference_stratified": 127,
+  "paired_rows": 256,
+  "samples_s": {
+    "python_reference": [
+      6.823936403990956,
+      6.720364234002773,
+      6.77887681600987
+    ],
+    "prior_native": [
+      0.23064130601414945,
+      0.25497209100285545,
+      0.23299611899710726
+    ],
+    "cpp_known_public_key": [
+      0.11693537399696652,
+      0.12433050900290255,
+      0.10026897200441454
+    ]
+  },
+  "median_s": {
+    "python_reference": 6.77887681600987,
+    "prior_native": 0.23299611899710726,
+    "cpp_known_public_key": 0.11693537399696652
+  },
+  "scope": "synthetic digest kernel only. C++ known public key and parity check, Python recovers address. One thread. Comparison not identical API or full x402. Unique check separate, not timed."
+}
