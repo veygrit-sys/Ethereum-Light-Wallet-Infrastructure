@@ -45,3 +45,7 @@ Cronosでは、既存TS/WASM予算カーネルを使いつつ別チェーン・�
 ## Phase 3 follow-up (2026-12-26 JST)
 
 [Archive replay, signature verification, batched reservation and strict metrics](phase3/README.md). Earlier evidence and statuses remain historical.
+
+## Dedicated offline execution environment (2026-12-26 JST)
+
+[Million-row reproducible validation environment and scoped performance results](env-million/README.md). Missing toolchains and official SDK are reported, not substituted.

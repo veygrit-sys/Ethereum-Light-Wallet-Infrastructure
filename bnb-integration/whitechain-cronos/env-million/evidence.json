@@ -1,0 +1,115 @@
+{
+  "date_jst": "2026-12-26",
+  "parent": "6836043d2727ac12e2ba79397499c81320544358",
+  "actual_ethereum_blocks": 21,
+  "actual_proof_paths": 357,
+  "million_rows_per_mode": 1000000,
+  "unique_chain_events_million": false,
+  "summary": [
+    {
+      "run": "bench-optimized-first.jsonl",
+      "mode": "wide",
+      "baseline": "bigint",
+      "speed": 23.20020425044793,
+      "proc_vmhwm_reduction": 0.9634517766497462,
+      "wait4_reduction": 0.7112131259032559
+    },
+    {
+      "run": "bench-optimized-first.jsonl",
+      "mode": "narrow",
+      "baseline": "ts",
+      "speed": 12.521641221721149,
+      "proc_vmhwm_reduction": 0.9636946977372509,
+      "wait4_reduction": 0.7111885733718755
+    },
+    {
+      "run": "bench-optimized-first.jsonl",
+      "mode": "narrow",
+      "baseline": "wasm",
+      "speed": 13.326703197989596,
+      "proc_vmhwm_reduction": 0.9665681853522002,
+      "wait4_reduction": 0.7336521875490043
+    },
+    {
+      "run": "bench-results.jsonl",
+      "mode": "wide",
+      "baseline": "bigint",
+      "speed": 22.70630201544041,
+      "proc_vmhwm_reduction": 0.9631776338220253,
+      "wait4_reduction": 0.7106205250596659
+    },
+    {
+      "run": "bench-results.jsonl",
+      "mode": "narrow",
+      "baseline": "ts",
+      "speed": 17.61284056520049,
+      "proc_vmhwm_reduction": 0.9636225523295071,
+      "wait4_reduction": 0.7113586124808706
+    },
+    {
+      "run": "bench-results.jsonl",
+      "mode": "narrow",
+      "baseline": "wasm",
+      "speed": 16.66941321654945,
+      "proc_vmhwm_reduction": 0.9664120947630923,
+      "wait4_reduction": 0.7338090010976949
+    },
+    {
+      "run": "bench-reproduction.jsonl",
+      "mode": "wide",
+      "baseline": "bigint",
+      "speed": 24.38163748343016,
+      "proc_vmhwm_reduction": 0.9633214467651554,
+      "wait4_reduction": 0.7104859335038363
+    },
+    {
+      "run": "bench-reproduction.jsonl",
+      "mode": "narrow",
+      "baseline": "ts",
+      "speed": 24.718420115240562,
+      "proc_vmhwm_reduction": 0.9636010472088506,
+      "wait4_reduction": 0.7097187793828532
+    },
+    {
+      "run": "bench-reproduction.jsonl",
+      "mode": "narrow",
+      "baseline": "wasm",
+      "speed": 28.986562793712952,
+      "proc_vmhwm_reduction": 0.9664721898094126,
+      "wait4_reduction": 0.7337514700117601
+    }
+  ],
+  "environment": {
+    "cpp": "executed",
+    "wasm": "executed",
+    "ts": "executed",
+    "rust": "source only",
+    "lean": "candidate only",
+    "official_sdk": "offline install ENOTCACHED"
+  },
+  "fresh_runner": "pass for available tools; identical data receipt",
+  "formal_verified": false,
+  "live_network": false,
+  "cost_usd": 0,
+  "full_sdk_20x_90pct": false,
+  "sha256": {
+    "Budget.lean": "27a57b0398c9e08b35ae35536f0a0390a168fb5f51963315f2142e1dd17b6e25",
+    "README.md": "5c626764730eca5af87097c3450e453c60d982b8f1423aab8573cfe285631c9b",
+    "bench-initial-results.jsonl": "204275e87194bd97c073ebd2907518ffee213e7dae2f7643afbc9f3796dbb838",
+    "bench-optimized-first.jsonl": "cd7440e887bceb547787a31ba8c02cd3dcb0063f87bc6d304ad57d4dfda24a9d",
+    "bench-reproduction.jsonl": "b4399a31b2326eeffb436f29fa102d76a1950192b3f1f5a2d9584d36f2d931fc",
+    "bench-results.jsonl": "c80cc772c65156fa93f4f842db3a33fdcf660f2d0f059486842304708b05e418",
+    "bench.py": "77a9b36c70bf5ba3fa60a04bf383791b93e8d4cbc35310e90742743753d2a240",
+    "check-results.json": "3e9758076d6efc945f657206f1ab13f57e1b96983bae0fae95644876d2022911",
+    "check.py": "4e49893ac0de73e9ce7238e67043f5198bc6aa8fb76833ae607d6b52160ae0da",
+    "data-receipt.jsonl": "093ea84258fd9d258a47b1674a42c154ba8f9eee5f049d6343d136e644415cce",
+    "environment.json": "8a2538c960f8718e2efe772425b8e50a2a5830b4ea08087c1d2fcf8af7919bc1",
+    "kernel-reference.cpp": "cc4ae09c95394a53776edbe7ba5ab6cc8712b2a8f85843b2067b60bde79e6898",
+    "kernel.cpp": "6851df88a99cf47b599a8864b54a31d3d703194aa75bd58e5d7cd795da5346a4",
+    "kernel.mjs": "2e14adfc590f69ba2d7d38935416fe36c3b2683eebb7080315c36ebb679d3be1",
+    "kernel.rs": "2185e3d7417c315077e16cd8eeeb6b4f0a980edd3ea5291ad73f9ba00165c0ca",
+    "prepare_data.py": "17cd0e2805da8c789888a58f4092a61ee5c352cc011538ea8b22f81a4e339c15",
+    "probe.py": "e606128df15cdb212c226216472e5f61bce064a6d1abd7d0d22fcb46a47995d0",
+    "run.sh": "33982408a4416b8a3fd6fb0e1e08a15e55292e1b8c01e2494cc28236fc12e109"
+  }
+}
