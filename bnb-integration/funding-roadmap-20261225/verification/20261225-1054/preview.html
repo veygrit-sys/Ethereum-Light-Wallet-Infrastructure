@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BNB Light Wallet — offline evidence</title>
+<style>
+body {margin:0; font:16px/1.6 system-ui,sans-serif; color:#17232d; background:#f5f6f2}
+main {max-width:880px; margin:auto; padding:clamp(18px,5vw,64px)}
+h1 {font-size:clamp(30px,5vw,49px); line-height:1.07; letter-spacing:-.035em; margin:0}
+.notice {border-left:4px solid #937217; padding:.6em 1em; font-weight:600; background:#fff5d4}
+.wrap {overflow-x:auto; border:1px solid #d1d8d6; border-radius:10px; background:white}
+table {border-collapse:collapse;width:100%;text-align:left}
+th,td {padding:.58em .9em; border-bottom:1px solid #e6ebe7; white-space:nowrap}
+th {background:#e6ede8}
+td:nth-child(n+3) {font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body><main>
+<h1>BNB Light Wallet</h1>
+<p class="notice">Synthetic, read-only replay. No live RPC, Nym route or balance verification.</p>
+<p>12 successful fixture runs and 76 expected rejections across four SDK configurations. The SDK reported the observed balance as unverified.</p>
+<div class="wrap">
+<table>
+<thead><tr><th>SDK configuration</th><th>Flow</th><th>Mock value</th><th>Requests</th><th>JSON bytes</th></tr></thead>
+<tbody><tr><td>bsc</td><td>height</td><td>0x35</td><td>2</td><td>202</td></tr>
+<tr><td>bsc</td><td>header</td><td>0x35</td><td>2</td><td>389</td></tr>
+<tr><td>bsc</td><td>balance</td><td>0x2710</td><td>5</td><td>931</td></tr>
+<tr><td>bsc-testnet</td><td>height</td><td>0x35</td><td>2</td><td>202</td></tr>
+<tr><td>bsc-testnet</td><td>header</td><td>0x35</td><td>2</td><td>389</td></tr>
+<tr><td>bsc-testnet</td><td>balance</td><td>0x2710</td><td>5</td><td>931</td></tr>
+<tr><td>opbnb</td><td>height</td><td>0x35</td><td>2</td><td>202</td></tr>
+<tr><td>opbnb</td><td>header</td><td>0x35</td><td>2</td><td>389</td></tr>
+<tr><td>opbnb</td><td>balance</td><td>0x2710</td><td>5</td><td>931</td></tr>
+<tr><td>opbnb-testnet</td><td>height</td><td>0x35</td><td>2</td><td>204</td></tr>
+<tr><td>opbnb-testnet</td><td>header</td><td>0x35</td><td>2</td><td>391</td></tr>
+<tr><td>opbnb-testnet</td><td>balance</td><td>0x2710</td><td>5</td><td>935</td></tr></tbody>
+</table>
+</div>
+<p>Mock payload sizes include each request and response. Transport overhead and live latency require separate evidence.</p>
+</main></body></html>

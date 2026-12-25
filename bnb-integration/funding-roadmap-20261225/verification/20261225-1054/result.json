@@ -1,0 +1,218 @@
+{
+  "sdkBlob": "c2aee63ddc464de78a5e39174786fc9477da7b46",
+  "data": "synthetic injected transport only",
+  "evidence": [
+    {
+      "network": "bsc",
+      "flow": "height",
+      "mockValue": "0x35",
+      "mockTrace": [
+        "eth_chainId",
+        "eth_blockNumber"
+      ],
+      "requestBytes": 122,
+      "responseBytes": 80,
+      "routeAttested": false
+    },
+    {
+      "network": "bsc",
+      "flow": "header",
+      "mockValue": {
+        "number": "0x35",
+        "hash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+        "stateRoot": "0x3434343434343434343434343434343434343434343434343434343434343434"
+      },
+      "mockTrace": [
+        "eth_chainId",
+        "eth_getBlockByNumber"
+      ],
+      "requestBytes": 141,
+      "responseBytes": 248,
+      "routeAttested": false
+    },
+    {
+      "network": "bsc",
+      "flow": "balance",
+      "mockValue": {
+        "chainId": 56,
+        "block": "0x35",
+        "blockHash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+        "stateRoot": "0x3434343434343434343434343434343434343434343434343434343434343434",
+        "observedBalance": "0x2710",
+        "status": "unverified",
+        "verifiedBalance": null
+      },
+      "mockTrace": [
+        "eth_chainId",
+        "eth_getBlockByNumber",
+        "eth_getBalance",
+        "eth_getBlockByNumber",
+        "eth_chainId"
+      ],
+      "requestBytes": 393,
+      "responseBytes": 538,
+      "routeAttested": false
+    },
+    {
+      "network": "bsc-testnet",
+      "flow": "height",
+      "mockValue": "0x35",
+      "mockTrace": [
+        "eth_chainId",
+        "eth_blockNumber"
+      ],
+      "requestBytes": 122,
+      "responseBytes": 80,
+      "routeAttested": false
+    },
+    {
+      "network": "bsc-testnet",
+      "flow": "header",
+      "mockValue": {
+        "number": "0x35",
+        "hash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+        "stateRoot": "0x3434343434343434343434343434343434343434343434343434343434343434"
+      },
+      "mockTrace": [
+        "eth_chainId",
+        "eth_getBlockByNumber"
+      ],
+      "requestBytes": 141,
+      "responseBytes": 248,
+      "routeAttested": false
+    },
+    {
+      "network": "bsc-testnet",
+      "flow": "balance",
+      "mockValue": {
+        "chainId": 97,
+        "block": "0x35",
+        "blockHash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+        "stateRoot": "0x3434343434343434343434343434343434343434343434343434343434343434",
+        "observedBalance": "0x2710",
+        "status": "unverified",
+        "verifiedBalance": null
+      },
+      "mockTrace": [
+        "eth_chainId",
+        "eth_getBlockByNumber",
+        "eth_getBalance",
+        "eth_getBlockByNumber",
+        "eth_chainId"
+      ],
+      "requestBytes": 393,
+      "responseBytes": 538,
+      "routeAttested": false
+    },
+    {
+      "network": "opbnb",
+      "flow": "height",
+      "mockValue": "0x35",
+      "mockTrace": [
+        "eth_chainId",
+        "eth_blockNumber"
+      ],
+      "requestBytes": 122,
+      "responseBytes": 80,
+      "routeAttested": false
+    },
+    {
+      "network": "opbnb",
+      "flow": "header",
+      "mockValue": {
+        "number": "0x35",
+        "hash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+        "stateRoot": "0x3434343434343434343434343434343434343434343434343434343434343434"
+      },
+      "mockTrace": [
+        "eth_chainId",
+        "eth_getBlockByNumber"
+      ],
+      "requestBytes": 141,
+      "responseBytes": 248,
+      "routeAttested": false
+    },
+    {
+      "network": "opbnb",
+      "flow": "balance",
+      "mockValue": {
+        "chainId": 204,
+        "block": "0x35",
+        "blockHash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+        "stateRoot": "0x3434343434343434343434343434343434343434343434343434343434343434",
+        "observedBalance": "0x2710",
+        "status": "unverified",
+        "verifiedBalance": null
+      },
+      "mockTrace": [
+        "eth_chainId",
+        "eth_getBlockByNumber",
+        "eth_getBalance",
+        "eth_getBlockByNumber",
+        "eth_chainId"
+      ],
+      "requestBytes": 393,
+      "responseBytes": 538,
+      "routeAttested": false
+    },
+    {
+      "network": "opbnb-testnet",
+      "flow": "height",
+      "mockValue": "0x35",
+      "mockTrace": [
+        "eth_chainId",
+        "eth_blockNumber"
+      ],
+      "requestBytes": 122,
+      "responseBytes": 82,
+      "routeAttested": false
+    },
+    {
+      "network": "opbnb-testnet",
+      "flow": "header",
+      "mockValue": {
+        "number": "0x35",
+        "hash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+        "stateRoot": "0x3434343434343434343434343434343434343434343434343434343434343434"
+      },
+      "mockTrace": [
+        "eth_chainId",
+        "eth_getBlockByNumber"
+      ],
+      "requestBytes": 141,
+      "responseBytes": 250,
+      "routeAttested": false
+    },
+    {
+      "network": "opbnb-testnet",
+      "flow": "balance",
+      "mockValue": {
+        "chainId": 5611,
+        "block": "0x35",
+        "blockHash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+        "stateRoot": "0x3434343434343434343434343434343434343434343434343434343434343434",
+        "observedBalance": "0x2710",
+        "status": "unverified",
+        "verifiedBalance": null
+      },
+      "mockTrace": [
+        "eth_chainId",
+        "eth_getBlockByNumber",
+        "eth_getBalance",
+        "eth_getBlockByNumber",
+        "eth_chainId"
+      ],
+      "requestBytes": 393,
+      "responseBytes": 542,
+      "routeAttested": false
+    }
+  ],
+  "totals": {
+    "success": 12,
+    "stop": 36,
+    "badChain": 12,
+    "badId": 12,
+    "badShape": 12,
+    "changedHead": 4
+  }
+}
