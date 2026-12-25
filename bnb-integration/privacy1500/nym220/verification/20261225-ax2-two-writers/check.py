@@ -46,6 +46,7 @@ def exercise(mode, first, second, keep, same_key):
             else:
                 assert outcome == ("repeated" if expected[key_b] == second else "conflict")
             assert dict(a.execute("SELECT key,value FROM result").fetchall()) == expected
+            assert dict(b.execute("SELECT key,value FROM result").fetchall()) == expected
             return outcome
 
 
