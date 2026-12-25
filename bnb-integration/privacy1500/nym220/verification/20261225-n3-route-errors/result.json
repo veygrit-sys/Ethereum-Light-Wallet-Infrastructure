@@ -1,0 +1,12 @@
+{
+  "groups_and_budgets": 759,
+  "latent_assignments": 48640,
+  "perfect_labels": [
+    "7/12",
+    "11/12"
+  ],
+  "one_wrong_of_each": [
+    "1/2",
+    "1"
+  ]
+}
