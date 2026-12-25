@@ -1,9 +1,79 @@
 """Recompute every table from pinned logs. Standard library, Python >=3.10."""
 from measure import HERE,SOURCE,preflight
 import hashlib,collections,json,statistics,csv,itertools,math
+import subprocess,sys
 if not __debug__:raise SystemExit('run with assertions enabled')
 methods=['upstream','local','optimized']
 FOLLOW=SOURCE/'tenfold'
+FILES=SOURCE/'twenty'
+PROFILES=('base','sparse','wide','mixed','combined')
+AMOUNTS=('fixed','varied')
+
+def file_trials(memory=False,accelerated=False):
+ """Check the source pins, every observation and the published round summaries offline."""
+ profiles=PROFILES
+ if accelerated:
+  assert memory
+  directory=FILES/'accelerated'
+  command=[sys.executable,'-B','accelerated/compare.py']
+  profiles=('sparse','mixed','combined')
+ else:
+  directory=FILES/'memory' if memory else FILES
+  command=[sys.executable,'-B','bench.py']+(['--memory'] if memory else [])
+ actual=subprocess.check_output(command,cwd=FILES)
+ assert actual==(directory/'results.csv').read_bytes()
+ with (directory/'results.csv').open() as f:
+  trials=list(csv.DictReader(f))
+ index={(r['profile'],r['kind'],int(r['round'])):r for r in trials}
+ assert len(trials)==4*len(profiles) and set(index)==set(itertools.product(profiles,AMOUNTS,(1,2)))
+ # These values are called out in prose. A new run needs a fresh interpretation.
+ if not memory:
+  assert [int(index['base',k,r]['wins20']) for k in AMOUNTS for r in (1,2)]==[11,10,10,12]
+ elif not accelerated:
+  assert all(round(float(index['mixed','fixed',r]['saved_pct']),1)==49.1 for r in (1,2))
+ else:
+  assert [int(index['combined','varied',r]['wins20']) for r in (1,2)]==[9,10]
+  assert all(int(row['memory']) for row in trials)
+ manifest=json.loads((FILES/'manifest.json').read_text())
+ assert set(manifest)=={f+'-'+k for f in PROFILES for k in AMOUNTS}
+ for f,k in itertools.product(PROFILES,AMOUNTS):
+  case=manifest[f+'-'+k]
+  assert len(bytes.fromhex(case['inputSHA']))==len(bytes.fromhex(case['responseSHA']))==32
+  assert case['n']==100000 and sum(case['counts'].values())==100000
+  if f in ('mixed','combined'):
+   assert case['counts']==manifest['mixed-'+k]['counts']
+   assert set(case['counts'])=={'accept','replay','policy','budget'}
+  else:
+   assert case['counts']=={'accept':100000}
+ return index,manifest
+
+def ledger_evidence():
+ """Verify counts in the recorded tests without invoking compilers or a solver."""
+ folder=FILES/'formal'
+ for src,domain,sequence in [
+   ('axioms.txt','BudgetReview','insertMember eligible sameReason stepBound sameStep fullHistory appendRun resume replayPriority heldState noDuplicates boundedStep'),
+   ('borrow-axioms.txt','LimbReview','carryBound digitBound digitConservation valueBound resultShape conservation exactDifference'),
+   ('../accelerated/formal/axioms.txt','SuffixIndex','decimalUnique rawExact layout addressBound noAlias maskTest byteBound exactInsert historyBound fullMembership wireMembership')]:
+  axioms=(folder/src).read_text().splitlines()
+  names=sequence.split()
+  assert len(axioms)==len(names)
+  for name,line in zip(names,axioms):
+   prefix=f"'{domain}.{name}' depends on axioms: ["
+   assert line.startswith(prefix) and line.endswith(']')
+   assert set(line[len(prefix):-1].split(', ')) <= {'propext','Quot.sound','Classical.choice'}
+ pre=(folder/'precheck.txt').read_text()
+ assert 'ordered batches 44325 splits 173895 ' in pre
+ assert 'two-limb subtraction with incoming borrow 151266' in pre
+ cross=json.loads((folder/'cross.txt').read_text())
+ assert cross['batches']==cross['cpp']==494 and cross['mismatches']==0
+ assert sum(cross['acceptReplayScopePolicyBudget'])==cross['positions']==3489
+ assert all(v>0 for v in cross['acceptReplayScopePolicyBudget'])
+ cpp=json.loads((FILES/'native/tests.json').read_text())
+ assert (cpp['batches'],cpp['rows'],cpp['unsupported'])==(49,27710,27)
+ rust=json.loads((FILES/'rust/smoke.json').read_text())
+ assert rust['rust_measured'] is False and rust['n']==100000 and len(rust['checks'])==4
+ assert all(v['accepted']+v['held']==100000 for v in rust['checks'])
+ return cross
 
 def evidence():
  """Check archived theorem logs and recompute numeric medians. Does not invoke Lean."""
@@ -185,5 +255,10 @@ if __name__=='__main__':
   evidence()
   followup()
   components()
+  file_trials()
+  file_trials(memory=True)
+  file_trials(memory=True,accelerated=True)
+  ledger_evidence()
   print('OK: 144 prior + 144 crossed observations, 8 table rows, 78 scoped criteria')
   print('OK: 264 follow-up, 192 native JSON, 288 buffer reuse and 128 component observations, numeric samples, archived QA and theorem logs')
+  print('OK: 480 file + 480 in-memory + 288 suffix-index observations, 52 round summaries, mixed ledger checks and theorem logs')

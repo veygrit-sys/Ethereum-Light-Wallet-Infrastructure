@@ -10,7 +10,7 @@ A reproducible integration research hub for proof compression, offline recovery 
 
 [English paper](paper/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語論文](paper/Ethereum_Light_Wallet_Paper_JA.pdf) · [Reproduction guide / 追試手順](paper/) · [CSV](paper/data/)
 
-[BNB決済の補足論文 / Payment evidence study](paper/bnb/) · [全件受理の性能試験 / All-accepted benchmark](bnb-integration/grants-bg200/grant200/verify78/allfit/) · [10万件の入出力比較 / Full JSON and binary results](bnb-integration/grants-bg200/grant200/verify78/tenfold/)
+[BNB決済の補足論文 / Payment evidence study](paper/bnb/) · [全件受理の性能試験 / All-accepted benchmark](bnb-integration/grants-bg200/grant200/verify78/allfit/) · [10万件の入出力比較 / Full JSON and binary results](bnb-integration/grants-bg200/grant200/verify78/tenfold/) · [20倍速とメモリ半減の検証 / Mixed inputs](bnb-integration/grants-bg200/grant200/verify78/twenty/)
 
 ```sh
 python3 -B check_paper.py --tables-only

@@ -5,6 +5,10 @@ Technical proposal · 25 December 2026 · private draft, review required
 
 An agent reserves 60 out of 100 units, retries after a timeout and later observes a transfer. Which request consumed the budget? Can two invoices use the same log? What was known when the first decision was made? The proposed SDK exposes evidence for these questions without retaining signing authority. A treasury service, billing backend or wallet developer can inspect the same records after a restart. Our immediate goal is a developer tool for BNB Smart Chain and opBNB. The project has no official affiliation with BNB Chain.
 
+## Mixed-policy evaluation
+
+The [research SDK and test matrix](../twenty/) cover out-of-order IDs, eight recipients, 256-bit amounts, retries and budget holds. The two native file trials cut maximum process RSS by 87.7–91.8% across ten local profiles against a Node adapter using the pinned tracker. The normal and large-amount single-recipient workloads exceeded 20× by median. No file workload met the stricter consistency test of at least 11 of 12 pairs above or at 20× in each round. Buffer tests and the optional numeric suffix index have their own measurements. There is no production latency or universal throughput guarantee. Rust comparison remains unmeasured.
+
 ## Full-output follow-up
 
 The [local experiments](../tenfold/) and [bilingual supplement](../../../../../paper/bnb/) add two 100,000-request all-accepted trials. The specialized C++ JSON path read and wrote the same complete bytes as a standard JSON adapter around the pinned SDK reserve method. The two rounds gave 17.76–18.66× for fixed and 18.31–19.17× for variable amounts by ratio of medians. Adding reserve to the native path changed the comparison to 2.28–2.79×. A separate equal-capacity binary comparison excludes JSON. These numbers depend on the encoding, ordered IDs, single-recipient policy and offline inputs. They cannot predict service-wide latency. The historical tables below retain their original scope.

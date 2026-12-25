@@ -1,0 +1,7 @@
+'LimbReview.carryBound' depends on axioms: [propext, Quot.sound]
+'LimbReview.digitBound' depends on axioms: [propext, Quot.sound]
+'LimbReview.digitConservation' depends on axioms: [propext, Quot.sound]
+'LimbReview.valueBound' depends on axioms: [propext, Quot.sound]
+'LimbReview.resultShape' depends on axioms: [propext, Quot.sound]
+'LimbReview.conservation' depends on axioms: [propext, Quot.sound]
+'LimbReview.exactDifference' depends on axioms: [propext, Quot.sound]

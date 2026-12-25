@@ -1,5 +1,6 @@
 """Render both supplement PDFs. Fonts are provided by the Debian Noto CJK package."""
 from check import check, HERE, evidence, followup, components
+from check import file_trials, ledger_evidence, PROFILES, AMOUNTS
 from reportlab.pdfgen import canvas
 from reportlab.pdfbase import pdfmetrics as pm
 from reportlab.pdfbase.ttfonts import TTFont as RLFont
@@ -42,6 +43,10 @@ rows=check()
 kernels=evidence()
 timings,native,reuse=followup()
 parts=components()
+trials,manifest=file_trials()
+ram,_=file_trials(memory=True)
+suffix,_=file_trials(memory=True,accelerated=True)
+cross=ledger_evidence()
 def txt(x,y,t,size=11,col=ink,f='R',align='l'):
  if not t.isascii():f='JP'
  c.setFont(f,size);c.setFillColor(HexColor(col))
@@ -63,12 +68,12 @@ def para(y,t,size=11.6,lead=18,x=40,w=515,col=ink):
  return y
 def start(page,heading,tag):
  txt(40,34,'BNB   /   PAYMENT EVIDENCE',10,teal,'H')
- txt(555,34,'RESEARCH SUPPLEMENT    '+('01' if page<=3 else '02')+'     /     25 DEC 2026',9,dim,'H','r')
+ txt(555,34,'RESEARCH SUPPLEMENT    '+('01' if page<=3 else '02' if page<=7 else '03')+'     /     25 DEC 2026',9,dim,'H','r')
  rule(40,46,515,teal,1.4)
  txt(40,78,tag,10,teal,'H')
  txt(40,112,heading,21 if ja else 22,ink,'H')
  rule(40,789,515);txt(40,811,'HUSKY    /    INTERNAL RESEARCH     +     OFFLINE MEASUREMENTS',8.2,dim,'H')
- txt(555,811,f'{page}   /   7',9,teal,'H','r')
+ txt(555,811,f'{page}   /   11',9,teal,'H','r')
 def label(y,t):txt(40,y,t,14,teal,'H')
 def either(a,b):return a if ja else b
 def second():
@@ -224,6 +229,141 @@ def json_trials():
  txt(40,775,'tenfold/    /    native-results.csv    /    native-repeat-results.csv    /    secondary/samples.csv',9.4,dim)
  c.showPage()
 
+def trial_name(profile,kind):
+ names=either(['基本','非連番','大整数','混合','複合'],['Base','Sparse','Wide','Mixed','Combined'])
+ return names[PROFILES.index(profile)]+either('・',' / ')+either(['固定','変動'],['fixed','varied'])[AMOUNTS.index(kind)]
+def section_row(y,xx,items,sz=10):
+ rule(40,y-15,515,pale,22)
+ for j,(x,t) in enumerate(zip(xx,items)):
+  txt(x,y,t,sz,teal,'H','r' if j else 'l')
+def trial_summary(data):
+ L=either
+ pairs=[(p,k) for p in PROFILES for k in AMOUNTS]
+ def passes(f,k,key):return all(int(data[f,k,r][key]) for r in (1,2))
+ n=sum(passes(*key,'stable') for key in pairs)
+ m=sum(passes(*key,'memory') for key in pairs)
+ both=sum(passes(*key,'stable') and passes(*key,'memory') for key in pairs)
+ if data is trials:
+  above=sum(all(float(data[f,k,r]['speed'])>=20 for r in (1,2)) for f,k in pairs)
+  intro=L(f'各試験で10万件のJSONを処理した。2回とも中央値で20倍に達したのは10条件中{above}条件。最大RSSは{m}条件で半減した。個別の測定での安定性を含めると速度基準の達成は{n}条件で、両基準の達成は{both}条件だった。',f'Across batches of 100,000 requests, {above} of ten workloads reached 20x by median in both rounds. Peak resident memory fell by at least half in {m}. With pair consistency required, {n} met the speed target and {both} met both targets.')
+  title=L('表6　C++版とSDKを使った比較実装の差','Table 6. C++ against the SDK adapter')
+ else:
+  intro=L(f'同じ入力をメモリに置き、Node.js上で既存SDKを使う処理とC++拡張を比べた。2回とも速度基準を満たしたのは10条件中{n}条件、最大RSSを半減できたのは{m}条件。両方を満たしたのは{both}条件だった。',f'With the same input already in memory, we compared the SDK adapter with a C++ extension inside Node.js. Of ten workloads, {n} met the speed target in both rounds, {m} halved peak resident memory in both, and {both} met both targets.')
+  title=L('表8　メモリ上のJSON入力から応答の完成まで','Table 8. From JSON in memory to a complete response')
+ assert para(140,intro,11.2,16.2)<186
+ label(204,title)
+ txt(40,224,L('初回 / 2回目。倍率はSDK側とC++版の中央値の比。各12組のうち20倍以上だった組数を示す。','Round 1 / round 2. Speedup divides SDK median by C++ median. Counts show pairs reaching 20x out of 12.'),9.9,dim)
+ xs=[45,258,351,465,550]
+ section_row(252,xs,L(['条件','速度比','20倍以上','最大RSS削減率','両基準'],['Workload','Speedup','Pairs at 20x','Peak RSS saved','Both targets']))
+ for j,(f,k) in enumerate(pairs):
+  y=275+21.5*j
+  rows12=[data[f,k,r] for r in (1,2)]
+  txt(45,y,trial_name(f,k),10.3,ink)
+  speed=passes(f,k,'stable');mem=passes(f,k,'memory')
+  vals=[' / '.join(f"{float(r['speed']):.2f}x" for r in rows12),
+        ' / '.join(r['wins20'] for r in rows12),
+        ' / '.join(f"{float(r['saved_pct']):.1f}%" for r in rows12),
+        L('達成','Met') if speed and mem else L('未達','Missed')]
+  for x,t,ok in zip(xs[1:],vals,[speed,speed,mem,speed and mem]):
+   txt(x,y,t,10.5,teal if ok else gold,'H' if x==550 else 'R','r')
+  rule(40,y+7,515,line,1.0 if j%2 else .4)
+
+def file_comparison():
+ L=either
+ start(8,L('ファイル入出力を含む10条件の比較','Ten workloads with file input and output'),'08    /    FILE TRIALS')
+ trial_summary(trials)
+ assert para(496,L('速度基準は各回で中央値の比が20倍以上、かつ12組中11組以上が個別にも20倍以上であること。基本の固定額は2回目、変動額は初回が10組にとどまった。最大RSSは各回で比較実装の半分以下を求めた。','Each round requires a median ratio of at least 20x and 11 of 12 pairs at or above 20x. The base case fell one pair short in round 2 for fixed amounts and round 1 for varying amounts. Peak RSS must be at most half the adapter’s maximum in each round.'),10.6,15.5,col=dim)<547
+ label(568,L('5種類の入力と2種類の金額列','Five input profiles with two amount sequences'))
+ profiles=[
+ ('基本','Base','宛先は1件。IDは0からの連番。全件を受理する。','One recipient, IDs from zero, all accepted.'),
+ ('非連番','Sparse','宛先は8件。接頭辞付きの間隔の空いたIDを並べ替える。','Eight recipients and permuted, nonconsecutive IDs with a prefix.'),
+ ('大整数','Wide','基本条件の金額と各上限を 2^231 + 11 倍にする。','Scale base amounts and caps by 2^231 + 11.'),
+ ('混合','Mixed','非連番に再送と宛先違反を加え、予算を総額の71%にする。','Sparse IDs, retries, disallowed recipients and a cap of 71% of total.'),
+ ('複合','Combined','大整数と混合を組み合わせ、保留の後も処理を続ける。','Apply the mixed pattern to wide amounts. Continue after each hold.')]
+ for i,(a,b,d,e) in enumerate(profiles):
+  y=594+23*i
+  txt(45,y,L(a,b),10.9,teal,'H')
+  txt(149,y,L(d,e),10.6)
+  rule(40,y+7,515)
+ assert para(718,L('固定額は1、変動額は 1 + (43i mod 97) を基準とした。混合・複合では10件ごとに1件が直前のIDを再利用し、別の1件が許可外の宛先を指定する。全条件でチェーンIDは56、資産は単一の模擬トークンとした。','The fixed amount was 1 and the varying amount was 1 + (43i mod 97) before scaling. In each mixed or combined group of ten, one row repeated the previous ID and another used an unlisted recipient. All workloads used chain ID 56 and one synthetic token.'),10.6,15.5)<771
+ c.showPage()
+
+def file_times():
+ L=either
+ start(9,L('試験ごとの所要時間とメモリ','Timings and memory by round'),'09    /    MEASUREMENT')
+ label(144,L('表7　10万件のファイル処理','Table 7. File processing for 100,000 requests'))
+ assert para(165,L('各回12組。時間は中央値 / p95（ms）。最大RSS（MiB）と起動込みの中央値（ms）はSDK側 / C++版。','12 pairs per round. Time is median / p95 in ms. Peak RSS in MiB and median wall time in ms show SDK / C++.'),9.9,14,col=dim)<187
+ xs=[45,157,255,348,437,550]
+ section_row(194,xs,L(['条件','回','SDK側','C++版','最大RSS','起動込み'],['Workload','Run','SDK adapter','C++','Peak RSS','Wall time']),9.8)
+ for j,f in enumerate(PROFILES):
+  for k,a in enumerate(AMOUNTS):
+   for round_no in (1,2):
+    q=trials[f,a,round_no]
+    y=215+(j*2+k)*38.6+17.5*(round_no-1)
+    if round_no==1:txt(xs[0],y,trial_name(f,a),9.95)
+    vals=[str(round_no)]+[f"{float(q[z+'_ms']):.2f} / {float(q[z+'_p95']):.2f}" for z in ['sdk','cpp']]
+    vals+=[' / '.join(f"{int(q[z+'_KiB'])/1024:.0f}" for z in ['sdk','cpp']),
+           ' / '.join(f"{float(q[z+'_wall']):.2f}" for z in ['sdk','cpp'])]
+    for x,t in zip(xs[1:],vals):txt(x,y,t,9.9,dim if x in (157,437) else ink,'R','r')
+   rule(40,y+6,515)
+ label(615,L('計測区間と比較の前提','What the clock includes'))
+ assert para(638,L('予備実行なしで毎回プロセスを起動し、順番を交互に変えた。読込開始からJSON処理、書込み、ファイルのクローズ、改名までを測る。起動込みの列はプロセスの起動から終了まで。12標本の順位法p95は最大値に等しい。','Each observation used a fresh process without warmup, alternating method order. Timing started before reading and included JSON processing, writing, closing and renaming. Wall time also includes process startup and exit. With 12 samples, nearest-rank p95 is the maximum.'),10.7,15.5)<682
+ assert para(695,L('比較実装はNode.jsで規則、受理済みID、残額を照合し、受理時にSDKの予約処理を呼ぶ。C++版は入力をメモリにマップし、各判定と連続する受理行をまとめて書く。倍率には言語処理系と入出力処理の差も含まれる。','The Node.js adapter checks policy, accepted IDs and a separate balance before calling SDK reserve on accepted rows. C++ maps the input and writes decisions and contiguous accepted rows in groups. Ratios include runtime and file handling differences.'),10.7,15.5)<739
+ assert para(751,L('Linuxのメモリ上の /dev/shm を使用。ディスク同期、外部通信、実際の決済は含まない。','The files were on Linux /dev/shm backed by RAM. Tests excluded fsync, networking and real settlement.'),10.1,14,col=dim)<778
+ c.showPage()
+
+def memory_comparison():
+ L=either
+ start(10,L('メモリ上で処理した場合の比較','Processing the same requests in memory'),'10    /    IN-MEMORY TRIALS')
+ trial_summary(ram)
+ speed=[float(q['speed']) for q in ram.values()]
+ saved=[float(q['saved_pct']) for q in ram.values()]
+ a=f'{min(speed):.2f}–{max(speed):.2f}'
+ b=f'{min(saved):.1f}%–{max(saved):.1f}%'
+ peak=lambda f,k,r:f"{float(ram[f,k,r]['cpp_p95']):.2f}"
+ pv=peak('base','varied',2)
+ pc=peak('combined','fixed',1)
+ assert para(495,L(f'表6と同じ基準で速度比は{a}倍、最大RSS削減率は{b}。混合の固定額は約49.1%減で半減に届かなかった。C++版の最も遅い回は基本・変動の2回目が{pv} ms、複合・固定の初回が{pc} msだった。',f'Ratios were {a}x and peak RSS savings were {b}. Mixed fixed amounts saved only 49.1%. The slowest C++ samples reached {pv} ms for base varying amounts in round 2 and {pc} ms for combined fixed amounts in round 1.'),10.5,14.5,col=dim)<535
+ label(546,L('出力領域の準備と測定の境界','Output preparation and timing'))
+ assert para(569,L('双方とも入力長の3倍に64バイトを加えた出力領域を用意し、先頭の入力長2倍分を書き込んだ。計測はJSON解析から全判定と受理履歴の出力まで。入出力の準備と検査用のファイル保存は時間に含めず、最大RSSは準備分を含む。表6とはプロセス構成も異なる。','Both methods reserved three times the input length plus 64 bytes and touched the first two input lengths. Timing covered JSON parsing through writing all decisions and accepted rows. Setup and file export were excluded. Peak RSS includes setup. Process architecture also differs from Table 6.'),10.7,15.2)<621
+ label(642,L('追加試験　ID末尾の数字を使った重複検出','Additional trial using the decimal suffix of each ID'))
+ assert para(666,L('8つの宛先を使う3種類の入力で別に測定した。共通接頭辞に続く十進数が先頭に余分なゼロのない 2^26 未満の値なら、ビットマップで受理済みIDを照合する。','A separate trial covered the three profiles with eight recipients. For IDs with one shared prefix and a canonical decimal suffix below 2^26, a bitmap records accepted IDs.'),10.6,15.2)<700
+ skeys={(f,k) for f,k,r in suffix}
+ passed=lambda f,k,field:all(int(suffix[f,k,r][field]) for r in (1,2))
+ s=sum(passed(f,k,'stable') for f,k in skeys)
+ m=sum(passed(f,k,'memory') for f,k in skeys)
+ z=sum(passed(f,k,'stable') and passed(f,k,'memory') for f,k in skeys)
+ first,second=[f"{float(suffix['combined','varied',r]['speed']):.2f}" for r in (1,2)]
+ rule(40,697,515,pale,65)
+ assert para(716,L(f'追加の6条件中、両回で速度基準を満たしたのは{s}条件、最大RSSを半減したのは{m}条件。複合・変動は同時測定のSDK側に対し{first}倍と{second}倍だったが、20倍に達したのは12組中9組と10組だった。',f'Of six workloads, {s} met the speed target twice and {m} halved peak RSS twice. Combined varying amounts reached {first}x and {second}x against the matched SDK. Only 9 and 10 of 12 pairs reached 20x.'),10.2,14.7,54,483)<755
+ txt(40,778,'verify78/twenty/    /    memory/results.csv    /    accelerated/results.csv    /    accelerated/fast.h',9.4,dim)
+ c.showPage()
+
+def file_checks():
+ L=either
+ start(11,L('保留と再送がある場合の検証','Validation with holds and retries'),'11    /    VALIDATION')
+ label(148,L('表9　混合条件と複合条件での判定件数','Table 9. Outcomes for mixed and combined workloads'))
+ assert para(172,L('各行は1条件10万件の内訳。混合と複合の件数は一致した。すべての保留で予算と受理済みIDを維持する。','Each row describes one 100,000-request workload. Mixed and combined counts agreed. A hold changes neither the remaining balance nor the set of accepted IDs.'),10.7,15.4)<206
+ xs=[45,186,289,411,550]
+ section_row(225,xs,L(['金額','受理','ID再利用','規則違反','予算超過'],['Amounts','Accepted','Replay','Policy','Budget']))
+ for j,k in enumerate(AMOUNTS):
+  counts=manifest['mixed-'+k]['counts'];y=250+25*j
+  txt(45,y,L('固定額','Fixed') if j==0 else L('変動額','Varying'),11.1)
+  for x,key in zip(xs[1:],['accept','replay','policy','budget']):
+   txt(x,y,f'{counts[key]:,}',11.1,ink,'R','r')
+  rule(40,y+8,515)
+ assert para(309,L('先に保留されたIDは再度使える。例えば同じIDで宛先を訂正した場合、最初の要求が保留なら再送分を改めて審査する。先に受理されたIDは、宛先や適用範囲が変わっても重複として扱う。','Only accepted IDs block reuse. A request held for an invalid recipient can be reviewed again under the same ID after correction. A previously accepted ID takes priority even when the recipient or scope changes.'),10.9,16)<352
+ label(368,L('Leanで示した19定理と追加試験の11定理','Nineteen Lean theorems plus eleven for the index'))
+ assert para(392,L('台帳に関する12定理では、規則と時刻が一定で初期支出が上限以内なら、支出累計と受理済みIDリストを持つモデルと、残額とID照会関数を持つモデルで、判定理由、各残額、最終状態が一致する。途中再開にも対応する。','Twelve ledger theorems assume a fixed policy and clock and initial spending within budget. Tracking spend and accepted IDs or using a balance and a membership function yields the same decision reasons, balances and final state, even after a split.'),10.8,15.5)<440
+ assert para(450,L('減算の7定理は繰り下がりと非負の差の正確性を扱う。追加の11定理では、共通接頭辞と十進数の読取りが正しければ、10頁のビットマップの照会結果と受理履歴の完全なIDによる照合が一致する。','Seven theorems cover borrowing and exact nonnegative differences. Eleven more show that the bitmap on page 10 agrees with full ID membership in accepted history, assuming a verified prefix and correctly decoded decimal digits.'),10.6,15)<499
+ label(516,L('実装との照合','Checks against running implementations'))
+ assert para(541,L('44,325系列で173,895通りの分割を検査した。別の494系列、3,489件では、LeanとJavaScriptの判定理由と残額が一致し、C++のJSON応答がJavaScriptと一致した。ファイル480測定、メモリ480測定、追加288測定の全応答をPythonの整数演算を基準にバイト数とSHA-256で照合した。','Checks covered 173,895 splits of 44,325 batches. In 494 other batches with 3,489 rows, Lean and JavaScript agreed on reasons and balances. C++ matched the JavaScript JSON. Output sizes and SHA-256 digests matched a Python integer reference for all 480 file, 480 in-memory and 288 suffix-index runs.'),10.8,15.7)<605
+ rule(40,622,515,pale,125)
+ txt(54,647,L('適用上の制約','Limits for integration'),12.6,teal,'H')
+ assert para(671,L('C++版はキー順が固定されたJSONと印字可能なASCII文字列を想定する。入力検査とラベルを前提とし、解析処理、機械語、ファイル操作、速度は証明の対象外。別の数値処理試験はC++で4条件を確認し、Rustはコンパイラがなく未検証。第三者の追試と実ネットワーク性能は未確認。','C++ expects fixed JSON key order and unescaped printable ASCII. Proofs assume valid labels and prior checks, excluding parsing, machine code, file operations and speed. Four separate numeric tests ran in C++. Rust lacked a compiler. Independent reproduction and network performance remain untested.'),10.5,15.1,54,483)<737
+ txt(40,773,'verify78/twenty/    /    observations.csv    /    results.csv    /    manifest.json    /    formal/Review.lean',9.5,dim)
+ c.showPage()
+
 def render(lang):
  global c,ja
  ja=lang=='JA';L=either
@@ -231,7 +371,7 @@ def render(lang):
  c.setTitle(L('決済予算の一括判定における処理時間の比較','Batch budget review for agent payments'))
  c.setAuthor('Husky | Internal research')
  start(1,L('決済予算の一括判定における処理時間の比較','Batch budget review for agent payments'),'01    /    RESULTS')
- txt(555,78,L('追試は4・5・7頁','Follow-up trials on pages 4, 5 and 7'),9.5,teal,'H','r')
+ txt(555,78,L('追試は4・5・7頁、追加実験は8–11頁','Follow-ups on pp. 4, 5 and 7. File and memory trials on pp. 8-11.'),9.5,teal,'H','r')
  assert para(148,L('AIエージェントの支出要求を10万件ずつ処理し、既存SDKと履歴を残す最適化版を比較した。金額を固定しても変えても、すべて予算内に収まると既存SDKが速く、後半の半数が上限を超えると最適化版が速かった。','We compared a session budget tracker with a batch reviewer that retains decision history. At 100,000 requests, the upstream SDK was faster when all requests fit. The optimized reviewer was faster when the second half exceeded the budget. Both patterns held with constant and varying amounts.'))<228
  label(241,L('図1　受理条件ごとの処理時間','Figure 1. Time by acceptance pattern'))
  txt(40,263,L('各12回の中央値、単位はミリ秒。短いほど速い。','Median of 12 runs in milliseconds. Shorter is faster.'),10,dim)
@@ -291,5 +431,9 @@ def render(lang):
  priorities()
  proofs()
  json_trials()
+ file_comparison()
+ file_times()
+ memory_comparison()
+ file_checks()
  c.save()
 for lang in ('EN','JA'):render(lang)

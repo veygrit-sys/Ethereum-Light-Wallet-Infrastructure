@@ -1,0 +1,3 @@
+Z3 4.13.3.0
+unsigned 64-bit digit update / base 10^16 counterexample UNSAT
+uint256 parser, subtraction and decimal output pairs 71609 accepted 35815 mismatch 0

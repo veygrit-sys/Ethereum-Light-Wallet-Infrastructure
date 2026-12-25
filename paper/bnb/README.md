@@ -2,7 +2,15 @@
 
 [日本語論文](BNB_Payment_Evidence_JA.pdf) · [English paper](BNB_Payment_Evidence_EN.pdf) · [全計測値](trials.csv) · [集計表](summary.csv) · [追加実験と継続目標](../../bnb-integration/grants-bg200/grant200/verify78/allfit/)
 
-2026-12-25 · Research supplement 02 · Private research draft. This is a separate application study. It does not change the Ethereum light-wallet paper, its 11-page evidence map, or any claims about wallet communication. Both papers cover local measurements. No claims about actual service throughput, network finality or external audit.
+2026-12-25 · Research supplement 03 · Private research draft. This is a separate application study. It does not change the Ethereum light-wallet paper, its 11-page evidence map, or any claims about wallet communication. Both papers cover local measurements. No claims about actual service throughput, network finality or external audit.
+
+## 第3版の検証 / Mixed-policy review
+
+[実装と再現手順](../../bnb-integration/grants-bg200/grant200/verify78/twenty/) · [条件ごとの安定性](../../bnb-integration/grants-bg200/grant200/verify78/twenty/audit.csv) · [形式証明](../../bnb-integration/grants-bg200/grant200/verify78/twenty/formal/) · [ID末尾の追加試験](../../bnb-integration/grants-bg200/grant200/verify78/twenty/accelerated/)
+
+8〜11ページで非連番ID、複数受取先、大整数、保留混在に拡張。10万件のファイル入出力では全10条件で最大RSSを半減。速度は全件受理の基本・大整数で2回とも中央値20倍を超えたが、両回で各11組以上という安定基準は全10条件で未達。メモリ上の試験とID索引の追加試験を別集計した。Rustの実測は保留。
+
+The 11-page third supplement preserves the seven historical pages. The paper checker reaggregates the new observations with the standard Python library. The full SDK, Lean and native checks have separate prerequisites in the linked directory. Speedups refer to a specific adapter, JSON representation, runtime and measurement interval.
 
 ## 第2版の追加結果 / Full-output follow-up
 

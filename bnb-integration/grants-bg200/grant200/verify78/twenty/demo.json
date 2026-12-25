@@ -1,0 +1,33 @@
+{
+  "results": [
+    {
+      "state": "hold",
+      "reason": "budget",
+      "action": false
+    },
+    {
+      "state": "within_declared_budget",
+      "remaining": "1000000000000000000000000000000000000000000000000000000000001",
+      "action": false
+    },
+    {
+      "state": "hold",
+      "reason": "replay",
+      "action": false
+    },
+    {
+      "state": "hold",
+      "reason": "policy",
+      "action": false
+    },
+    {
+      "state": "within_declared_budget",
+      "remaining": "0",
+      "action": false
+    }
+  ],
+  "accepted": [
+    "inv-98",
+    "inv-120"
+  ]
+}

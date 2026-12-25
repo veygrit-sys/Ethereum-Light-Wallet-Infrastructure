@@ -1,0 +1,14 @@
+lean 3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf
+cadical 48bbd538966156dedba887201e656549152a9eaf6ac5a72e00d47f26fcf3c846
+libz3.so.4 7accc397d4ac387468b09489bdaff9d82bfac4ca6a7e339b8fbb2167edf9c1c0
+byte updates 65536
+canonical keys 11119
+CaDiCaL lost old UNSAT
+CaDiCaL missed add UNSAT
+CaDiCaL hold pollution UNSAT
+CaDiCaL neighbor pollution UNSAT
+Z3 4.13.3.0
+Z3 no alias counterexample UNSAT
+Z3 slot bound counterexample UNSAT
+Z3 decimal recovery counterexample UNSAT
+Z3 8-digit range counterexample UNSAT
