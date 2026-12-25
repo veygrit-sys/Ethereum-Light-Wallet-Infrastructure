@@ -1,0 +1,2 @@
+guard=False satisfying=2 cadical_exit=10
+guard=True satisfying=0 cadical_exit=20

@@ -1,0 +1,20 @@
+{
+  "keys": 16,
+  "independent_requests": 48,
+  "omitted_dimension_counterexamples": 4,
+  "inconsistent_key_counterexamples": 1,
+  "performance_rows": 9600,
+  "median_ms": [
+    1.560574,
+    1.208603
+  ],
+  "tracked_python_peak_bytes": [
+    85832,
+    85800
+  ],
+  "process_shared_rss_kib": 19952,
+  "modeled_bytes": [
+    12288000,
+    2473984
+  ]
+}

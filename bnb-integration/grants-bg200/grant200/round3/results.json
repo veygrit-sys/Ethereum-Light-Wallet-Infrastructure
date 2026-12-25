@@ -1,0 +1,28 @@
+{
+  "correctness": {
+    "manual_commands": 15,
+    "trace_cases": 256,
+    "trace_commands": 1024,
+    "crash_retries": 1,
+    "max_uint256_commands": 4,
+    "competing_reserve": 240,
+    "same_id_conflicts": 12,
+    "settle_cancel_races": 12
+  },
+  "measurement": {
+    "commands_per_run": 1000,
+    "elapsed_ms": [
+      314.088111,
+      288.479271,
+      291.073969,
+      292.121181,
+      290.462261
+    ],
+    "median_ms": 291.073969,
+    "process_peak_rss_KiB": 19968,
+    "journal_jsonl_raw_bytes": 209409,
+    "journal_jsonl_gzip_bytes": 61267,
+    "sqlite_main_bytes_after_close": 270336,
+    "sqlite": "3.55.0"
+  }
+}
