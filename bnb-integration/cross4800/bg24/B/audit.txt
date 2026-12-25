@@ -1,0 +1,7 @@
+'Light.network' depends on axioms: [propext]
+'Light.goal30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Light.snapshot' depends on axioms: [propext]
+'Light.unknown' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Light.classifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Light.metadata' does not depend on any axioms
+'cold30' depends on axioms: [propext, Classical.choice, Quot.sound]
