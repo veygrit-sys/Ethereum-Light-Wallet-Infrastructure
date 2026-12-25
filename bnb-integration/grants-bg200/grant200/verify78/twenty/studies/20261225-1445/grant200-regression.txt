@@ -1,0 +1,13 @@
+{"counts":{"A":400,"B":400,"C":400,"D":400},"total":1600,"node":"v24.24.0"}
+{"n":10000,"trial":0,"method":"map","ms":7.8781529999999975,"rss":51499008,"result":"hold"}
+{"n":10000,"trial":1,"method":"sort","ms":4.108725000000007,"rss":51630080,"result":"hold"}
+{"n":10000,"trial":2,"method":"map","ms":3.310490999999999,"rss":53727232,"result":"hold"}
+{"n":10000,"trial":3,"method":"sort","ms":1.619692999999998,"rss":53727232,"result":"hold"}
+{"n":10000,"trial":4,"method":"map","ms":1.7150740000000013,"rss":53727232,"result":"hold"}
+{"n":10000,"trial":5,"method":"sort","ms":1.5144260000000003,"rss":53727232,"result":"hold"}
+{"n":100000,"trial":0,"method":"map","ms":58.999337999999995,"rss":95408128,"result":"hold"}
+{"n":100000,"trial":1,"method":"sort","ms":25.29425500000002,"rss":104058880,"result":"hold"}
+{"n":100000,"trial":2,"method":"map","ms":19.579526999999985,"rss":98279424,"result":"hold"}
+{"n":100000,"trial":3,"method":"sort","ms":26.41348499999998,"rss":105750528,"result":"hold"}
+{"n":100000,"trial":4,"method":"map","ms":15.290553999999986,"rss":98922496,"result":"hold"}
+{"n":100000,"trial":5,"method":"sort","ms":21.05398500000001,"rss":106393600,"result":"hold"}

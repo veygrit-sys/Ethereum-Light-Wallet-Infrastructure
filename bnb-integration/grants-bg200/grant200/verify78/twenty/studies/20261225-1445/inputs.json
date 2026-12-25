@@ -1,0 +1,34 @@
+{
+  "base": "fc3cd19c68e539a3967cf86349e788e88914cad8",
+  "pins": {
+    "bnb-integration/cross4800/bg24/B/README.md": "8930866e091b8933472d22ae45e6abfee7703566",
+    "bnb-integration/cross4800/bg24/B/check.py": "f01427fd48e750c3ab62f9d57f25cafe7d8a6da5",
+    "bnb-integration/cross4800/bg24/B/compare.py": "b294a685abd77a8faeef43233ed662a6c9c33f2b",
+    "bnb-integration/cross4800/bg24/B/engine.py": "f3728cbb81e53c543b1dab6d0edb755e1607bf38",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/accelerated/fast.h": "5f8e4d6ad1dd0f48c4b35b189ac71800f8c7ef5a",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/adapter.mjs": "e1db81a8fe7ddeb293b1e1bc9383c63a83b82ee4",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/fixtures.py": "2358fbe833e27adb1eac7bcdb01c3fc69970a163",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/manifest.json": "237f882145f14593d438c6aa01a2f38d63cb9ada",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/native/README.md": "1818edaf71a03d74ad44acc2f63117e9f175cf50",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/native/build.sh": "faa8da0989d2e8b815bd73a5751e8ad0cfa1cf02",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/native/review.cpp": "65f953cdb18dc7ca8be2c1ddb495a9b3084773c0",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/native/review.h": "45ecd0a63cc70698ce2685c67d464e776c28e896",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/native/test.mjs": "ebf2d5ae3dd0315bfce5b288892938d1cc4cbc5b",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/native/tests.json": "71ed64d967fa898e151f91f9578a37abe1a16e49",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/native/wide.h": "3d8025dc813588a650938fcd5175cbe0f55e4747"
+  },
+  "sdk": {
+    "commit": "9ccb752beeaabe699810aac748e028dac965d247",
+    "budget": "3854d0e7b717812cc5fbc95970fd7aeb53d229c0",
+    "errors": "0eaf98e250f8e1f001596f7a737d1270de4fcc01"
+  },
+  "toolchain": {
+    "node": "24.24.0",
+    "gpp": "14.2.0",
+    "lean": "4.30.0",
+    "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+    "cadical_sha256": "48bbd538966156dedba887201e656549152a9eaf6ac5a72e00d47f26fcf3c846",
+    "z3_sha256": "7accc397d4ac387468b09489bdaff9d82bfac4ca6a7e339b8fbb2167edf9c1c0",
+    "sealed": "environment.json missing"
+  }
+}
