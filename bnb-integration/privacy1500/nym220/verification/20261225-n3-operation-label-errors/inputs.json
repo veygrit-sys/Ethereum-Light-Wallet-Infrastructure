@@ -1,0 +1,16 @@
+{
+  "commit": "83d8c24fd248a38de725c36431d068bc214fdc9d",
+  "source_blobs": {
+    "bnb-integration/cross4800/NYM.md": "a6bba3006dda490ae500ed84ddffdcb174dd753a",
+    "bnb-integration/privacy1500/nym220/README.md": "418713dcfbcfbb48a55f980f463e97fd87e3bf5f",
+    "bnb-integration/privacy1500/nym220/answers.tsv": "36b358b97484775d0f48033343cb7c0e599502e3",
+    "bnb-integration/privacy1500/nym220/verification/20261225-n3-operation/README.md": "8315516d330b22d65c8f5f6569628f5bf9e387f5",
+    "bnb-integration/privacy1500/nym220/verification/20261225-n3-route-errors/README.md": "20934c6dca63e849cd04fb0ce3694709c9693e88",
+    "bnb-integration/privacy1500/questions.tsv": "8556f4a4900d4d6711fedd9aacdef5213837dd2b"
+  },
+  "tool_sha256": {
+    "lean": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+    "cadical": "48bbd538966156dedba887201e656549152a9eaf6ac5a72e00d47f26fcf3c846"
+  },
+  "question": "PW-A02-01-10"
+}

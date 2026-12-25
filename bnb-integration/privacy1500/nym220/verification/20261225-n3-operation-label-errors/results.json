@@ -1,0 +1,14 @@
+{
+  "conditions": 2125,
+  "admissible_completions": 29050,
+  "counterexample": {
+    "spread": [
+      0,
+      1
+    ],
+    "concentrated": [
+      1,
+      1
+    ]
+  }
+}
