@@ -1,0 +1,34 @@
+{
+  "parent": "111e811f5bf5069ada429d4ca5cf5bcc6d3867d1",
+  "date": "2026-12-25",
+  "runtime": "Node 24.24.0; Python 3.12.16; system libcrypto EVP KECCAK-256",
+  "node_tests": {
+    "passed": 69,
+    "failed": 0,
+    "new": 6
+  },
+  "concurrent_attempts": 3200,
+  "distinct_nonces": 2000,
+  "accepted_unique_reservations": 1000,
+  "synthetic_output_negative_cases": 18,
+  "live_rpc": false,
+  "new_lean_theorem": false,
+  "statuses": {
+    "WC-05": "partial",
+    "WC-06": "partial",
+    "CR-05": "local_pass",
+    "CR-06": "partial",
+    "CR-07": "partial"
+  },
+  "sha256": {
+    "README.md": "bbcbd5f63be4863646b392248ec246d4cfce5178200a16fbcc7361f7e9ed701c",
+    "bench-results.jsonl": "ca588582a1e63040c1b2c126d4a5a910d1b0c9ffc0fe841711d54f1e3e0460ff",
+    "bench.mjs": "290fc376ad273faf84f5f9040f119f9509beeee0a9fc401ddc04630f0e6353c1",
+    "ledger-worker.mjs": "bc28cee491b711430d29a3a2aa0a66ed1e1621e334f5900dc7897fe63554054d",
+    "ledger.mjs": "f98f15aee7535c424e25059bf4ce97254a9aeb59ca5f061c0fe448e60ad10665",
+    "proof-results.json": "3dd6021259c0f1f653f24a24a6983d898dc0cc0098f3d3c2c19352b1829501af",
+    "proof_replay.py": "f027829c479e4dd582064a869c009238db4dd2c3ce40c06896791e46e68ad1ac",
+    "research.test.mjs": "e91e3e7c5480dba164e71f8280fe2bb0f4cbe6de30f216a53284a3b945bc9a4e",
+    "x402.mjs": "5c6e0e3fb2c2ec5f42958cdf61a235d623145ce22d488d6eb038eff61063cd94"
+  }
+}

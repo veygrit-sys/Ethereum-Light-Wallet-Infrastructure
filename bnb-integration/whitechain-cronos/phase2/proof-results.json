@@ -1,0 +1,69 @@
+{
+  "official_config": {
+    "mainnet": {
+      "l1Chain": 1,
+      "l2Chain": 1875,
+      "l1Genesis": {
+        "hash": "0x9e975f39d0588309514bfcc7c45708a959fb91114a00cc3b5d1de18e42ea96ec",
+        "number": 26274053
+      },
+      "l2Genesis": {
+        "hash": "0x060f646fa8dc5962e7a96434c01c7c1c17f610d41dbcf91c8b55c0ca6e14d529",
+        "number": 50961390
+      },
+      "factory": "0x1de4f415dc5bf6e458cf32d13452c24a35ec90e3",
+      "registry": "0x860801a7766859b82b0b572f75a56d4d3903b23a"
+    },
+    "testnet": {
+      "l1Chain": 11155111,
+      "l2Chain": 1874,
+      "l1Genesis": {
+        "hash": "0x6a6d405dd0870380b008eb3eb5a7408c6062acf3038395dd1d20815af1ef6f5b",
+        "number": 11071328
+      },
+      "l2Genesis": {
+        "hash": "0xb92575f4a11271b5fe065eb8289be17906302e1c23218c5a67c2871a99e6f0d5",
+        "number": 0
+      },
+      "factory": "0xfaa2faa8912c069c01abc169c33713c79027c833",
+      "registry": "0x4da165963420deeb0788f338b7a1df41e535a32c"
+    }
+  },
+  "synthetic_negative_cases": 18,
+  "ethereum_control_benchmark": {
+    "source": "archived Ethereum Helios control, not Whitechain",
+    "height": 21925176,
+    "proof_paths": 3,
+    "zlib6_json_bytes": 8975,
+    "packet_bytes": 7613,
+    "individual": {
+      "median_ms": 0.4419568833333334,
+      "samples_ms": [
+        0.5334382666666667,
+        0.5777336833333333,
+        0.4419568833333334,
+        0.4338582166666667,
+        0.53837375,
+        0.43535793333333334,
+        0.40864513333333335
+      ],
+      "python_traced_peak_bytes": 51181
+    },
+    "shared": {
+      "median_ms": 0.4346457,
+      "samples_ms": [
+        0.37758825,
+        0.4346457,
+        0.40544338333333335,
+        0.44109693333333333,
+        0.63460055,
+        0.43332375,
+        0.44673881666666665
+      ],
+      "python_traced_peak_bytes": 54909
+    },
+    "note": "timing JSON parse + proof check; packet wire comparison separate; Python traced allocation not RSS"
+  },
+  "whitechain_actual_proof": "not obtained",
+  "l1_finality": "not verified"
+}

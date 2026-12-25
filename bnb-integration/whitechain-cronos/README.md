@@ -37,3 +37,7 @@ Cronosでは、既存TS/WASM予算カーネルを使いつつ別チェーン・�
 - https://whitechain.io/builders
 - https://ai-agent-sdk-docs.crypto.com/resources/resources-for-developers
 - https://docs.cronos.com/
+
+## Phase 2 follow-up (2026-12-25)
+
+[Additional research, results, and remaining live-verification gates](phase2/README.md). Historical phase 1 statuses are preserved.
