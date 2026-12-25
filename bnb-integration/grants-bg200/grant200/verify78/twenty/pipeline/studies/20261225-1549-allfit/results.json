@@ -1,0 +1,70 @@
+[
+  {
+    "case": "sparse-fixed",
+    "round": 1,
+    "ratio": 26.853927169542356,
+    "wins": 11,
+    "n": 12,
+    "p95_ms": {
+      "sdk": 671.896057,
+      "pool": 23.609693
+    },
+    "rss_KiB": {
+      "sdk": 188780,
+      "pool": 17580
+    },
+    "stable": true,
+    "half": true
+  },
+  {
+    "case": "sparse-fixed",
+    "round": 2,
+    "ratio": 30.52280423209721,
+    "wins": 11,
+    "n": 12,
+    "p95_ms": {
+      "sdk": 427.422912,
+      "pool": 24.009575
+    },
+    "rss_KiB": {
+      "sdk": 189600,
+      "pool": 17572
+    },
+    "stable": true,
+    "half": true
+  },
+  {
+    "case": "sparse-varied",
+    "round": 1,
+    "ratio": 26.58630993383617,
+    "wins": 10,
+    "n": 12,
+    "p95_ms": {
+      "sdk": 525.584211,
+      "pool": 19.605785
+    },
+    "rss_KiB": {
+      "sdk": 189212,
+      "pool": 17600
+    },
+    "stable": false,
+    "half": true
+  },
+  {
+    "case": "sparse-varied",
+    "round": 2,
+    "ratio": 25.889481393219878,
+    "wins": 8,
+    "n": 12,
+    "p95_ms": {
+      "sdk": 476.96187,
+      "pool": 71.710919
+    },
+    "rss_KiB": {
+      "sdk": 189888,
+      "pool": 17592
+    },
+    "stable": false,
+    "half": true
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "research_parent": "2c0f6df96dfa6d156a3d732b4bb175ca8d3d5927",
+  "previous_study": "83d8c24fd248a38de725c36431d068bc214fdc9d",
+  "previous_study_source": "1f8e2cdfe5c57f59d755f95780c91fce99bd04f9",
+  "wishlist": {
+    "commit": "da09318799004e78a43776db0adc0dc6af64bc7f",
+    "blob": "d8c41e0ce3d6b29fb5244b5d97e0258909e695da",
+    "path": "2025/2025h2.md"
+  },
+  "scopes": [
+    "sparse-fixed",
+    "sparse-varied"
+  ]
+}
