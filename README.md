@@ -81,3 +81,7 @@ See [current snapshot and scope](research/current.md), [latest verification](res
 ## Executable Lean/SAT/SMT gate
 
 [Offline verification environment](research/verification-env/README.md) pins Lean 4.30.0, Mathlib and eight dependencies. The local audit reproduced 284 Report 6 declarations exactly, plus four compiled bounded-model lemmas and SAT/SMT cross-checks. See [actual results](research/verification-env/environment-result.json) and [fresh reconstruction](research/verification-env/rebuild-result.json). Use it in existing research tasks; the environment is not guaranteed to persist on a new executor.
+
+## Notation research and mathematical contracts
+
+[Fixed Ethereum/BNB research docket](https://github.com/veygrit-sys/Mathematical-Symbols-Newstar/tree/f73668e11dec190fae1e8287f61294b0f14047dc/notation/changes/20261225-wallet) — pre-adoption review, not new mathematical discoveries. It links exact ordered budget reservation, full-context verifier reuse, proof sharing, and work/memory/privacy constraints to standard mathematics. The 13 Std Lean declarations, synthetic finite checks and CPU-only Python benchmark have their own evidence scope. In particular, rejected-only input regressed; the SDK, I/O, actual proof and browser experiments are separate. Existing specialist repositories and EX1000 remain authoritative. Continue in the existing hourly research loop; use the sealed gate when available. No change to the paper or adopted notation on this basis alone.
