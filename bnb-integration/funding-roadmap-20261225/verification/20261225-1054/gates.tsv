@@ -1,0 +1,31 @@
+program	gate	kind	before	after	BFR	new_evidence	next
+HACK	01	OFFICIAL	PARTIAL	PARTIAL	FUND-01		See fixed gate baseline and program evidence note.
+HACK	02	OFFICIAL	PASS	PASS	NYM-01		See fixed gate baseline and program evidence note.
+HACK	03	OFFICIAL	BLOCKED	BLOCKED	NYM-01,02,04		See fixed gate baseline and program evidence note.
+HACK	04	OFFICIAL	BLOCKED	BLOCKED	NYM-04,05,06		See fixed gate baseline and program evidence note.
+HACK	05	OFFICIAL	NOT_VERIFIED	PARTIAL	FUND-01	hack-drafts.md; preview.html; run.mjs	Await actual public URLs, release review and an eligible final submission.
+HACK	06	INTERNAL	BLOCKED	BLOCKED	FUND-05,06		See fixed gate baseline and program evidence note.
+GRANT	01	OFFICIAL	PARTIAL	PARTIAL	FUND-02,06		See fixed gate baseline and program evidence note.
+GRANT	02	OFFICIAL	PASS	PASS	GRANT-01,04,06		See fixed gate baseline and program evidence note.
+GRANT	03	INTERNAL	PARTIAL	PARTIAL	GRANT-01,02,03,04,05		See fixed gate baseline and program evidence note.
+GRANT	04	INTERNAL	NOT_VERIFIED	PARTIAL	GRANT-05,06,FUND-02,05	grant-draft.md	English draft exists; finish adapter evidence, license clearance and approved budget.
+GRANT	05	INTERNAL	PARTIAL	PARTIAL	FUND-02,04		See fixed gate baseline and program evidence note.
+GRANT	06	INTERNAL	BLOCKED	BLOCKED	FUND-06,BIZ-06		See fixed gate baseline and program evidence note.
+PQ	01	OFFICIAL	BLOCKED	BLOCKED	FUND-03		See fixed gate baseline and program evidence note.
+PQ	02	OFFICIAL	PASS	PASS	PQC-01,02		See fixed gate baseline and program evidence note.
+PQ	03	INTERNAL	PARTIAL	PARTIAL	PQC-01,02,05		See fixed gate baseline and program evidence note.
+PQ	04	INTERNAL	NOT_VERIFIED	NOT_VERIFIED	PQC-03,04,06		See fixed gate baseline and program evidence note.
+PQ	05	INTERNAL	NOT_VERIFIED	NOT_VERIFIED	FUND-03,04,05		See fixed gate baseline and program evidence note.
+PQ	06	INTERNAL	BLOCKED	BLOCKED	FUND-06		See fixed gate baseline and program evidence note.
+MVB	01	OFFICIAL	PARTIAL	PARTIAL	BIZ-06,FUND-06		See fixed gate baseline and program evidence note.
+MVB	02	INTERNAL	PARTIAL	PARTIAL	BIZ-01,PROD-01,02		See fixed gate baseline and program evidence note.
+MVB	03	INTERNAL	PARTIAL	PARTIAL	PROD-01,03,05,06		See fixed gate baseline and program evidence note.
+MVB	04	INTERNAL	NOT_VERIFIED	NOT_VERIFIED	BIZ-01,03		See fixed gate baseline and program evidence note.
+MVB	05	INTERNAL	NOT_VERIFIED	NOT_VERIFIED	BIZ-02,06,FUND-04		See fixed gate baseline and program evidence note.
+MVB	06	INTERNAL	BLOCKED	BLOCKED	FUND-06		See fixed gate baseline and program evidence note.
+BIA	01	OFFICIAL	BLOCKED	BLOCKED	BIZ-04		See fixed gate baseline and program evidence note.
+BIA	02	INTERNAL	PARTIAL	PARTIAL	BIZ-01,05		See fixed gate baseline and program evidence note.
+BIA	03	INTERNAL	PARTIAL	PARTIAL	PROD-01,02,04,BIZ-05		See fixed gate baseline and program evidence note.
+BIA	04	INTERNAL	NOT_VERIFIED	NOT_VERIFIED	BIZ-04,05		See fixed gate baseline and program evidence note.
+BIA	05	INTERNAL	NOT_VERIFIED	NOT_VERIFIED	BIZ-02,05,FUND-04		See fixed gate baseline and program evidence note.
+BIA	06	INTERNAL	BLOCKED	BLOCKED	FUND-06		See fixed gate baseline and program evidence note.

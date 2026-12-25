@@ -1,0 +1,20 @@
+{
+  "id": "PW-A02-01-10",
+  "synthetic_configurations": 2457,
+  "synthetic_completions": 215984,
+  "rejected_malformed_inputs": 5,
+  "same_counts_different_groups": true,
+  "benchmark": {
+    "operations": 1024,
+    "attempts": 3072,
+    "repeats": 9,
+    "scan": {
+      "median_ns": 74332468,
+      "peak_traced_bytes": 4688
+    },
+    "indexed": {
+      "median_ns": 687590,
+      "peak_traced_bytes": 201056
+    }
+  }
+}

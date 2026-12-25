@@ -1,0 +1,15 @@
+{
+  "events": 12000,
+  "unique": 6000,
+  "runs": 7,
+  "methods": {
+    "linear": {
+      "median_ns": 257296480,
+      "peak_traced_bytes": 154088
+    },
+    "indexed": {
+      "median_ns": 557066,
+      "peak_traced_bytes": 697448
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Cross-chain research intake
+Canonical staged audit: https://github.com/veygrit-sys/Mathematical-Knowledge-Base/tree/02868251a6b1618667c7b7ebb84e81f02fbc4842/integrated/crosschain-20261225
+Assigned domain(s): EVM CROSS. Candidate IDs use XCH-<domain>-<fixture>-<core>. Do not duplicate or alter canonical EX/PW/VC counts. All candidates are HOLD pending existing scan.py, explicit assumption and bidirectional equivalence/negative case, primary literature, then validated source-specific integration. Review protocol/version and use only offline/synthetic validation, no real transfers, no live traffic, no paid work. Preserve existing priority, source and evidence, apply AGENTS.md. No novelty or implementation completion is implied.

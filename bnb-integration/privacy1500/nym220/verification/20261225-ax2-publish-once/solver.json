@@ -1,0 +1,14 @@
+{
+  "forget_both": {
+    "CaDiCaL": "SAT",
+    "Z3": "SAT"
+  },
+  "retain_both": {
+    "CaDiCaL": "UNSAT",
+    "Z3": "UNSAT"
+  },
+  "retain_one": {
+    "CaDiCaL": "SAT",
+    "Z3": "SAT"
+  }
+}

@@ -1,0 +1,3 @@
+'DurableDisplay.replayIsQuiet' depends on axioms: [propext]
+'DurableDisplay.reachesOne' depends on axioms: [propext]
+'DurableDisplay.incompatibleRecovery' depends on axioms: [propext, Quot.sound]

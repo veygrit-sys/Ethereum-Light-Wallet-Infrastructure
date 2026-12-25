@@ -1,0 +1,14 @@
+{
+  "open_only_stale": {
+    "CaDiCaL": "SAT",
+    "Z3": "SAT"
+  },
+  "gated_stale": {
+    "CaDiCaL": "UNSAT",
+    "Z3": "UNSAT"
+  },
+  "gated_current": {
+    "CaDiCaL": "SAT",
+    "Z3": "SAT"
+  }
+}

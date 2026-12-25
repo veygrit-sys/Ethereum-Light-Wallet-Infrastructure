@@ -1,0 +1,9 @@
+{
+  "roster_pairs": 21845,
+  "cardinality_cases": 204,
+  "invalid_inputs": 3,
+  "example_same_counts_missing": [
+    0,
+    2
+  ]
+}

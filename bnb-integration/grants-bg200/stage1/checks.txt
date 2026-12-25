@@ -1,0 +1,7 @@
+{ assertions: 256, node: 'v24.24.0', bytes: 232167, gzip: 6474 }
+{ linear: true, ms: 194.87828400000004, cpu_us: 207367, rss: 52600832 }
+{ linear: false, ms: 6.714527999999973, cpu_us: 8128, rss: 54173696 }
+{ linear: false, ms: 6.640284000000008, cpu_us: 15248, rss: 56401920 }
+{ linear: true, ms: 182.780322, cpu_us: 186917, rss: 57843712 }
+{ linear: true, ms: 200.5746519999999, cpu_us: 203915, rss: 67018752 }
+{ linear: false, ms: 4.904007999999976, cpu_us: 5061, rss: 67018752 }

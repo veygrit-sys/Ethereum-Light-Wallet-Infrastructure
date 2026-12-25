@@ -1,0 +1,16 @@
+{
+  "graphs": 4096,
+  "assignments": 160000,
+  "repeats": 9,
+  "benchmark": {
+    "candidate_assignments": 16384,
+    "enumeration": {
+      "median_ns": 4890867,
+      "peak_traced_bytes": 1144
+    },
+    "matching": {
+      "median_ns": 8132,
+      "peak_traced_bytes": 5920
+    }
+  }
+}

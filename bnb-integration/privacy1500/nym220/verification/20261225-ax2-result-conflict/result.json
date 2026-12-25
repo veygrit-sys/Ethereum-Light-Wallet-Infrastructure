@@ -1,0 +1,10 @@
+{
+  "sequences": 243,
+  "results": {
+    "inserted": 243,
+    "repeated": 324,
+    "conflict": 648
+  },
+  "reopened_file_fixture": 1,
+  "sqlite": "3.55.0"
+}

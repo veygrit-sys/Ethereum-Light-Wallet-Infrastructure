@@ -1,0 +1,104 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "scope": "local fixture + SDK + response checks; excludes network, routing and rendering",
+  "bench": [
+    {
+      "network": "bsc",
+      "flow": "height",
+      "n": 30,
+      "p50_ns": 5939,
+      "p95_ns": 45217,
+      "failures": 0
+    },
+    {
+      "network": "bsc",
+      "flow": "header",
+      "n": 30,
+      "p50_ns": 32147,
+      "p95_ns": 70033,
+      "failures": 0
+    },
+    {
+      "network": "bsc",
+      "flow": "balance",
+      "n": 30,
+      "p50_ns": 57806,
+      "p95_ns": 365031,
+      "failures": 0
+    },
+    {
+      "network": "bsc-testnet",
+      "flow": "height",
+      "n": 30,
+      "p50_ns": 27971,
+      "p95_ns": 63143,
+      "failures": 0
+    },
+    {
+      "network": "bsc-testnet",
+      "flow": "header",
+      "n": 30,
+      "p50_ns": 18648,
+      "p95_ns": 153006,
+      "failures": 0
+    },
+    {
+      "network": "bsc-testnet",
+      "flow": "balance",
+      "n": 30,
+      "p50_ns": 14912,
+      "p95_ns": 40390,
+      "failures": 0
+    },
+    {
+      "network": "opbnb",
+      "flow": "height",
+      "n": 30,
+      "p50_ns": 5178,
+      "p95_ns": 12369,
+      "failures": 0
+    },
+    {
+      "network": "opbnb",
+      "flow": "header",
+      "n": 30,
+      "p50_ns": 6659,
+      "p95_ns": 7832,
+      "failures": 0
+    },
+    {
+      "network": "opbnb",
+      "flow": "balance",
+      "n": 30,
+      "p50_ns": 14702,
+      "p95_ns": 41532,
+      "failures": 0
+    },
+    {
+      "network": "opbnb-testnet",
+      "flow": "height",
+      "n": 30,
+      "p50_ns": 5098,
+      "p95_ns": 6950,
+      "failures": 0
+    },
+    {
+      "network": "opbnb-testnet",
+      "flow": "header",
+      "n": 30,
+      "p50_ns": 6730,
+      "p95_ns": 13901,
+      "failures": 0
+    },
+    {
+      "network": "opbnb-testnet",
+      "flow": "balance",
+      "n": 30,
+      "p50_ns": 14421,
+      "p95_ns": 33480,
+      "failures": 0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "sdk": {
+    "conditions": 36,
+    "alreadyDispatched": 36,
+    "callsAfterHalt": 48,
+    "completedAfterHalt": 36
+  },
+  "before": {
+    "conditions": 36,
+    "alreadyDispatched": 36,
+    "callsAfterHalt": 0,
+    "completedAfterHalt": 12
+  },
+  "both": {
+    "conditions": 36,
+    "alreadyDispatched": 36,
+    "callsAfterHalt": 0,
+    "completedAfterHalt": 0
+  }
+}

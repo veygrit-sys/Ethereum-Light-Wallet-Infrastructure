@@ -1,0 +1,26 @@
+{
+  "no_pending": {
+    "CaDiCaL": "sat",
+    "Z3": "sat"
+  },
+  "joint_boundary": {
+    "CaDiCaL": "sat",
+    "Z3": "sat"
+  },
+  "joint_excess": {
+    "CaDiCaL": "unsat",
+    "Z3": "unsat"
+  },
+  "without_global_cap": {
+    "CaDiCaL": "sat",
+    "Z3": "sat"
+  },
+  "above_group_sum": {
+    "CaDiCaL": "unsat",
+    "Z3": "unsat"
+  },
+  "without_group_cap": {
+    "CaDiCaL": "sat",
+    "Z3": "sat"
+  }
+}

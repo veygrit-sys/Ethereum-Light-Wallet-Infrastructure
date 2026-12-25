@@ -1,0 +1,121 @@
+id	scope	result
+PW-A02-01-01	synthetic	{"sdk_faults":36,"sequences":12,"later_calls":0}
+PW-A02-01-02	synthetic	{"bits":[0.9182958340544896,0],"extra_total":6}
+PW-A02-01-03	synthetic	{"bytes":[636,636],"fixed":556,"max_delta":0,"at":0,"sdk_bytes":{"direct":6060,"naive":9264,"exact":8448},"max_sdk_delta":303}
+PW-A02-01-04	synthetic	{"hold_wrong_per16":[[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0],[16,0]]}
+PW-A02-01-05	synthetic	{"mock_cuts":60,"later_calls":0,"completed_before_cut":24,"real_route":null}
+PW-A02-01-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-01-07	synthetic	{"split":1,"witness":[[0,4]],"before":[1,16,0],"after":[4,4,0]}
+PW-A02-01-08	local	{"path":"bench.json/02-01"}
+PW-A02-01-09	synthetic	{"conflicts":64,"witness":[[0,8]],"extra":1,"labels":2,"mock_pair_conflicts":144}
+PW-A02-01-10	conditional	{"real_bounds":null,"example_mcu":[7,1,2],"interval":[0.7,0.9],"needs":"complete inventory, route per flow, exceptions and bypass checks"}
+PW-A02-02-01	synthetic	{"wrong":[12],"hold":[],"correct":15,"oracle_reference":true}
+PW-A02-02-02	synthetic	{"raw":[16,1,16],"alt":[9,1,2]}
+PW-A02-02-03	synthetic	{"bytes":[648,649],"fixed":556,"max_delta":1,"at":9}
+PW-A02-02-04	synthetic	{"hold_wrong_per16":[[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,0],[1,1],[1,1],[1,1]]}
+PW-A02-02-05	synthetic	[[0,1,0,0],[1,2,0,0]]
+PW-A02-02-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-02-07	synthetic	{"split":7,"witness":[[1,8]],"before":[9,1,2],"after":[16,1,16]}
+PW-A02-02-08	local	{"path":"bench.json/02-02"}
+PW-A02-02-09	synthetic	{"conflicts":1,"witness":[[5,12]],"extra":1,"labels":2}
+PW-A02-02-10	conditional	{"min_classes":2,"under":1,"over":8,"condition":"C equal implies T equal on full domain"}
+PW-A02-03-01	synthetic	{"wrong":[],"hold":[],"correct":16,"oracle_reference":true}
+PW-A02-03-02	synthetic	{"raw":[16,1,16],"alt":[9,1,2]}
+PW-A02-03-03	synthetic	{"bytes":[682,636],"fixed":556,"max_delta":-2,"at":0}
+PW-A02-03-04	synthetic	{"hold_wrong_per16":[[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0]]}
+PW-A02-03-05	synthetic	[[0,1,0,0],[1,2,0,0]]
+PW-A02-03-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-03-07	synthetic	{"split":7,"witness":[[1,8]],"before":[9,1,2],"after":[16,1,16]}
+PW-A02-03-08	local	{"path":"bench.json/02-03"}
+PW-A02-03-09	synthetic	{"conflicts":0,"witness":[],"extra":0,"labels":1}
+PW-A02-03-10	conditional	{"min_classes":2,"under":0,"over":7,"condition":"C equal implies T equal on full domain"}
+PW-A02-04-01	synthetic	{"wrong":[],"hold":[8,9,10,11,12,13,14,15],"correct":8,"oracle_reference":true}
+PW-A02-04-02	synthetic	{"raw":[4,2,0],"alt":[3,3,0]}
+PW-A02-04-03	synthetic	{"bytes":[740,689],"fixed":556,"max_delta":0,"at":8}
+PW-A02-04-04	synthetic	{"hold_wrong_per16":[[9,0],[9,0],[9,0],[9,0],[9,0],[9,0],[9,0],[9,0],[8,0],[8,0],[8,0],[8,0],[8,0],[8,0],[8,0],[8,0]]}
+PW-A02-04-05	synthetic	[[0,1,0,0]]
+PW-A02-04-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-04-07	synthetic	{"split":3,"witness":[[0,6]],"before":[3,3,0],"after":[6,1,1]}
+PW-A02-04-08	local	{"path":"bench.json/02-04"}
+PW-A02-04-09	synthetic	{"conflicts":0,"witness":[],"extra":0,"labels":1}
+PW-A02-04-10	conditional	{"real_bounds":null,"example_mcu":[7,1,2],"interval":[0.7,0.9],"needs":"complete inventory, route per flow, exceptions and bypass checks"}
+PW-A02-05-01	synthetic	{"wrong":[],"hold":[],"correct":16,"oracle_reference":true}
+PW-A02-05-02	synthetic	{"raw":[16,1,16],"alt":[9,1,8]}
+PW-A02-05-03	synthetic	{"bytes":[876,660],"fixed":556,"max_delta":-13,"at":0}
+PW-A02-05-04	synthetic	{"hold_wrong_per16":[[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0]]}
+PW-A02-05-05	synthetic	[[0,1,0,0]]
+PW-A02-05-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-05-07	synthetic	{"split":1,"witness":[[8,12]],"before":[9,1,8],"after":[10,1,8]}
+PW-A02-05-08	local	{"path":"bench.json/02-05"}
+PW-A02-05-09	synthetic	{"conflicts":0,"witness":[],"extra":0,"labels":1}
+PW-A02-05-10	conditional	{"real_bounds":null,"example_mcu":[7,1,2],"interval":[0.7,0.9],"needs":"complete inventory, route per flow, exceptions and bypass checks"}
+PW-A02-06-01	synthetic	{"wrong":[],"hold":[],"correct":16,"oracle_reference":true}
+PW-A02-06-02	synthetic	{"raw":[16,1,16],"alt":[9,1,2]}
+PW-A02-06-03	synthetic	{"bytes":[650,651],"fixed":556,"max_delta":1,"at":8}
+PW-A02-06-04	synthetic	{"hold_wrong_per16":[[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0]]}
+PW-A02-06-05	synthetic	[[0,1,0,0],[1,2,0,0],[2,3,0,0]]
+PW-A02-06-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-06-07	synthetic	{"split":7,"witness":[[1,8]],"before":[9,1,2],"after":[16,1,16]}
+PW-A02-06-08	local	{"path":"bench.json/02-06"}
+PW-A02-06-09	synthetic	{"conflicts":0,"witness":[],"extra":0,"labels":1}
+PW-A02-06-10	conditional	{"min_classes":2,"under":0,"over":7,"condition":"C equal implies T equal on full domain"}
+PW-A02-07-01	synthetic	{"wrong":[8,9,10,11,12,13,14,15],"hold":[],"correct":8,"oracle_reference":true}
+PW-A02-07-02	synthetic	{"raw":[16,1,16],"alt":[8,2,0]}
+PW-A02-07-03	synthetic	{"bytes":[662,662],"fixed":556,"max_delta":0,"at":0}
+PW-A02-07-04	synthetic	{"hold_wrong_per16":[[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7]]}
+PW-A02-07-05	synthetic	[[0,1,0,0],[1,2,0,0],[2,3,0,0]]
+PW-A02-07-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-07-07	synthetic	{"split":8,"witness":[[0,8]],"before":[8,2,0],"after":[16,1,16]}
+PW-A02-07-08	local	{"path":"bench.json/02-07"}
+PW-A02-07-09	synthetic	{"conflicts":8,"witness":[[0,8]],"extra":8,"labels":2}
+PW-A02-07-10	conditional	{"min_classes":2,"under":8,"over":14,"condition":"C equal implies T equal on full domain"}
+PW-A02-08-01	synthetic	{"wrong":[8,9,10,11,12,13,14,15],"hold":[],"correct":8,"oracle_reference":true}
+PW-A02-08-02	synthetic	{"raw":[16,1,16],"alt":[2,8,0]}
+PW-A02-08-03	synthetic	{"bytes":[1172,636],"fixed":556,"max_delta":-28,"at":0}
+PW-A02-08-04	synthetic	{"hold_wrong_per16":[[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7]]}
+PW-A02-08-05	synthetic	[[0,1,0,0],[1,2,0,0]]
+PW-A02-08-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-08-07	synthetic	{"split":2,"witness":[[0,4]],"before":[2,8,0],"after":[8,2,0]}
+PW-A02-08-08	local	{"path":"bench.json/02-08"}
+PW-A02-08-09	synthetic	{"conflicts":32,"witness":[[0,8]],"extra":2,"labels":2}
+PW-A02-08-10	conditional	{"real_bounds":null,"example_mcu":[7,1,2],"interval":[0.7,0.9],"needs":"complete inventory, route per flow, exceptions and bypass checks"}
+PW-A02-09-01	synthetic	{"wrong":[8,9,10,11,12,13,14,15],"hold":[],"correct":8,"oracle_reference":true}
+PW-A02-09-02	synthetic	{"raw":[8,2,0],"alt":[16,1,16]}
+PW-A02-09-03	synthetic	{"bytes":[780,767],"fixed":556,"max_delta":0,"at":1}
+PW-A02-09-04	synthetic	{"hold_wrong_per16":[[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7]]}
+PW-A02-09-05	synthetic	[[0,1,0,0]]
+PW-A02-09-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-09-07	synthetic	{"split":0,"witness":[],"before":[16,1,16],"after":[16,1,16]}
+PW-A02-09-08	local	{"path":"bench.json/02-09"}
+PW-A02-09-09	synthetic	{"conflicts":0,"witness":[],"extra":0,"labels":1}
+PW-A02-09-10	conditional	{"real_bounds":null,"example_mcu":[7,1,2],"interval":[0.7,0.9],"needs":"complete inventory, route per flow, exceptions and bypass checks"}
+PW-A02-10-01	synthetic	{"wrong":[],"hold":[],"correct":16,"oracle_reference":true}
+PW-A02-10-02	synthetic	{"raw":[16,1,16],"alt":[9,1,8]}
+PW-A02-10-03	synthetic	{"bytes":[1500,676],"fixed":556,"max_delta":-47,"at":0}
+PW-A02-10-04	synthetic	{"hold_wrong_per16":[[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0]]}
+PW-A02-10-05	synthetic	[[0,1,0,0],[1,2,0,0],[2,3,0,0]]
+PW-A02-10-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A02-10-07	synthetic	{"split":1,"witness":[[8,12]],"before":[9,1,8],"after":[10,1,8]}
+PW-A02-10-08	local	{"path":"bench.json/02-10"}
+PW-A02-10-09	synthetic	{"conflicts":0,"witness":[],"extra":0,"labels":1}
+PW-A02-10-10	conditional	{"real_bounds":null,"example_mcu":[7,1,2],"interval":[0.7,0.9],"needs":"complete inventory, route per flow, exceptions and bypass checks"}
+PW-A09-03-01	synthetic	{"wrong":[8,9,10,11,12,13,14,15],"hold":[],"correct":8,"oracle_reference":true}
+PW-A09-03-02	synthetic	{"raw":[2,8,0],"alt":[1,16,0]}
+PW-A09-03-03	synthetic	{"bytes":[884,684],"fixed":556,"max_delta":-12,"at":0}
+PW-A09-03-04	synthetic	{"hold_wrong_per16":[[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,8],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7],[1,7]]}
+PW-A09-03-05	synthetic	{"before_after":[[0,1],[0,0]],"save_first":[1,0],"atomic":[0,0]}
+PW-A09-03-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A09-03-07	synthetic	{"split":1,"witness":[[0,4]],"before":[1,16,0],"after":[4,4,0]}
+PW-A09-03-08	local	{"path":"bench.json/09-03"}
+PW-A09-03-09	synthetic	{"conflicts":64,"witness":[[0,8]],"extra":1,"labels":2}
+PW-A09-03-10	conditional	{"real_bounds":null,"example_mcu":[7,1,2],"interval":[0.7,0.9],"needs":"complete inventory, route per flow, exceptions and bypass checks"}
+PW-A10-05-01	synthetic	{"wrong":[],"hold":[],"correct":16,"oracle_reference":true}
+PW-A10-05-02	synthetic	{"raw":[16,1,16],"alt":[2,8,0]}
+PW-A10-05-03	synthetic	{"bytes":[876,876],"fixed":556,"max_delta":0,"at":0}
+PW-A10-05-04	synthetic	{"hold_wrong_per16":[[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0]]}
+PW-A10-05-05	synthetic	{"arrival":["cancelled","corrected"],"causal":"cancelled"}
+PW-A10-05-06	synthetic	{"total":240,"fifo_wrong":240,"keyed_wrong":0}
+PW-A10-05-07	synthetic	{"split":2,"witness":[[0,4]],"before":[2,8,0],"after":[4,4,0]}
+PW-A10-05-08	local	{"path":"bench.json/10-05"}
+PW-A10-05-09	synthetic	{"conflicts":0,"witness":[],"extra":0,"labels":1}
+PW-A10-05-10	conditional	{"real_bounds":null,"example_mcu":[7,1,2],"interval":[0.7,0.9],"needs":"complete inventory, route per flow, exceptions and bypass checks"}

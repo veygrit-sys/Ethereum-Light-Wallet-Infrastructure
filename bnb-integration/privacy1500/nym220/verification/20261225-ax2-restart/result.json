@@ -1,0 +1,20 @@
+{
+  "atomic": {
+    "schedules": 81,
+    "lost": 0,
+    "duplicate": 0,
+    "once": 81
+  },
+  "mark_first": {
+    "schedules": 81,
+    "lost": 40,
+    "duplicate": 0,
+    "once": 41
+  },
+  "show_first": {
+    "schedules": 81,
+    "lost": 0,
+    "duplicate": 40,
+    "once": 41
+  }
+}

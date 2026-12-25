@@ -1,0 +1,6 @@
+{
+  "sqlite": "3.55.0",
+  "sequences": 27,
+  "process_invocations": 135,
+  "unique_durable_rows": 27
+}
