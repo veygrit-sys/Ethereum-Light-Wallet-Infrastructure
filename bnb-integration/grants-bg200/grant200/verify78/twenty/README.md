@@ -4,17 +4,18 @@
 
 ## 結果
 
-**10条件すべてでの安定20倍は未達。ファイル入出力試験では全10条件で最大RSSを87.7〜91.8%削減した。** 下表の合格数は、各試験の2回の測定を比較し、同じ条件が両方で合格したときだけ加算したもの。3試験は同じ入力を再利用するため、件数は合算しない。
+**10条件すべてでの安定20倍は未達。ファイル入出力試験では全10条件で最大RSSを87.7〜91.8%削減した。** 下表の合格数は、各試験の2回の測定を比較し、同じ条件が両方で合格したときだけ加算したもの。4試験は同じ入力を再利用するため、件数は合算しない。
 
 | 試験と測定区間 | 安定20倍 | 最大RSS半減 | 両方 |
 |---|---:|---:|---:|
 | RAM上のファイル読み込みから出力確定まで | 0/10 | 10/10 | 0/10 |
 | 同じNode上で、入力バイトの解釈から全応答バイトの書き込みまで | 4/10 | 8/10 | 4/10 |
 | 数値末尾を持つIDの追加試験。上と同じ区間、8受取先だけ | 5/6 | 6/6 | 5/6 |
+| 上記のID索引でファイル入出力を含める。8受取先だけ | 0/6 | 6/6 | 0/6 |
 
 メモリ上の基本条件で固定額41.33倍・39.85倍、変動額40.98倍・40.58倍。大整数の単一受取先も両合格。保留混在の小額条件で最大RSS削減率が約49.1〜49.2%にとどまった。追加試験では非連番、複数受取先、保留混在に大整数を加えた変動額が24.71倍・23.77倍でも、20倍に届いた組は9/12と10/12だった。最も遅い回は247.92 ms。元の一般経路の結果を追加試験で置き換えない。
 
-[日英補足論文](../../../../../paper/bnb/) · [2回の判定表](audit.csv) · [ファイル入出力](results.csv) · [メモリ上の入出力](memory/results.csv) · [IDの追加試験](accelerated/results.csv) · [比較対象の固定版](https://github.com/bnb-chain/bnbagent-sdk/tree/9ccb752beeaabe699810aac748e028dac965d247/typescript/src/x402)
+[日英補足論文](../../../../../paper/bnb/) · [2回の判定表](audit.csv) · [ファイル入出力](results.csv) · [メモリ上の入出力](memory/results.csv) · [IDの追加試験](accelerated/results.csv) · [ID索引とファイル入出力](accelerated/files/results.csv) · [比較対象の固定版](https://github.com/bnb-chain/bnbagent-sdk/tree/9ccb752beeaabe699810aac748e028dac965d247/typescript/src/x402)
 
 ### 10万件のファイル入出力
 
@@ -29,6 +30,10 @@
 | 上記に大整数を追加 | 14.19 / 12.32 | 15.03 / 12.80 | 71,000・71,005 |
 
 通常の固定額は初回11組、追試10組で20倍以上。変動額は初回10組、追試12組だった。両回とも各11組以上という安定基準にはいずれも未達。大整数の固定額は初回のC++の最大値が189.56 msだった。最も遅い観測も残している。
+
+### ID索引とファイル入出力の追加測定
+
+8受取先の6条件について、同じ数値末尾索引を使ったC++版と同じSDKアダプターを新たに288回測った。いずれも最大RSSは88.56〜91.43%減少した。全件受理時の中央値は固定額で28.76倍・25.80倍、変動額で29.62倍・26.68倍。保留混在では固定額21.42倍・23.48倍、変動額20.97倍・19.89倍。さらに大整数を使うと固定額16.57倍・18.61倍、変動額16.23倍・17.06倍だった。両回の各12組のうち11組以上を満たした条件はない。入力別の件数、各出力の長さ、ハッシュと、処理時間の外れ値を含む全組を保存した。メモリ上の実験と別に評価する。
 
 ### 何を測定したか
 
@@ -71,6 +76,7 @@ python3 -B bench.py --memory --run "$FRAMES" "$BUDGET_BUILD/review"
 export BUDGET_BUILD="$(mktemp -d)"
 sh accelerated/build-memory.sh
 python3 -B accelerated/compare.py --run "$FRAMES"
+python3 -B accelerated/files/compare.py --run "$FRAMES"
 ```
 
 Runs in a shared executor may vary. No time outliers were trimmed. The closest predecessor uses a different cost boundary and a different SDK adapter. Do not divide this run by a timing in an older report. The use of the fixed token shim, one synthetic policy per batch, a static clock, and pre-generated inputs limits external validity. Output is evidence for an offline decision, never an authorization to pay.
@@ -81,5 +87,5 @@ Runs in a shared executor may vary. No time outliers were trimmed. The closest p
 
 1. 10条件の入出力、保留理由、残額、受理順をPython整数・既存JS・実装で照合。実装の変更に対応するLean、SAT、SMTも実行し、使用不能な環境は待ちとして記録。無関係な計測や空コミットを繰り返さない。
 2. 固定額と変動額の双方で、ファイルとメモリ上の入出力を区別して検査する。特に非連番・複数受取先、保留混在、大整数の組合せを優先。受理履歴を省かず、同じ境界で12組×2回の20倍安定基準と最大RSS半減を判定。起動込み時間、p95、外れ値、拒否率と退行を残す。異なる試験の最速値をつなぎ合わせない。
-3. ファイルの書き出し、変動額の文字列化、ID末尾特化の適用範囲と末尾不一致の再走査を個別に調べる。JS代替経路、非ASCII ID、ほぼ全件拒否、受理率の異なる未使用の入力列も検査。既存SDK側も共通化できる処理は共通化して比較する。
+3. accelerated/files/results.csv の複合・変動の2組と3組を出発点に、ファイルの書き出し、変動額の文字列化、ID末尾特化の適用範囲と末尾不一致の再走査を個別に調べる。JS代替経路、非ASCII ID、ほぼ全件拒否、受理率の異なる未使用の入力列も検査。既存SDK側も共通化できる処理は共通化して比較する。
 4. ローカルのRustコンパイラが使えるときに限り rust/compare.py の組別測定を実行。未測定値の代入は禁止。数値処理単体の優位は入出力込みの達成数に含めない。検証済みの差分のみ、研究枝・日英論文・関連資料に反映。外部提出、公開、課金、実資金、鍵、実チェーン接続、新規ジョブは対象外。

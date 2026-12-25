@@ -1,4 +1,4 @@
-"""Audit all 1,248 observed timings and calculate both-round acceptance per condition."""
+"""Audit all 1,536 observed timings and calculate both-round acceptance per condition."""
 from pathlib import Path
 import csv,subprocess,sys
 from pins import verify
@@ -19,5 +19,5 @@ def audit(folder,command):
           a['saved_pct'],b['saved_pct'],both('stable'),both('memory'),both('stable')*both('memory')]
 w=csv.writer(sys.stdout,lineterminator='\n')
 w.writerow('trial profile kind ratio1 ratio2 win1 win2 rss_save_1 rss_save_2 stable memory both'.split())
-for key,cmd in [('.',['bench.py']),('memory',['bench.py','--memory']),('accelerated',['accelerated/compare.py'])]:
+for key,cmd in [('.',['bench.py']),('memory',['bench.py','--memory']),('accelerated',['accelerated/compare.py']),('accelerated/files',['accelerated/files/compare.py'])]:
  w.writerows(audit(key,cmd))

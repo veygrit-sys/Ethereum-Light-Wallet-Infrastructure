@@ -46,6 +46,7 @@ parts=components()
 trials,manifest=file_trials()
 ram,_=file_trials(memory=True)
 suffix,_=file_trials(memory=True,accelerated=True)
+disk_suffix,_=file_trials(accelerated=True)
 cross=ledger_evidence()
 def txt(x,y,t,size=11,col=ink,f='R',align='l'):
  if not t.isascii():f='JP'
@@ -73,7 +74,7 @@ def start(page,heading,tag):
  txt(40,78,tag,10,teal,'H')
  txt(40,112,heading,21 if ja else 22,ink,'H')
  rule(40,789,515);txt(40,811,'HUSKY    /    INTERNAL RESEARCH     +     OFFLINE MEASUREMENTS',8.2,dim,'H')
- txt(555,811,f'{page}   /   11',9,teal,'H','r')
+ txt(555,811,f'{page}   /   12',9,teal,'H','r')
 def label(y,t):txt(40,y,t,14,teal,'H')
 def either(a,b):return a if ja else b
 def second():
@@ -364,6 +365,35 @@ def file_checks():
  txt(40,773,'verify78/twenty/    /    observations.csv    /    results.csv    /    manifest.json    /    formal/Review.lean',9.5,dim)
  c.showPage()
 
+def indexed_file_io():
+ L=either
+ start(12,L('非連番IDの索引とファイル入出力','Indexed IDs with file input and output'),'12    /    END-TO-END FILE REPLAY')
+ pairs=[(f,k) for f in ('sparse','mixed','combined') for k in AMOUNTS]
+ def passed(f,k,key):return all(int(disk_suffix[f,k,r][key]) for r in (1,2))
+ n=sum(passed(f,k,'stable') for f,k in pairs)
+ m=sum(passed(f,k,'memory') for f,k in pairs)
+ a=sum(all(float(disk_suffix[f,k,r]['speed'])>=20 for r in (1,2)) for f,k in pairs)
+ assert para(148,L(f'8受取先の6条件に絞り、10ページのID索引をファイル入出力でも検査した。2回とも中央値が20倍以上だったのは{a}条件。個別の組を含む速度基準を{n}条件が満たし、最大RSSは{m}条件で半減した。',f'We retested the ID index from page 10 on all six workloads with eight recipients. Median speedup reached 20x in both rounds for {a} workloads. Of the six, {n} passed the consistency test and {m} halved peak resident memory.'),11.5,17)<214
+ label(233,L('1条件あたり10万件、各12組を2回測定','100,000 requests per run, two rounds of 12 pairs'))
+ txt(40,257,L('左が初回、右が追試。最大RSS削減率は各回の両実装の最大値から算出した。','Round 1 / round 2. Peak RSS savings compare the two process maxima within each round.'),10,dim)
+ xs=[45,255,351,477,545]
+ section_row(288,xs,L(['条件','速度比','20倍以上の組数','最大RSS削減率','両基準'],['Workload','Speedup','20x wins R1 / R2','Peak RSS saved','Both']))
+ for i,(f,k) in enumerate(pairs):
+  y=316+25*i
+  def twin(field,fmt):return ' / '.join(format(float(disk_suffix[f,k,r][field]),fmt) for r in (1,2))
+  ok=passed(f,k,'stable') and passed(f,k,'memory')
+  row=[trial_name(f,k),twin('speed','.2f'),twin('wins20','.0f'),twin('saved_pct','.2f')+'%',L('合格','Pass') if ok else L('未達','Miss')]
+  for j,(x,t) in enumerate(zip(xs,row)):
+   txt(x,y,t,10.5,(teal if ok else gold) if j==4 else ink,'R','r' if j else 'l')
+  rule(40,y+8,515)
+ label(488,L('測定範囲と対照','What is included'))
+ assert para(516,L('入力ファイルを開き、全判定と受理履歴をJSONで一時ファイルに書き出し、名前変更が完了するまでを測った。RAM上のファイルを用い、起動と永続化の待ち時間は除いた。全288測定で出力の長さとハッシュが独立計算に一致した。', 'Timing ran from opening the input to renaming the completed temporary file. The output includes every decision and the ordered list of accepted requests. Files were on a RAM filesystem. Timing excludes startup and durable sync. Output size and digest matched the independent reference in all 288 measurements.'),10.9,16)<599
+ rule(40,610,515,pale,131)
+ txt(54,635,L('倍率を比較するときの注意','Interpreting the speedup'),12.5,teal,'H')
+ assert para(660,L('各行の比較対象は同じ回に測ったSDKと検査用アダプター。IDには共通の接頭辞と正規の十進数の末尾が必要になる。一般の文字列に同じ速度は保証できない。8ページの一般処理や10ページのメモリ上の測定と今回の差から、ファイル書き込みだけの時間は特定できない。','Each ratio uses the SDK adapter timed in that round. The index requires a common prefix and a canonical decimal suffix. Results do not extend to arbitrary strings. The trials on pages 8 and 10 were separate measurements. Differences between their ratios and these results cannot isolate file write time.'),10.6,15.7,54,483)<733
+ txt(40,771,'verify78/twenty/accelerated/files/    /    compare.py    /    observations.csv    /    results.csv',9.6,dim)
+ c.showPage()
+
 def render(lang):
  global c,ja
  ja=lang=='JA';L=either
@@ -371,7 +401,7 @@ def render(lang):
  c.setTitle(L('決済予算の一括判定における処理時間の比較','Batch budget review for agent payments'))
  c.setAuthor('Husky | Internal research')
  start(1,L('決済予算の一括判定における処理時間の比較','Batch budget review for agent payments'),'01    /    RESULTS')
- txt(555,78,L('追試は4・5・7頁、追加実験は8–11頁','Follow-ups on pp. 4, 5 and 7. File and memory trials on pp. 8-11.'),9.5,teal,'H','r')
+ txt(555,78,L('追試は4・5・7頁、追加実験は8–12頁','Follow-ups on pp. 4, 5 and 7. File and memory trials on pp. 8-12.'),9.5,teal,'H','r')
  assert para(148,L('AIエージェントの支出要求を10万件ずつ処理し、既存SDKと履歴を残す最適化版を比較した。金額を固定しても変えても、すべて予算内に収まると既存SDKが速く、後半の半数が上限を超えると最適化版が速かった。','We compared a session budget tracker with a batch reviewer that retains decision history. At 100,000 requests, the upstream SDK was faster when all requests fit. The optimized reviewer was faster when the second half exceeded the budget. Both patterns held with constant and varying amounts.'))<228
  label(241,L('図1　受理条件ごとの処理時間','Figure 1. Time by acceptance pattern'))
  txt(40,263,L('各12回の中央値、単位はミリ秒。短いほど速い。','Median of 12 runs in milliseconds. Shorter is faster.'),10,dim)
@@ -435,5 +465,6 @@ def render(lang):
  file_times()
  memory_comparison()
  file_checks()
+ indexed_file_io()
  c.save()
 for lang in ('EN','JA'):render(lang)

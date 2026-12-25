@@ -13,9 +13,8 @@ def file_trials(memory=False,accelerated=False):
  """Check the source pins, every observation and the published round summaries offline."""
  profiles=PROFILES
  if accelerated:
-  assert memory
-  directory=FILES/'accelerated'
-  command=[sys.executable,'-B','accelerated/compare.py']
+  directory=FILES/'accelerated' if memory else FILES/'accelerated'/'files'
+  command=[sys.executable,'-B',str(directory/'compare.py')]
   profiles=('sparse','mixed','combined')
  else:
   directory=FILES/'memory' if memory else FILES
@@ -27,7 +26,9 @@ def file_trials(memory=False,accelerated=False):
  index={(r['profile'],r['kind'],int(r['round'])):r for r in trials}
  assert len(trials)==4*len(profiles) and set(index)==set(itertools.product(profiles,AMOUNTS,(1,2)))
  # These values are called out in prose. A new run needs a fresh interpretation.
- if not memory:
+ if accelerated and not memory:
+  assert all(int(row['memory']) for row in trials)
+ elif not memory:
   assert [int(index['base',k,r]['wins20']) for k in AMOUNTS for r in (1,2)]==[11,10,10,12]
  elif not accelerated:
   assert all(round(float(index['mixed','fixed',r]['saved_pct']),1)==49.1 for r in (1,2))
@@ -258,7 +259,8 @@ if __name__=='__main__':
   file_trials()
   file_trials(memory=True)
   file_trials(memory=True,accelerated=True)
+  file_trials(accelerated=True)
   ledger_evidence()
   print('OK: 144 prior + 144 crossed observations, 8 table rows, 78 scoped criteria')
   print('OK: 264 follow-up, 192 native JSON, 288 buffer reuse and 128 component observations, numeric samples, archived QA and theorem logs')
-  print('OK: 480 file + 480 in-memory + 288 suffix-index observations, 52 round summaries, mixed ledger checks and theorem logs')
+  print('OK: 480 file + 480 in-memory + 576 suffix-index observations, 64 round summaries, mixed ledger checks and theorem logs')

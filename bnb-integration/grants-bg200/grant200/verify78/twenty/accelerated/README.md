@@ -18,3 +18,9 @@ Additional tests compare all bytes against the JavaScript reviewer across 30 bat
 ## Full output trial
 
 For the reported results, use the Node-API buffer experiment in this directory. From twenty, export BUDGET_BUILD to a dedicated, empty path, run sh accelerated/build-memory.sh and then python3 -B accelerated/compare.py to reaggregate. To measure again in a disposable copy with no existing accelerated/observations.csv, add --run "$FRAMES" with the independently generated inputs. The original SDK adapter and candidate receive equal output capacity. The three workloads with eight recipients have twelve pairs per round and two rounds. The optional suffix implementation met both targets on five of the six conditions. Combined variable amounts missed the pair-count criterion in both rounds. These timings do not include opening files or allocating the output buffer.
+
+## File-to-file trial
+
+The [paired file runs](files/results.csv) use the same six inputs and the same byte-for-byte reference. The timed CLI includes file open, mapped reads, staging writes, close and rename on a RAM filesystem. Each file trial uses its own SDK process and candidate process. Across both rounds, three of six median ratios reached 20x twice, none met the per-pair stability rule twice and all six met the peak RSS goal twice. All observations are included. In particular the initial sparse fixed run has a 167.27 ms C++ maximum.
+
+From twenty run `python3 -B accelerated/files/compare.py` to check the archived results. To collect new pairs in a disposable copy use a fresh BUDGET_BUILD, run `sh accelerated/build-memory.sh` and run `python3 -B accelerated/files/compare.py --run "$FRAMES"` with no existing accelerated/files/observations.csv. Each round uses 12 pairs per condition and both complete response lengths and digests are checked after timing. Do not pool the file and memory trials.
