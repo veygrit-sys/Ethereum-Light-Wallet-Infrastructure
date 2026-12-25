@@ -1,0 +1,35 @@
+{
+  "rust_measured": false,
+  "sparse_cases": 4,
+  "wide_cases": 4,
+  "paired_conditions": 0,
+  "observations": 96,
+  "sparse_sha256": "e237932cf1e401835ed0b0c021d2e103a68c0353a006677d76d64fee20eb4afc",
+  "wide_sha256": "b70d651b115494127c2ffd8ea3b82c3d1e0e36a6dfa2dc384e9c2c27b7be2059",
+  "timings": {
+    "wide/fixed-fit": {
+      "cpp": {
+        "median_ns": 4481984.0,
+        "p95_ns": 5436204
+      }
+    },
+    "wide/fixed-mixed": {
+      "cpp": {
+        "median_ns": 3990870.5,
+        "p95_ns": 4220191
+      }
+    },
+    "wide/varied-fit": {
+      "cpp": {
+        "median_ns": 4452587.5,
+        "p95_ns": 5910843
+      }
+    },
+    "wide/varied-mixed": {
+      "cpp": {
+        "median_ns": 3454985.0,
+        "p95_ns": 5172384
+      }
+    }
+  }
+}

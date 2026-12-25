@@ -1,0 +1,9 @@
+'Tokens.emptyMiss' depends on axioms: [propext, Quot.sound]
+'Tokens.changedMiss' depends on axioms: [propext, Quot.sound]
+'Tokens.exactHit' depends on axioms: [propext, Quot.sound]
+'Tokens.hitSound' depends on axioms: [propext, Quot.sound]
+'Tokens.overwrite' does not depend on any axioms
+'Tokens.stepExact' depends on axioms: [propext, Quot.sound]
+'Tokens.cursorExact' depends on axioms: [propext, Quot.sound]
+'Tokens.sequenceExact' depends on axioms: [propext, Quot.sound]
+'Tokens.fresh' depends on axioms: [propext, Quot.sound]

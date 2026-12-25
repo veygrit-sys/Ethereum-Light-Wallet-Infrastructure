@@ -1,5 +1,5 @@
 import itertools
-from check import pipeline_trials
+from check import pipeline_trials,steady_trials
 """Render both supplement PDFs. Fonts are provided by the Debian Noto CJK package."""
 from check import check, HERE, evidence, followup, components
 from check import file_trials, ledger_evidence, PROFILES, AMOUNTS
@@ -51,6 +51,7 @@ suffix,_=file_trials(memory=True,accelerated=True)
 disk_suffix,_=file_trials(accelerated=True)
 cross=ledger_evidence()
 pipe,target,transfer,rust_trial=pipeline_trials()
+updated,gates=steady_trials()
 def txt(x,y,t,size=11,col=ink,f='R',align='l'):
  if not t.isascii():f='JP'
  c.setFont(f,size);c.setFillColor(HexColor(col))
@@ -72,12 +73,12 @@ def para(y,t,size=11.6,lead=18,x=40,w=515,col=ink):
  return y
 def start(page,heading,tag):
  txt(40,34,'BNB   /   PAYMENT EVIDENCE',10,teal,'H')
- txt(555,34,'RESEARCH SUPPLEMENT    '+('01' if page<=3 else '02' if page<=7 else '03' if page<=12 else '04')+'     /     25 DEC 2026',9,dim,'H','r')
+ txt(555,34,'RESEARCH SUPPLEMENT    '+('01' if page<=3 else '02' if page<=7 else '03' if page<=12 else '04' if page<=15 else '05')+'     /     25 DEC 2026',9,dim,'H','r')
  rule(40,46,515,teal,1.4)
  txt(40,78,tag,10,teal,'H')
  txt(40,112,heading,21 if ja else 22,ink,'H')
  rule(40,789,515);txt(40,811,'HUSKY    /    INTERNAL RESEARCH     +     OFFLINE MEASUREMENTS',8.2,dim,'H')
- txt(555,811,f'{page}   /   15',9,teal,'H','r')
+ txt(555,811,f'{page}   /   20',9,teal,'H','r')
 def label(y,t):txt(40,y,t,14,teal,'H')
 def either(a,b):return a if ja else b
 def second():
@@ -474,6 +475,135 @@ def extensions():
  txt(40,774,'pipeline/    /    formal/    /    id/    /    rust/    /    replay.sh',9.5,dim)
  c.showPage()
 
+def updated_rows():
+ L=either
+ start(16,L('試験Aの全12条件で最大RSSを90%以上削減','Peak memory fell by over 90% in all 12 cases'),'16    /    FULL OUTPUT     /     STUDY A')
+ assert para(146,L('各回の中央値比は全条件で20倍以上だった。しかし、両回で12組中11組以上が20倍に達する条件はなかった。13頁で合格した非連番と大整数の4条件も、この新版の試験では安定性を確認できなかった。','Every median ratio exceeded 20x in both rounds. No workload reached 20x in at least 11 of 12 pairs in both rounds. This includes the four sparse and wide cases that passed on page 13 with an earlier implementation.'),11.3,16.8)<210
+ xs=[44,223,333,435,549]
+ section_row(222,xs,L(['条件','中央値 (ms)','対SDK倍率','20倍以上の組数','最大RSS削減'],['Workload','Median (ms)','vs SDK','Wins at 20x','Peak RSS saved']),9.8)
+ for i,(f,k) in enumerate(itertools.product(PROFILES+('utf8',),AMOUNTS)):
+  key=f+'-'+k
+  title=trial_name(f,k) if f!='utf8' else L('混在ID・'+('固定' if k=='fixed' else '変動'),'UTF-8 / '+k)
+  data=[updated['A',key,r,'steady'] for r in (1,2)]
+  def twin(metric,fmt='.2f'):return ' / '.join(format(float(z[metric]),fmt) for z in data)
+  items=[title,twin('ms'),twin('sdk_ratio'),twin('wins20','.0f'),twin('saved_pct','.2f')+'%']
+  y=248+22*i
+  for j,(x,t) in enumerate(zip(xs,items)):
+   txt(x,y,t,9.9,gold if j==3 else teal if j==4 else ink,'R','r' if j else 'l')
+  rule(40,y+6,515)
+ txt(40,518,L('左が初回、右が2回目。各組10万件。最大RSSは各回12回の最大値どうしを比較。','Round 1 / round 2. Each pair has 100,000 rows. Savings use each process type\'s round maximum.'),9.8,dim)
+ label(552,L('メモリを抑えながら全履歴を返す','Returning the full history with less memory'))
+ assert para(581,L('受理が続く範囲の両端を32ビットで記録する。入力は最大512 MiBで、10万行なら使用中の区間データは最大400,000バイト。連続した長い区間は入力から一時ファイルに転送する。読み終えたページには解放を勧告し、必要時には同じ不変の入力から読み直す。','We store two 32-bit offsets for each accepted run. At 100,000 rows, live endpoints use at most 400,000 bytes for inputs up to 512 MiB. Long contiguous runs can move directly to the staging file. The OS may release clean input pages and reload them later from the same immutable file.'),10.8,15.5)<666
+ assert para(685,L('各条件で4方式の全24順列を実行した。SDK側は予約処理に判定と全履歴出力を加えた参照実装。RAM上で入力を開いてからファイル名の確定までを計測し、起動と検算は除外した。プロセスの最大RSSにはOS全体のページキャッシュを含めない。','Each workload used all 24 orders of four methods. The reference adds checks and full history to SDK reservations. Timing runs from file open to final rename on a RAM filesystem. It excludes startup and verification. Process peak RSS does not measure the system page cache.'),10.7,15.5,col=dim)<754
+ txt(40,775,'pipeline/steady/    /    observations.csv    /    results.csv    /    audit.csv',9.5,dim)
+ c.showPage()
+
+def updated_tail():
+ L=either
+ start(17,L('大整数と拒否が混在する変動額決済','Variable amounts with wide balances and holds'),'17    /    LATENCY AND REPLICATION     /     STUDIES A-C')
+ assert para(146,L('1バッチ10万件、受理71,005件。重複8,876件、方針違反10,000件、予算超過10,119件を区別した。全件で理由、残額と受理履歴を出力した。表中のp95は各回12標本の最大値。測定の遅い回も含む。','Each batch has 71,005 admissions, 8,876 replays, 10,000 policy holds and 10,119 budget holds. We retained every decision and all accepted entries. The nearest-rank p95 is the maximum of 12 samples per round. No slow sample was removed.'),11.1,16.5)<215
+ xs=[44,222,347,456,550]
+ section_row(229,xs,L(['試験・方式','中央値 (ms)','p95 (ms)','対SDK倍率','20倍以上'],['Test / method','Median (ms)','p95 (ms)','vs SDK','20x wins']),9.6)
+ tests=[('A','combined','pool'),('A','combined','steady'),('A','utf8','pool'),('A','utf8','steady'),('B','combined','steady'),('B','combined','pace'),('B','utf8','steady'),('B','utf8','pace'),('C','opaque','pool'),('C','opaque','steady')]
+ for i,(tag,key,m) in enumerate(tests):
+  title=tag+'   '+{'combined':L('複合','Prefix'),'utf8':L('混在ID','UTF-8'),'opaque':L('数字なし','No digits')}[key]+' / '+m
+  data=[updated[tag,key+'-varied',r,m] for r in (1,2)]
+  def twin(metric,fmt='.2f'):return ' / '.join(format(float(z[metric]),fmt) for z in data)
+  items=[title,twin('ms'),twin('p95'),twin('sdk_ratio'),twin('wins20','.0f')]
+  y=256+23*i
+  for j,(x,t) in enumerate(zip(xs,items)):
+   txt(x,y,t,9.7,teal if j==0 else ink,'R','r' if j else 'l')
+  rule(40,y+6,515,line,1.15 if i%2 else .45)
+ label(507,L('3つの実験を別々に評価','Three separate comparisons'))
+ assert para(534,L('Aでは前版のpoolと新版のsteadyを比較した。混在IDで中央値は両回とも短くなった。複合・変動額は初回の中央値がわずかに悪化し、2回目のp95も悪化した。改善は負荷により異なる。','A compares the prior pool with steady. Both UTF-8 medians fell. For the common prefix, the first median and the second p95 rose slightly. The improvement depends on the workload.'),10.8,15.5)<602
+ assert para(613,L('Bはsteadyを再測定し、検証済みの受取先と金額を再利用するpaceを比較した。出力ページも192 KiBから256 KiBに変えたため、差を再利用の効果だけに帰属させない。Cは数字を含まない多言語IDで文字列全体の照合を測った。','B repeats steady against pace, which reuses validated recipients and amounts. Its output pages also change from 192 to 256 KiB, so the effect of reuse is not isolated. C measures full-key lookup on multilingual identifiers without digits.'),10.7,15.5)<680
+ def count(tag,method,metric):return sum(int(a[metric]) for a in gates if (a['study'],a['method'])==(tag,method))
+ items=[f'{tag} {m}   {count(tag,m,"stable20")}/{n}    {count(tag,m,"rss90")}/{n}' for tag,m,n in [('A','steady',12),('B','steady',12),('B','pace',12),('C','steady',2)]]
+ txt(40,704,L('各方式の安定20倍合格数と最大RSS 90%削減合格数を順に示す。','Per implementation, the first count is stable 20x and the second is peak RSS savings of at least 90%.'),10,dim)
+ rule(40,718,515,pale,31)
+ for j,item in enumerate(items):txt(45+j*128,738,item,9.3,teal,'H')
+ txt(40,775,'pipeline/steady/    /    pace/results.csv    /    opaque/results.csv    /    audit.csv',9.5,dim)
+ c.showPage()
+
+def updated_scope():
+ L=either
+ start(18,L('ID照合と出力の同値性','Equivalence of lookup and output'),'18    /    LEAN AND IMPLEMENTATION CHECKS')
+ label(153,L('任意のIDで一致を判断する条件','What makes two identifiers equal'))
+ assert para(182,L('共通の末尾形式に当てはまらないIDは、最初の数字列の前後と先頭ゼロの数で最大8種類に分ける。数値が2の22乗以上、数字がない、64バイトを超える、登録枠が足りない場合には完全一致索引を使う。タグだけでは判定しない。受理したIDだけが重複になる。','Outside the existing suffix index we group keys by the bytes before and after the first digit run and the number of leading zeroes. Up to eight shapes use separate bits. A value of at least 2^22, no digits, more than 64 raw bytes or a full shape table routes new shapes to exact lookup. Tags alone cannot decide equality. Only admissions count as replays.'),10.8,15.8)<279
+ label(304,L('追加した57定理の適用範囲','Scope of the 57 new Lean theorems'))
+ items=[
+  ('20',L('連続区間と履歴の復元','Run boundaries and history'),L('受理した行を順序通りに選んだバイト列と区間の再生結果が一致する。','Packed intervals replay the bytes of accepted rows in order.')),
+  ('19',L('IDの復元と索引の安定性','Key recovery and stable addresses'),L('先頭ゼロを復元し、枠が埋まった後の退避先や再試行時の一致を示す。','Leading zeroes survive recovery. Overflow and retries keep a stable address.')),
+  ('09',L('完全一致索引','Exact membership'),L('衝突時に最大32枠を調べ、退避集合を含めて受理履歴の所属と照合する。','A probe of up to 32 slots plus spill lookup recovers committed membership.')),
+  ('09',L('検証した文字列の再利用','Validated token reuse'),L('固定方針の下で、衝突や上書きがあっても再解析の結果と消費位置に一致する。','With a fixed policy, collisions and overwrites preserve results and the cursor.'))]
+ for i,(n,t,b) in enumerate(items):
+  y=340+50*i
+  txt(43,y,n,14,teal,'H')
+  txt(81,y,t,11.2,ink,'H')
+  txt(81,y+18,b,10.1,dim)
+  rule(40,y+28,515)
+ assert para(557,L('決定的に復元できる分割、文字列全体の照合、後続の入力に依存しないトークン、同じ符号化を仮定した。C++の構文解析・機械語・スレッド制御・OS全体の証明は含まない。523バッチでLeanとC++の5,468区間が一致した。','Assumptions include deterministic reversible splitting, exact comparisons, self-contained tokens and identical encoders. These proofs do not certify the C++ parser, machine code, threads or OS. Lean and C++ agreed on 5,468 spans across 523 batches.'),10.7,15.5)<633
+ label(655,L('再現性と残る制約','Reproduction and remaining limits'))
+ assert para(683,L('5試験の4,416出力で、独立に計算した長さとSHA-256を照合した。実験は単一環境の合成入力による。Rustのローカル検査はコンパイラ不在を報告した。両言語を同条件で測る手順を追加し、Rustは未測定のまま扱う。','All 4,416 outputs matched independently calculated lengths and SHA-256 digests. These are synthetic workloads on one host. A local probe found no Rust compiler. The paired harness now checks the native toolchain before measurement. Rust remains unmeasured.'),10.7,15.5)<760
+ txt(40,775,'pipeline/steady/    /    formal/    /    shape/    /    key/    /    pace/formal/    /    rust/',9.5,dim)
+ c.showPage()
+
+def complete_panel():
+ L=either
+ start(19,L('先読み版の全14条件を再測定','Testing one implementation on all 14 cases'),'19    /    COMPLETE PANEL    /    STUDY E')
+ measures=[row for row in gates if row['study']=='E' and row['method']=='ahead']
+ assert len(measures)==14
+ wins,rf,med=[sum(int(r[k]) for r in measures) for k in ['stable20','rss90','median20']]
+ assert para(145,L(f'先読み版を全14条件で試した。両回の中央値が20倍以上だったのは{med}条件、各回12組中11組以上も満たしたのは{wins}条件。ピークRSSを両回で90%以上減らしたのは{rf}条件。固定額と変動額は別々に判定した。',f'The same executable reached a median ratio of at least 20x in both rounds in {med} of 14 cases. Of these, {wins} also had at least 11 wins in each round. Peak RSS fell by at least 90% in both rounds in {rf} cases. Fixed and variable amounts count separately.'),11,16.3)<210
+ xs=[43,220,331,436,550]
+ section_row(222,xs,L(['条件','中央値 (ms)','対SDK倍率','20倍以上の組数','最大RSS削減'],['Workload','Median (ms)','vs SDK','Wins at 20x','Peak RSS saved']),9.8)
+ for i,g in enumerate(measures):
+  key=g['case']
+  f,k=key.split('-')
+  if f in PROFILES:title=trial_name(f,k)
+  else:title={'utf8':L('混在ID','UTF-8'),'opaque':L('数字なし','No digits')}[f]+L('・'+('固定' if k=='fixed' else '変動'),' / '+k)
+  data=[updated['E',key,r,'ahead'] for r in (1,2)]
+  def twin(metric,fmt='.2f'):return ' / '.join(format(float(z[metric]),fmt) for z in data)
+  items=[title,twin('ms'),twin('sdk_ratio'),twin('wins20','.0f'),twin('saved_pct','.2f')+'%']
+  y=248+21*i
+  for j,(x,t) in enumerate(zip(xs,items)):
+   col=ink
+   if j in (3,4):col=teal if int(g['stable20' if j==3 else 'rss90']) else gold
+   txt(x,y,t,9.9,col,'R','r' if j else 'l')
+  rule(40,y+6,515)
+ txt(40,554,L('初回 / 2回目。各回12組のうち20倍以上の組数と、最大RSSどうしで計算した削減率を表示。','Round 1 / round 2. Wins are out of 12. Memory savings compare the maximum RSS values in each round.'),9.6,dim)
+ label(591,L('ファイルの内容から処理方式を決定','Dispatch by input properties'))
+ assert para(619,L('ポリシーの金額上限が18桁を超え、残りの入力が1 MiB以上なら先読みする。最大4ブロックに各1,024件の解析結果を保持する。受理済みIDと残額の書き換えは、入力順に処理する1本のスレッドに限定した。','The reviewer reads ahead when a policy bound exceeds 18 digits and at least 1 MiB remains. Up to four blocks hold 1,024 parsed rows each. One consumer updates the accepted ID set and balance in the original order.'),10.8,15.7)<684
+ assert para(707,L('小さい金額ではsteadyと同じ経路を使う。基準は各回の丸め前の値で判定し、過去の最良値は混ぜない。SDK側も含めて入力、出力項目、実行順の設計は16頁と同じ。','Small amounts follow the steady path. Gates use unrounded values within each round. No earlier best result carries forward. Both sides follow the file and ordering protocol on page 16.'),10.6,15.5,col=dim)<762
+ txt(40,776,'pipeline/steady/confirm/    /    trial_final.py    /    panel.csv    /    observations.csv',9.5,dim)
+ c.showPage()
+
+def replication():
+ L=either
+ start(20,L('先読みと遅い回の再現性','Read-ahead and slow batches'),'20    /    REPEATABILITY    /    STUDIES D AND E')
+ assert para(146,L('複合、混在ID、数字なしは金額と受理パターンを共通にした。下表は変動額のみ。Dの後に消費側のメモリ確保が失敗した場合の停止処理を追加し、Eで再測定した。各回のp95は最大値で、実運用での上限を表さない。','The three cases share the same amounts and decisions. Only varying payments are shown. After D, we added a stop on consumer allocation failure and repeated the test as E. The p95 is the maximum here and does not bound production latency.'),11,16.5)<205
+ xs=[44,228,345,455,549]
+ section_row(224,xs,L(['試験・方式','中央値 (ms)','p95 (ms)','対SDK倍率','20倍以上'],['Test / method','Median (ms)','p95 (ms)','vs SDK','20x wins']),9.5)
+ for i,(key,tag,m) in enumerate(itertools.product(('combined','utf8','opaque'),('D','E'),('steady','ahead'))):
+  title=tag+'   '+{'combined':L('複合','Prefix'),'utf8':L('混在ID','UTF-8'),'opaque':L('数字なし','No digits')}[key]+' / '+m
+  data=[updated[tag,key+'-varied',r,m] for r in (1,2)]
+  def twin(metric,fmt='.2f'):return ' / '.join(format(float(z[metric]),fmt) for z in data)
+  items=[title,twin('ms'),twin('p95'),twin('sdk_ratio'),twin('wins20','.0f')]
+  y=249+21*i
+  for j,(x,t) in enumerate(zip(xs,items)):
+   txt(x,y,t,9.7,teal if j==0 else ink,'R','r' if j else 'l')
+  rule(40,y+6,515,line,1.2 if i%4==3 else .45)
+ label(529,L('再現性の判定','Did the result repeat?'))
+ gu=[next(x for x in gates if (x['study'],x['case'],x['method'])==(tag,'utf8-varied','ahead')) for tag in ('D','E')]
+ assert gu[0]['stable20']=='1'
+ g=gu[1]
+ terms=(g['wins1'],g['wins2'])
+ assert para(556,L(f'混在ID・変動額が20倍を超えたのはDで11 / 11組、Eで{terms[0]} / {terms[1]}組。'+('両試験で安定基準を満たした。' if g['stable20']=='1' else 'Dの安定基準合格はEで再現しなかった。')+'任意の文字列分布で20倍とは結論できない。',f'UTF-8 with varying amounts reached 20x in 11 / 11 pairs in D and {terms[0]} / {terms[1]} in E. '+('It passed in both studies.' if g['stable20']=='1' else 'The stability result in D did not repeat in E.')+' The evidence does not support a 20x guarantee for arbitrary strings.'),10.9,15.5)<626
+ label(649,L('処理順序についての追加8定理','Eight more theorems on ordering'))
+ assert para(679,L('Leanで逐次処理と先行検査の一致を示した。同じ解析済み行を1度ずつ順に渡す前提で、重複の判定を最優先し、残額・保留理由・受理履歴・応答順序を維持する。共通の57定理と合わせて65定理。メモリ確保失敗時の出力保護は実装試験で確認した。','Lean proves agreement with serial review if the same parsed rows arrive once in order. Replay takes precedence. Balances, hold reasons, history and response order agree. Together with page 18, this adds 65 theorems. A separate fault-injection test checked that allocation failure preserved the destination.'),10.7,15.5)<758
+ txt(40,777,'pipeline/steady/    /    overlap/formal/    /    overlap/check.sh    /    confirm/panel.py',9.5,dim)
+ c.showPage()
+
 def render(lang):
  global c,ja
  ja=lang=='JA';L=either
@@ -481,7 +611,7 @@ def render(lang):
  c.setTitle(L('決済予算の一括判定における処理時間の比較','Batch budget review for agent payments'))
  c.setAuthor('Husky | Internal research')
  start(1,L('決済予算の一括判定における処理時間の比較','Batch budget review for agent payments'),'01    /    RESULTS')
- txt(555,78,L('最新の結果は13–15頁','Latest results on pp. 13-15.'),9.5,teal,'H','r')
+ txt(555,78,L('最新の結果は19–20頁','Latest results on pp. 19-20.'),9.5,teal,'H','r')
  assert para(148,L('AIエージェントの支出要求を10万件ずつ処理し、既存SDKと履歴を残す最適化版を比較した。金額を固定しても変えても、すべて予算内に収まると既存SDKが速く、後半の半数が上限を超えると最適化版が速かった。','We compared a session budget tracker with a batch reviewer that retains decision history. At 100,000 requests, the upstream SDK was faster when all requests fit. The optimized reviewer was faster when the second half exceeded the budget. Both patterns held with constant and varying amounts.'))<228
  label(241,L('図1　受理条件ごとの処理時間','Figure 1. Time by acceptance pattern'))
  txt(40,263,L('各12回の中央値、単位はミリ秒。短いほど速い。','Median of 12 runs in milliseconds. Shorter is faster.'),10,dim)
@@ -549,5 +679,10 @@ def render(lang):
  pipeline_comparison()
  latency_and_transfer()
  extensions()
+ updated_rows()
+ updated_tail()
+ updated_scope()
+ complete_panel()
+ replication()
  c.save()
 for lang in ('EN','JA'):render(lang)

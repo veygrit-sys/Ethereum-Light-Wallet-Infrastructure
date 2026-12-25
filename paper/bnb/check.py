@@ -264,6 +264,26 @@ def pipeline_trials():
  assert all(float(a[k,r,'review']['sdk_ratio'])>20 and int(a[k,r,'review']['half']) for k,r in workload)
  return a,b,module.load(2),module.verified()
 
+
+def steady_trials():
+ d=FILES/'pipeline/steady'
+ assert subprocess.check_output([sys.executable,'-B',str(d/'audit.py')])==(d/'audit.csv').read_bytes()
+ gates=list(csv.DictReader((d/'audit.csv').open()))
+ assert len(gates)==138
+ data={}
+ for tag,folder in [('A',d),('B',d/'pace'),('C',d/'opaque'),('D',d/'overlap'),('E',d/'confirm')]:
+  for rec in csv.DictReader((folder/'results.csv').open()):
+   data[tag,rec['case'],int(rec['round']),rec['method']]=rec
+ assert len(data)==368
+ assert subprocess.check_output([sys.executable,'-B',str(d/'confirm/panel.py')])==(d/'confirm/panel.csv').read_bytes()
+ for rec in gates:
+  if (rec['study'],rec['method'])==('A','steady'):
+   assert [rec[x] for x in ['median20','stable20','rss90']]==['1','0','1']
+ assert all(len((d/path/'axioms.txt').read_text().splitlines())==n for path,n in [('formal',20),('shape',19),('key',9),('pace/formal',9),('overlap/formal',8)])
+ assert json.loads((d/'rust/host.json').read_text())['rust_measured']==False
+ assert json.loads((d/'formal/cross.json').read_text())['mismatches']==0
+ return data,gates
+
 if __name__=='__main__':
  import io,sys
  s=io.StringIO();out=csv.writer(s,lineterminator='\n')
@@ -281,6 +301,8 @@ if __name__=='__main__':
   file_trials(accelerated=True)
   ledger_evidence()
   pipeline_trials()
+  steady_trials()
+  print("OK: 4416 additional full responses across five experiments, 65 new theorem records")
   print('OK: 1872 file observations and 39 added theorem records')
   print('OK: 144 prior + 144 crossed observations, 8 table rows, 78 scoped criteria')
   print('OK: 264 follow-up, 192 native JSON, 288 buffer reuse and 128 component observations, numeric samples, archived QA and theorem logs')

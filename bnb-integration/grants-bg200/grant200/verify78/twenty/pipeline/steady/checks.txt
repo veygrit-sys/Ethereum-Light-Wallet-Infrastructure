@@ -1,0 +1,33 @@
+0 2.8578 2.1355 1.338 24 0
+1 4.2814 3.958 1.082 13 0
+2 3.2529 2.5661 1.268 20 1
+{"canonical":70157,"invalid_length":98,"fallback":110,"regular_probes":400038,"constant_hash_probes":12330,"constant_tag_probes":32802}
+90352 mixed route probes matched unordered_set
+3 interrupted and partial transfer scenarios matched expected bytes
+{"batches":30,"positions":48384}
+{"batches":24,"rows":200511,"lateRejections":12,"alternateSpelling":true,"mismatches":0}
+{"batches":30,"positions":48384}
+{"batches":24,"rows":200511,"lateRejections":12,"alternateSpelling":true,"mismatches":0}
+{"batches":30,"positions":48384}
+{"batches":24,"rows":200511,"lateRejections":12,"alternateSpelling":true,"mismatches":0}
+{"batches":30,"positions":48384}
+{"batches":24,"rows":200511,"lateRejections":12,"alternateSpelling":true,"mismatches":0}
+Same slot, different spelling: 21000 {'accept': 5750, 'policy': 11131, 'scope_or_expiry': 1193, 'budget': 2220, 'replay': 706}
+70765 rows, byte-identical, hardlink and failed rename verified {'accept': 57330, 'policy': 9600, 'replay': 3835}
+8 injected sink failures, output order verified
+Lean BoundedIndex: 9 theorems
+../../../accelerated/formal/Bitmap.lean: OK
+../routing.h: OK
+Lean Shapes: 19 theorems
+../../../formal/Review.lean: OK
+../../formal/Index.lean: OK
+../../../accelerated/formal/Bitmap.lean: OK
+../../formal/Hybrid.lean: OK
+Lean Ranges: 20 theorems
+{"batches":523,"positions":28162,"accepted":15105,"spans":5468,"input_sha256":"23437448dc7226da754cf6d4980736ca01808097690790cf949ada7e75fa0cb3","offsets_sha256":"9a2fade380b0ed38e11fc1d3a24293bbe541b43eca743473cb4b4a942edd8946","mismatches":0}
+Generated scanner, compact endpoints and Lean traces match
+../tokens.h: OK
+Lean Tokens: 9 theorems
+No output after allocation failure
+Lean Ordered: 8 theorems
+Checked prior C++ receipts, 96 archived timings and missing-compiler guard.

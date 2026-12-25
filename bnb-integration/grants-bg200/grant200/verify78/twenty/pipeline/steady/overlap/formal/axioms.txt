@@ -1,0 +1,8 @@
+'Ordered.replayFirst' depends on axioms: [propext]
+'Ordered.rejection' does not depend on any axioms
+'Ordered.stepExact' depends on axioms: [propext, Quot.sound]
+'Ordered.oneBlock' depends on axioms: [propext, Quot.sound]
+'Ordered.orderedBlocks' depends on axioms: [propext, Quot.sound]
+'Ordered.released' depends on axioms: [propext, Quot.sound]
+'Ordered.emitsOnce' depends on axioms: [propext]
+'Ordered.replyCount' depends on axioms: [propext, Quot.sound]

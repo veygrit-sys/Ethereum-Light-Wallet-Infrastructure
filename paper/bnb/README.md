@@ -2,13 +2,21 @@
 
 [日本語論文](BNB_Payment_Evidence_JA.pdf) · [English paper](BNB_Payment_Evidence_EN.pdf) · [全計測値](trials.csv) · [集計表](summary.csv) · [追加実験と継続目標](../../bnb-integration/grants-bg200/grant200/verify78/allfit/)
 
-2026-12-25 · Research supplement 04 · Private research draft. This is a separate application study. It does not change the Ethereum light-wallet paper, its 11-page evidence map, or any claims about wallet communication. Both papers cover local measurements. No claims about actual service throughput, network finality or external audit.
+2026-12-25 · Research supplement 05 · Private research draft. This is a separate application study. It does not change the Ethereum light-wallet paper, its 11-page evidence map, or any claims about wallet communication. Both papers cover local measurements. No claims about actual service throughput, network finality or external audit.
+
+## 第5版の追加検証 / Full output and ordered read-ahead
+
+[実装と測定手順](../../bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/steady/) · [最終試験](../../bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/steady/confirm/panel.csv) · [全方式の判定](../../bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/steady/audit.csv)
+
+日英各20ページ。16〜18ページにメモリ削減、IDの書式、検証範囲を、19〜20ページに全14条件の最終試験と先読み版の再現性を追加した。全14条件の最終試験Eで、同一のaheadが両回で中央値20倍以上となったのは14条件、安定20倍は2条件、ピークRSS90%以上削減は14条件、両基準の合格は2条件。RSS削減率は91.17〜93.47%。
+
+The five studies retained 4,416 complete outputs. In the final 14-workload panel, 2 met the paired speed gate and 14 met the peak RSS gate in both rounds. The 65 Lean results cover separate models with explicit assumptions. They do not certify the full concurrent executable. Rust was unavailable and has no timing result.
 
 ## 第4版の検証 / Parallel output and mixed identifiers
 
 [追加実装と実測条件](../../bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/) · [判定表](../../bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/audit.csv) · [39定理](../../bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/formal/)
 
-日英各15ページ。13〜15ページにファイル出力の並行化、バッファーの受け渡し、任意IDと数値IDを併用する場合の検証を追加した。主試験の10条件で最大RSSは半減、安定20倍は4条件。追試の大整数・変動額・拒否混在は引き続き未達。Rustは未測定。旧版の結果はそのまま残した。
+第4版は日英各15ページ。13〜15ページにファイル出力の並行化、バッファーの受け渡し、任意IDと数値IDを併用する場合の検証を追加した。主試験の10条件で最大RSSは半減、安定20倍は4条件。追試の大整数・変動額・拒否混在は引き続き未達。Rustは未測定。旧版の結果はそのまま残した。
 
 The fourth supplement adds 1,872 file observations, including a separately labelled UTF-8 pilot and two balanced follow-ups. The offline audit recomputes the new tables and checks the 39 theorem dependency records. Timing is specific to the adapter and the host. The C++ numeric-only results do not establish a Rust speed ratio.
 

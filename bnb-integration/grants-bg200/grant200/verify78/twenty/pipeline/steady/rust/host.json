@@ -1,0 +1,12 @@
+{
+  "arch": "x86_64",
+  "os": "Linux",
+  "python": "3.12.16",
+  "rust_ready": false,
+  "rust_measured": false,
+  "input_manifest_sha256": "6ae49cf9efad965382d28541b9f167d9e178ca2ed948908ce1045c37b91bc672",
+  "cpp": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpp_target": "x86_64-linux-gnu",
+  "cpp_sha256": "6b3696e4dcb85e1c949c732a02befa50e3983ecf94ce7e8e58d9d503b954b79d",
+  "reason": "no local non-proxy rustc found"
+}

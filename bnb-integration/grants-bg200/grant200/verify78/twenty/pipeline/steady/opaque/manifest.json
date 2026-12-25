@@ -1,0 +1,28 @@
+{
+  "opaque-fixed": {
+    "n": 100000,
+    "counts": {
+      "accept": 71000,
+      "replay": 8875,
+      "policy": 10000,
+      "budget": 10125
+    },
+    "bytesIn": 22379419,
+    "bytesOut": 27231485,
+    "inputSHA": "a2fc3167f46bf497df47f059cf0c162eb238e9f47fef3685f5258aaf0c09ab57",
+    "responseSHA": "701fa0e71d295de39f00617b1b85d7124b5934c6b07fb8d9d260bcda9a3db560"
+  },
+  "opaque-varied": {
+    "n": 100000,
+    "counts": {
+      "accept": 71005,
+      "replay": 8876,
+      "policy": 10000,
+      "budget": 10119
+    },
+    "bytesIn": 22548493,
+    "bytesOut": 27461642,
+    "inputSHA": "434795389c3e6fbb5d396a0b019d9deddf3a62dc844eb9cf6091303fcfdc13b2",
+    "responseSHA": "c5fc6b38e50eab56e8c75f00a0010c8206b277a43a7e147969b36fc02d053dd6"
+  }
+}
