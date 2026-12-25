@@ -1,0 +1,1 @@
+{"parallel_requests": 20, "accepted": 1, "held": 19, "observations": ["duplicate ID", "conflicting digest", "carryover hold", "separate chain", "rollback injected exception", "reopen stable"], "scope": "threaded SQLite WAL fixture, no physical power failure, external processes, trusted authorization, release or settlement"}
