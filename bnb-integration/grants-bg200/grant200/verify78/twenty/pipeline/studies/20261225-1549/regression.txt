@@ -1,0 +1,20 @@
+{"seed":1982734,"packets":421,"rows":37440,"fast":411,"fallback":10,"files":73,"rejected":4,"fixtureRows":1000000,"mismatches":0}
+Lean ExactIndex: 22 theorems
+Lean DecimalLane: 7 theorems
+Lean Hybrid: 10 theorems
+{"queries":1494,"keys_inserted":259,"native_routes":2,"lean_routes":2,"mismatches":0,"input_sha256":"7d40d5496067d1500a26f91dba1b71260d5ca0bd0eff6c0bb43de4885e0b90a6","response_sha256":"78bcef23527f982fbe580de8f06ff0d4818350670b112bf4e11a7f8a0585fce7"}
+{"canonical":70157,"invalid_length":98,"fallback":110,"regular_probes":400038,"constant_hash_probes":12330,"constant_tag_probes":32802}
+Verified 4 reference outputs, 24 timings per condition per compiler. Rust measured: False
+110000 full decimal strings, 10100 reciprocal checks
+8 injected sink failures, output order verified
+8 injected sink failures, output order verified
+8 injected sink failures, output order verified
+{"batches":24,"rows":200511,"lateRejections":12,"alternateSpelling":true,"mismatches":0}
+{"batches":494,"positions":3489,"acceptReplayScopePolicyBudget":[1346,539,178,430,996],"cpp":494,"mismatches":0}
+{"batches":494,"positions":3489,"acceptReplayScopePolicyBudget":[1346,539,178,430,996],"cpp":494,"mismatches":0}
+{"batches":494,"positions":3489,"acceptReplayScopePolicyBudget":[1346,539,178,430,996],"cpp":494,"mismatches":0}
+58 full output checks
+{"rust_measured": false, "status": "real local rustc required"}
+{"count":60,"scope":"synthetic pinned BG150 receipt adapter; cross-domain relationship unverified"}
+{"counts":{"A":400,"B":400,"C":400,"D":400},"total":1600,"node":"v24.24.0"}
+{"parallel_requests": 20, "accepted": 1, "held": 19, "observations": ["duplicate ID", "conflicting digest", "carryover hold", "separate chain", "rollback injected exception", "reopen stable"], "scope": "threaded SQLite WAL fixture, no physical power failure, external processes, trusted authorization, release or settlement"}

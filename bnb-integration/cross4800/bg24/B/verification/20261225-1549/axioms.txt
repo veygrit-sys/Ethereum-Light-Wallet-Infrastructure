@@ -1,0 +1,2 @@
+'cachedThirtyIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'coldThirtySpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+{
+  "commit": "d0d57a9b031f52aedad95e1326dd7e286366ce14",
+  "blobs": {
+    "bnb-integration/cross4800/bg24/B/README.md": "8930866e091b8933472d22ae45e6abfee7703566",
+    "bnb-integration/cross4800/bg24/B/check.py": "f01427fd48e750c3ab62f9d57f25cafe7d8a6da5",
+    "bnb-integration/cross4800/bg24/B/compare.py": "b294a685abd77a8faeef43233ed662a6c9c33f2b",
+    "bnb-integration/cross4800/bg24/B/engine.py": "f3728cbb81e53c543b1dab6d0edb755e1607bf38"
+  },
+  "tool_sha256": {
+    "lean": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+    "cadical": "48bbd538966156dedba887201e656549152a9eaf6ac5a72e00d47f26fcf3c846",
+    "z3_library": "7accc397d4ac387468b09489bdaff9d82bfac4ca6a7e339b8fbb2167edf9c1c0"
+  },
+  "sealed_gate": "missing manifest"
+}

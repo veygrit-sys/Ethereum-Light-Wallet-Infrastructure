@@ -1,0 +1,14 @@
+{"parameterCases":1000,"caseFamilies":10}
+{"checks":88,"node":"v24.24.0"}
+{"n":100000,"unique":1,"trial":0,"rawBytes":6900001,"packedBytes":200088,"gzipRaw":23462,"gzipPacked":261,"encodeMs":28.93959000000001,"decodeMs":8.982295000000022,"rss":115765248}
+{"n":100000,"unique":1,"trial":1,"rawBytes":6900001,"packedBytes":200088,"gzipRaw":23462,"gzipPacked":261,"encodeMs":32.65243799999996,"decodeMs":7.655586999999969,"rss":132673536}
+{"n":100000,"unique":1,"trial":2,"rawBytes":6900001,"packedBytes":200088,"gzipRaw":23462,"gzipPacked":261,"encodeMs":32.52122799999995,"decodeMs":2.127305999999976,"rss":133468160}
+{"n":100000,"unique":100,"trial":0,"rawBytes":6900001,"packedBytes":296919,"gzipRaw":67913,"gzipPacked":1807,"encodeMs":36.82724600000006,"decodeMs":7.532735999999886,"rss":202985472}
+{"n":100000,"unique":100,"trial":1,"rawBytes":6900001,"packedBytes":296919,"gzipRaw":67913,"gzipPacked":1807,"encodeMs":17.777424999999994,"decodeMs":5.915406000000075,"rss":209145856}
+{"n":100000,"unique":100,"trial":2,"rawBytes":6900001,"packedBytes":296919,"gzipRaw":67913,"gzipPacked":1807,"encodeMs":21.498293000000103,"decodeMs":11.95927299999994,"rss":220549120}
+{"n":100000,"unique":10000,"trial":0,"rawBytes":6900001,"packedBytes":1178919,"gzipRaw":304192,"gzipPacked":249733,"encodeMs":44.39180299999998,"decodeMs":14.993654000000106,"rss":270356480}
+{"n":100000,"unique":10000,"trial":1,"rawBytes":6900001,"packedBytes":1178919,"gzipRaw":304192,"gzipPacked":249733,"encodeMs":30.823539999999866,"decodeMs":12.216593000000103,"rss":281628672}
+{"n":100000,"unique":10000,"trial":2,"rawBytes":6900001,"packedBytes":1178919,"gzipRaw":304192,"gzipPacked":249733,"encodeMs":38.43239799999992,"decodeMs":12.978825000000143,"rss":299192320}
+{"n":100000,"unique":100000,"trial":0,"rawBytes":6900001,"packedBytes":7488909,"gzipRaw":304575,"gzipPacked":518524,"encodeMs":66.08241900000007,"decodeMs":53.34300899999994,"rss":297070592}
+{"n":100000,"unique":100000,"trial":1,"rawBytes":6900001,"packedBytes":7488909,"gzipRaw":304575,"gzipPacked":518524,"encodeMs":77.40331400000014,"decodeMs":50.4220049999999,"rss":323940352}
+{"n":100000,"unique":100000,"trial":2,"rawBytes":6900001,"packedBytes":7488909,"gzipRaw":304575,"gzipPacked":518524,"encodeMs":76.0176690000003,"decodeMs":32.662706999999955,"rss":313516032}

@@ -1,0 +1,21 @@
+{
+  "commit": "d0d57a9b031f52aedad95e1326dd7e286366ce14",
+  "SDK_commit": "9ccb752beeaabe699810aac748e028dac965d247",
+  "blobs": {
+    "bnb-integration/funding-roadmap-20261225/README.md": "211713508b0b9467f0acb3169b7c81caf956aae8",
+    "bnb-integration/funding-roadmap-20261225/readiness-gates-20261225.md": "3135a76c80552d396d109b488dce6b61f8c16103",
+    "bnb-integration/funding-roadmap-20261225/source-manifest.tsv": "e13df16c0999f0cb6de96e33e3a0f4aed8d1b15c",
+    "bnb-integration/funding-roadmap-20261225/work.tsv": "28acefb83e82c137b71b2185e647e7ec4d87a5d6",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/adapter.mjs": "e1db81a8fe7ddeb293b1e1bc9383c63a83b82ee4",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/fixtures.py": "2358fbe833e27adb1eac7bcdb01c3fc69970a163",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/manifest.json": "237f882145f14593d438c6aa01a2f38d63cb9ada",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/native/review.cpp": "65f953cdb18dc7ca8be2c1ddb495a9b3084773c0",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/pins.py": "f0b9614a443c1b9e15fa3553d76a9d38dd840749",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/extra.json": "38a04b0181ace7841331b1628d6f31ff4138b16e",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/id/index.h": "86605407a025b3acf0cfc8884651b9316f18359d",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/output.h": "4f45ee9544f99a73f2d1ca888eca1746ddf17c37",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/scan.h": "18d2e42e62a76233fcd80d8e490da614a6eae2a0",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/target/buffer.h": "e6ab2335eaac018c854a3e7cafb6cbcd4843b3a2",
+    "bnb-integration/grants-bg200/grant200/verify78/twenty/pipeline/unicode.py": "88aec5bcd57c24c572641263a0a775bbad659f08"
+  }
+}

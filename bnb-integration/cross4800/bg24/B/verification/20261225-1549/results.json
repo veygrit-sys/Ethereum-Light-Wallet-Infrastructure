@@ -1,0 +1,17 @@
+{
+  "synthetic_cases": 9360,
+  "byte_pairs": {
+    "threshold": [
+      10240,
+      7168
+    ],
+    "one_extra_attempt": [
+      10240,
+      8192
+    ],
+    "one_setup_byte": [
+      10240,
+      7169
+    ]
+  }
+}

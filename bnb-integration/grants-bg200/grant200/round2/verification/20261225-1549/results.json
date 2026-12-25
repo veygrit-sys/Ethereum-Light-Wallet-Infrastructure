@@ -1,0 +1,9 @@
+{
+  "unique_process_requests": 20,
+  "verified_decisions": 20,
+  "same_audit_distinct_amount_counterexample": [
+    "1",
+    "2"
+  ],
+  "replay_requires_original_inputs": true
+}
