@@ -1,0 +1,31 @@
+{
+  "papers": [
+    {
+      "name": "Ethereum_RPC_Integrated_JA_v3.15.pdf",
+      "version": "0",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-335702e03fc08191bf013a40c0a9c741_0354b644225481919a1f0378e918f9ea&account_id=personal"
+    },
+    {
+      "name": "Ethereum_RPC_Integrated_EN_v3.15.pdf",
+      "version": "0",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-a59281eebf688191b07f32108472af88_0354b644225481919a1f0378e918f9ea&account_id=personal"
+    }
+  ],
+  "round5_commit": "c570cd1600fef8c35986108367621a32a5b26837",
+  "source_repo": "Ethereum-State-Proof-Compression",
+  "source_head": "4f07bd3334efc3a1ee7b672ffabed093c0cf6e18",
+  "source_blobs": {
+    "benchmarks/replay/INPUTS.sha256": "da317023150d9b268a204675e843aca57f8f138d",
+    "studies/web-proof-recovery/data/states.json.gz": "f3d6fa79e72fa62d0548367354be768209010b44",
+    "studies/web-proof-validation/corpus/26074000.json.gz": "2759a22a2d8f52eee9af36f3181bb7a1b304ad81",
+    "studies/web-proof-validation/corpus/26146000.json.gz": "a21e8b0f803f66e316f72526a23c15c7ed1d8ab7",
+    "studies/web-proof-validation/corpus/26218000.json.gz": "00b4282325748eb862681edcb1e98c5184ff121d",
+    "studies/web-proof-validation/corpus/26290000.json.gz": "b6c8b260fc05df7bb9b4ea7be90789e80b5d3d30",
+    "studies/web-proof-validation/corpus/26362000.json.gz": "f5841ede68765d6a4ff994abb8a712ddbc66c23a",
+    "studies/web-proof-validation/corpus/26434000.json.gz": "fda3561bdf96876a9c59d0367607f10bb0b08ca7",
+    "studies/web-proof-validation/corpus/26506000.json.gz": "df373140e59bc4d4780041cf088aceefde8ff06e",
+    "studies/web-proof-validation/corpus/26578000.json.gz": "0edf7d28cf664557183bb7418964d91382bd9162",
+    "studies/web-proof-validation/corpus/26650000.json.gz": "833fae31a96e05f005728d3b871bf6a8027972bc"
+  },
+  "paper_status": "pending independent archived-proof replay and aligned comparison"
+}

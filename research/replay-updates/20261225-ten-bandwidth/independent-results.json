@@ -1,0 +1,20 @@
+{
+  "all": {
+    "pairs": 3828,
+    "saving_pct": 3.92,
+    "baseline_p95_ms_10Mbps": 30.218,
+    "revised_p95_ms_10Mbps": 29.823
+  },
+  "near": {
+    "pairs": 22,
+    "saving_pct": 40.38,
+    "baseline_p95_ms_10Mbps": 30.192,
+    "revised_p95_ms_10Mbps": 22.061
+  },
+  "distant": {
+    "pairs": 2719,
+    "saving_pct": 1.96,
+    "baseline_p95_ms_10Mbps": 30.218,
+    "revised_p95_ms_10Mbps": 29.823
+  }
+}
