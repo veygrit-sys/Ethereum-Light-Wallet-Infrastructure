@@ -2,6 +2,12 @@
 
 A reproducible integration research hub for proof compression, offline recovery and query privacy. The specialist repositories remain the source of truth. This is not a production wallet or a claim of submission readiness.
 
+## Try Light wallet lab 2
+
+[Download the standalone HTML](lab/index.html) · [Offline SDK and setup](lab/) · [All measured runs](lab/results.csv)
+
+Verify two archived Ethereum checkpoints, simulate transcript privacy and compare TypeScript with WebAssembly. The vector benchmark and the detailed JSON benchmark use different contracts. Open the saved file locally. No API keys or wallet connection.
+
 ## Try the offline lab
 
 [Download the HTML](reviewer/index.html) and open it locally. Run a batch without a wallet or keys. [Reproduce the tests](reviewer/) or [inspect the measured SDK comparison](reviewer/summary.txt). Browser timings use a BigInt reference. The SDK tab shows saved Node trials.

@@ -1,0 +1,5 @@
+500 batches, 98515 random rows, boundary checks and 1M mixed rows per engine passed
+240 exact JSON cases, 40 privacy budgets and 25 full transcript enumerations passed
+{ cases: 3452, canonicalSuccesses: 207, disagreements: 0 }
+ts [ 1, 0, 1 ]
+wasm [ 1, 0, 1 ]

@@ -1,0 +1,17 @@
+<section hidden><article>
+<div class="line"><h2>Reserve benchmark</h2><span class="tag">On this device</span></div>
+<p>100,000 rows · one asset · acceptance vector only. Includes decimal validation and copying to and from Wasm. No chain, recipient or replay checks in this microbenchmark.</p>
+<button id="measure">Run TypeScript vs WebAssembly</button><div id="bench" aria-live="polite"></div>
+<h2 style="margin-top:28px">Node · saved comparisons</h2><p>The reserve and detailed JSON tests have different output contracts. Medians include all recorded trials. Source BSC fixture, 100,000 numeric IDs, no rejected rows.</p>
+<label>Measurement run<select id="session"><option value="0">Vector and JSON v1 · run A</option><option value="1">Vector and JSON v1 · run B</option><option value="2">JSON v2 · run A</option><option value="3">JSON v2 · run B</option><option value="4" selected>JSON v3 + UTF-8 · run A</option><option value="5">JSON v3 + UTF-8 · run B</option></select></label><div id="contract" class="note"></div><div class="scroll"><table id="latest"><tr><th>Contract / method</th><th>Amount</th><th>Runs</th><th>Median ms</th><th>p95 ms</th><th>Peak MiB</th></tr></table></div>
+<p>In JSON mode the SDK uses the detailed adapter. The schema-specific writer falls back to the previous reviewer for unsupported batches. Peak memory is process RSS. Output hashes match within each group.</p><button id="newRaw">Save trials</button></article></section>
+<section hidden><article><div class="line"><h2>Recover Ethereum state</h2><span class="tag">Two pinned blocks</span></div>
+<p>Recover 64 account proofs and seven storage paths per block from an archived node dictionary. Check header hashes, trie links and recorded Helios values. No RPC requests.</p>
+<button id="verify">Restore and verify proofs</button><div id="restored" role="status"></div>
+<p>The second checkpoint is 72 blocks later. Shared nodes are reused from the first checkpoint. Missing-node bytes exclude headers, path indices and transport costs. This is an offline replay with trusted block hashes, not consensus verification or a measured network transfer.</p>
+</article></section>
+<section hidden><article><h2>Request-rate privacy</h2><p>Test two independent Bernoulli demand laws. Each demand forces a send. Empty slots send dummy traffic with a fixed probability.</p>
+<div class="line"><label>Lower demand (%)<input id="lo" type="number" value="20" min="1" max="98"></label><label>Higher demand (%)<input id="hi" type="number" value="45" min="2" max="99"></label><label>Observation slots<input id="slots" type="number" value="10" min="1" max="256"></label><label>TV budget<input id="budget" type="number" step="0.01" min="0" max="1" value="0.1"></label></div>
+<div id="privateResult" aria-live="polite"></div>
+<p>The count of skips is sufficient for this pair. Bisection chooses the lowest cover rate within the constant independent rule family, to numerical precision. More cover is a common random thinning of skips. Equal-prior optimal identification uses the whole binary transcript. No timing, payload or individual-request guarantee.</p>
+</article></section>

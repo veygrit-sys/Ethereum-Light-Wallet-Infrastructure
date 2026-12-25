@@ -1,0 +1,29 @@
+{
+  "name": "@veygrit/offline-budget-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./sdk.d.ts",
+      "import": "./sdk.js"
+    }
+  },
+  "files": [
+    "sdk.js",
+    "sdk.d.ts",
+    "sdk.ts",
+    "kernel.c",
+    "USAGE.md",
+    "tests.mjs",
+    "example.mjs",
+    "example.mts"
+  ],
+  "scripts": {
+    "test": "node tests.mjs",
+    "example": "node example.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
