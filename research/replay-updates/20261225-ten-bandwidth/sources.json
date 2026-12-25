@@ -1,0 +1,51 @@
+{
+  "specialist": {
+    "commit": "5ac5699cd41a619841ff66fde458507e2d5b6db2",
+    "blobs": {
+      "research/ten/verification/20261225-1549-bandwidth/README.md": "cd10226f6dfac777372e8dbbf59f6457cbf54151",
+      "research/ten/verification/20261225-1549-bandwidth/check.py": "9c7921a828e20261c38e71ab9354a0c7f43f276b",
+      "research/ten/verification/20261225-1549-bandwidth/Bounds.lean": "8acae32afa09670b36f42bfde44c652633be9bfb",
+      "research/ten/verification/20261225-1549-bandwidth/axioms.txt": "39e3ccb2985fda02a5a4dc0735d753bbe4bd6fd3",
+      "research/ten/verification/20261225-1549-bandwidth/prior-axioms.txt": "f5b276dad08130d0e4ad737c89a91a0adc28d6ae",
+      "research/ten/verification/20261225-1549-bandwidth/results.json": "b5e394167c647119f470007113e858d65bb72f1c",
+      "research/ten/verification/20261225-1549-bandwidth/inputs.json": "ba710d8ca5e0a11c4cd01776f4f5f2a7cad7e2cf",
+      "research/ten/verification/20261225-1549-bandwidth/retention.py": "c906e4942e8fdb976b87bf97ae66a396a91d2492",
+      "research/ten/verification/20261225-1549-bandwidth/retention.json": "20ba4639813a77e2df75c0494fdee6a67aaf9c0b"
+    }
+  },
+  "baseline": {
+    "commit": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+    "manifest": "67e467fbed242bcd9cc0c511aa5e3f230b3537d9"
+  },
+  "verified_input_blobs": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "latest": "4f07bd3334efc3a1ee7b672ffabed093c0cf6e18",
+      "current": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "latest": "72f6439b90c91cfc8b5f9b9ee653516d324e6f6b",
+      "current": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "latest": "4f07bd3334efc3a1ee7b672ffabed093c0cf6e18",
+      "current": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+    }
+  ],
+  "round5": "c570cd1600fef8c35986108367621a32a5b26837",
+  "round5_state": "receipt only; separate replay and revision audit pending"
+}
