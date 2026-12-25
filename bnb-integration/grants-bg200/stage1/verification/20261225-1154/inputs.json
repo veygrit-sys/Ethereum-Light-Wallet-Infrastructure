@@ -1,0 +1,120 @@
+{
+  "inputs": [
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/sdk.ts",
+      "blob": "9a708679a5747f357391fab1d966ae1fcecf6fc0"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/test.mjs",
+      "blob": "eb361782e3e8cae6bd85b9552f2ea9134ad28c59"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/questions.tsv",
+      "blob": "5102d269e06a4e94b539b83fb3a96d36495c098c"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/kb.tsv",
+      "blob": "72076380ea82a69f0398d1b8f7c62e28c49dfe83"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/stage1/reconcile.mjs",
+      "blob": "1e5a3ae5d9c996c0b04533df19706e6da0faeb42"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/stage1/check.mjs",
+      "blob": "16b5d93960d5cc83a331a7f9945d0db50cfd141e"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/stage1/ui.mjs",
+      "blob": "c802d06e243b6d2c2c12095b2c14d12df8f8504e"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/funding-roadmap-20261225/work.tsv",
+      "blob": "28acefb83e82c137b71b2185e647e7ec4d87a5d6"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/funding-roadmap-20261225/readiness-gates-20261225.md",
+      "blob": "3135a76c80552d396d109b488dce6b61f8c16103"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/funding-roadmap-20261225/verification/20261225-1054/gates.tsv",
+      "blob": "003a91efab9ea80d30be418a5bb2441f2b67ec59"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "5edc176298a8c1a03aeb737431b300f3921d1a63",
+      "path": "research/verification-env/run.py",
+      "blob": "6980cbababdf15857ba112e3bf56fc75ec350ef8"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "5edc176298a8c1a03aeb737431b300f3921d1a63",
+      "path": "research/verification-env/environment.py",
+      "blob": "3fcbb390e025b709e8cce9d109c6ea803dfafcb2"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "5edc176298a8c1a03aeb737431b300f3921d1a63",
+      "path": "research/verification-env/toolchain-lock.json",
+      "blob": "db90e560f9e72f8cb5cc465ba6afee72bbaef3a2"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/stage1/BNB_Review.html",
+      "blob": "a34ffafe0f771768ae32657a6150d8b0de1dad8c"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/stage1/Stage1.md",
+      "blob": "d1bcacf299916d8b05c4b3257e9702a5268858fb"
+    },
+    {
+      "repo": "Ethereum-Light-Wallet-Infrastructure",
+      "ref": "14b82fb4083a23f74574d698f625dff971dbc75f",
+      "path": "bnb-integration/grants-bg200/stage1/Proposal.md",
+      "blob": "f373d3cc74bf87b28ea8c54b1882b3fc60f6d520"
+    },
+    {
+      "repo": "Mathematical-Knowledge-Base",
+      "ref": "29c6e1530ce4f7bcf20ac81dec54dcc9d1ad103e",
+      "path": "integrated/scan.py",
+      "blob": "89cb8bfb0b8b6ac665370896a249b6ace0214069"
+    },
+    {
+      "repo": "Mathematical-Knowledge-Base",
+      "ref": "29c6e1530ce4f7bcf20ac81dec54dcc9d1ad103e",
+      "path": "integrated/catalog.tsv",
+      "blob": "6f5e0f6695958b5512d6d056e8d28d8c8ac3cbe9"
+    },
+    {
+      "repo": "Mathematical-Knowledge-Base",
+      "ref": "29c6e1530ce4f7bcf20ac81dec54dcc9d1ad103e",
+      "path": "integrated/check.py",
+      "blob": "b7b2279ef8deb78bb2126bbacbe99bf51d7f04c4"
+    }
+  ],
+  "gate": "blocked_missing_environment_json",
+  "node": "v24.24.0"
+}
