@@ -1,0 +1,46 @@
+{
+  "parent": "36f4a96c65ba5696435e701b45dc31eff765e3ec",
+  "input_git_blob_sha1": {
+    "bnb-integration/whitechain-cronos/preflight.mjs": "a9cd3c98a3630f44291f0641c395dfdbce6162cc",
+    "bnb-integration/whitechain-cronos/phase2/x402.mjs": "a579b45f2bba7a9997fe6324ca40871754a28751",
+    "bnb-integration/whitechain-cronos/phase3/eip3009.py": "e77516669f326237f67de9481533b9e5f1a71f0a",
+    "bnb-integration/whitechain-cronos/phase3/batch-ledger.mjs": "5b206d8b471db39cde71b6a8d108d59fb06e9ec9",
+    "bnb-integration/whitechain-cronos/env-million/kernel.cpp": "4cb2122917f3c1f8caa0f6877966fc842731c784",
+    "lab/sdk.js": "1e3743ac7f04c6cdb3bd52ac6465ff8d832bf211"
+  },
+  "source_and_result_sha256": {
+    "README.md": "9ed28aaaef9b0e81f421b693b26acbed4fb99b6a72fc6cf5c32473cd1f847f46",
+    "bench-results.jsonl": "f4547baee3181b49fd34155a3f3160e41760ec7cc000b35f3b7066adc50f33fd",
+    "bench-worker.mjs": "071cd6862a99aa6049df10b26c587ba2106e028dfc2c630ab63f5d853cfcdaca",
+    "bench.py": "e275a982e5817617a33fd2bc810569eb68daa9db8469a56912bff0f6b2014334",
+    "environment.json": "4cb42e97851e95e7e057eb26de9001e2f2dc6401e08c6644fea0fb6f5734d347",
+    "ledger-fast.mjs": "a6dbf7a26b4e046861744df9b293284cfbbbf66443c0b5dc88409da342997fa9",
+    "ledger-worker.mjs": "3877b6497bce30b7f09e51097642cd51004edacef5135c8febab16d0f55e1601",
+    "native_signature.py": "a3dc225c0a765e9da619c9ac0d70960dc7b84f08cd116c1f75bbe56bf4d859d7",
+    "preflight-native.mjs": "314935f65317d73c8a24fe0f810dc82737cae28d8afe6d3af0dab7780e34bdb6",
+    "regression-tests.txt": "3c1610b3505ceff09f8d6b841e24036c7ac129d9e6553c6999b5543259b60cd2",
+    "run.sh": "649cd86ddb5c94d6583685b6e66716baa546ac6ba5d1e4af13e1a8f60691f46f",
+    "sdk.mjs": "a927d5586a19bd4e75060f50f1cfdcbfa454b59b7506fba86190077b3c7d68ee",
+    "signed-fixture.py": "81071314c75596d059f0fa38aec816a779ef4e7e3b49bca1ba5ed56819574eb3",
+    "test.mjs": "b87338db1b7dabc8cb2723b31904abe249e015c1239439098956317e4d0f48c4",
+    "tests.txt": "df75cfd4e2d0f526a8ac17efb0c325be412b9bd8b67fc37659c9cbbe5110861e",
+    "verify-batch.mjs": "6d784039d51bffefc820da1d4f5873e559a9fca9d3f1a1a27a33c329bc70893b"
+  },
+  "fixture_sha256": {
+    "ordinary-ledger.json": "b19ffdd6420a799958bf5ca97e57d6d89a1650a9e54437b9282f69da5f4857c2",
+    "ordinary-preflight.json": "57d94d8ef4e13c218f1c55d6cc33394ffc082511411e9c9fcbb73d6a1ec1c142",
+    "ordinary.json": "a89c19c7dec0afdbe2d4e2204a034e3f586408ed9420d0cfd0943fef7aa9e3f2",
+    "wide-ledger.json": "4fc823077d00d6672f4565aa45436e9d7d909ed65e511c5f483cee8b859ae14c",
+    "wide-preflight.json": "8812322b59e07f3b81bb7f1b67d103f4ba306852ed38625d2eaebd62a0173919",
+    "wide.json": "1e8b5b0e99e4c79daaa9f24631afe717acd084a01bf670085c39344af19a2cdc"
+  },
+  "tests": {
+    "passed": 79,
+    "failed": 0
+  },
+  "benchmark_scenarios": 8,
+  "trials_per_mode": 5,
+  "scope": "synthetic signed authorizations and budget rows; no on-chain state or SDK official baseline; RSS upper bound with preflight child excluded",
+  "formal_proof": "not executed",
+  "cost": "local only"
+}

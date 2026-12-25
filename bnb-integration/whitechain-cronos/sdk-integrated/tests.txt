@@ -1,0 +1,14 @@
+✔ ordinary signed SDK output matches, durable replay and tampered signature rejects (1243.339211ms)
+✔ ordinary JSON fixed-width adapter and preflight differential mixed errors (24.818686ms)
+✔ wide signed SDK output matches, durable replay and tampered signature rejects (1241.937261ms)
+✔ wide JSON fixed-width adapter and preflight differential mixed errors (13.162931ms)
+✔ prefetch nonce conflicts rollback and old schema interoperates (96.219773ms)
+✔ independent concurrent SQLite connections never exceed budget, ordinary and uint256 (392.6826ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3213.807228

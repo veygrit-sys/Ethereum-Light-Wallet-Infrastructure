@@ -49,3 +49,7 @@ Cronosでは、既存TS/WASM予算カーネルを使いつつ別チェーン・�
 ## Dedicated offline execution environment (2026-12-26 JST)
 
 [Million-row reproducible validation environment and scoped performance results](env-million/README.md). Missing toolchains and official SDK are reported, not substituted.
+
+## Local SDK end-to-end experiment (2026-12-26 JST)
+
+[JSON preflight, native x402 signature verification and durable concurrent reservation](sdk-integrated/README.md). Scoped offline benchmarks only; no official SDK or mainnet settlement, 20x/90% targets not met.

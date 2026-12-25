@@ -1,0 +1,76 @@
+{
+  "tools": {
+    "g++": {
+      "path": "/usr/bin/g++",
+      "version": {
+        "returncode": 0,
+        "stdout": "g++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "stderr": ""
+      }
+    },
+    "rustc": {
+      "path": null,
+      "version": null
+    },
+    "cargo": {
+      "path": null,
+      "version": null
+    },
+    "lean": {
+      "path": null,
+      "version": null
+    },
+    "lake": {
+      "path": null,
+      "version": null
+    },
+    "node": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "version": {
+        "returncode": 0,
+        "stdout": "v24.24.0",
+        "stderr": ""
+      }
+    },
+    "npm": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm",
+      "version": {
+        "returncode": 0,
+        "stdout": "11.21.3",
+        "stderr": ""
+      }
+    },
+    "python3": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "version": {
+        "returncode": 0,
+        "stdout": "Python 3.12.16",
+        "stderr": ""
+      }
+    }
+  },
+  "wasm_runtime": {
+    "returncode": 0,
+    "stdout": "function",
+    "stderr": ""
+  },
+  "sealed_lean_env": {
+    "path": "[local workspace]",
+    "present": false
+  },
+  "official_sdk": {
+    "name": "@crypto.com/facilitator-client",
+    "version": "1.0.4",
+    "install": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm error code ENOTCACHED\nnpm error request to https://registry.npmjs.org/@crypto.com%2ffacilitator-client failed: cache mode is 'only-if-cached' but no cached response is available.\nnpm error A complete log of this run can be found in: [local npm log]"
+    },
+    "import": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "node:internal/modules/package_json_reader:331\n  throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);\n        ^\n\nError [ERR_MODULE_NOT_FOUND]: Cannot find package '@crypto.com/facilitator-client' imported from [local workspace]\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:331:9)\n    at packageResolve (node:internal/modules/esm/resolve:784:25)\n    at moduleResolve (node:internal/modules/esm/resolve:873:18)\n    at defaultResolve (node:internal/modules/esm/resolve:1006:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:705:20)\n    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)\n    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)\n    at #resolve (node:internal/modules/esm/loader:687:17)\n    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)\n    at node:internal/modules/esm/loader:636:32 {\n  code: 'ERR_MODULE_NOT_FOUND'\n}\n\nNode.js v24.24.0"
+    }
+  },
+  "network": "offline only"
+}
