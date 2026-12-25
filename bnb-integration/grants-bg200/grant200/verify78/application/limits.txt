@@ -1,0 +1,2 @@
+{'EN': [9, 731, 34, 145, 6, 1063, 1355, 834, 790, 1119, 618, 143, 168, 103, 81, 37, 35, 101, 122], 'JA': [9, 244, 47, 61, 6, 346, 532, 256, 219, 355, 168, 27, 45, 22, 26, 12, 9, 30, 64]}
+Source field list provided by applicant. No online validation or submission. Outstanding confirmations in 04 and 11–19.

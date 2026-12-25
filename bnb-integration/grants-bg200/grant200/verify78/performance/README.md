@@ -1,0 +1,19 @@
+# Offline reserve comparison
+
+Run `sh check.sh` in this directory with Node 24.24 on Linux. The command runs differential.mjs and paired.mjs, regenerating differential.json and timings.json. BNB_BUDGET_SOURCE defaults to ../../upstream-budget and must contain budget.ts and errors.ts from bnb-chain/bnbagent-sdk commit 9ccb752beeaabe699810aac748e028dac965d247 under typescript/src/x402. Every benchmark child checks the four pinned Git blob IDs in sample.mjs before import. No downloads, signing or remote transactions.
+
+## What changed
+
+The candidate optimized.mjs compiles a stable policy once per batch. Direct comparisons with its validated fields replace scope-key concatenation. A Set caches allowed recipients, a single-entry cache reuses the last amount conversion and BigInt carries the remaining budget. Accepted IDs still take precedence over request validation, as in simulateQueueIndexed. Invalid or expired policy inputs defer to that original implementation. The candidate assumes plain JSON records and a fixed time, no getters, no external mutation and no interleaving. It is a separate experimental path. It does not replace a deployed backend.
+
+Differential tests require complete equality with the legacy indexed queue, including every reason, reserved row and remaining amount. They cover invalid fields, mixed batches, uint256 edges, expiry and replay. A secondary full-scan comparison checks reservations, accept/hold and remaining amounts on valid policies. The full scan tests scope and policy before replay. In this sample 6,103 malformed repeated requests received a different hold reason under that alternate ordering. No different spending decision was observed. No universal runtime equivalence claim follows from the fixtures.
+
+## Measurement
+
+For each size, twelve serial triplets repeat all six permutations twice. Every observation uses a fresh child loading all three implementations, with three untimed 1,000-request warmups of the measured method. All process the same one-unit requests with unique IDs, one fixed token on chain 56 and a cap at half the batch size. As in round1/sdk-compare.mjs, viem.getAddress is a fixture-specific shim accepting only this numeric address. Wall time includes budget construction, processing and projection to one byte per decision. Input creation, imports and result serialization are excluded. Peak RSS includes process overhead, imports, warmups and input. Each verdict is checked against both counterparts and the independent accepted-prefix formula. Repeated identical workloads measure timing variability, not additional independent input coverage.
+
+Median uses the middle pair average. Nearest-rank p95 is the maximum of twelve runs. Ratios above one indicate a slower local median. Timing is for this reserve scenario only. The SDK throws on exhaustion while the local queues retain decision objects and perform additional policy and replay checks. No claim of production throughput or whole SDK equivalence. In the recorded run the optimized small-batch p95 exceeded the SDK p95 despite a lower median. historical.json preserves the earlier two-method comparison with ten alternating pairs per size and two imports. Use only within-run comparisons.
+
+## All-approved control
+
+node paired.mjs varied uses units 1 + (43i mod 97) and sets single = 97, limit = 97 times the number of requests. All requests fit. The 12 triplets for each size use the same permutations as the fixed run. This changes both the amount distribution and the rejection rate. It cannot identify the effect of either variable in isolation. The upstream reserve returns normally in this workload and has the best median. The local method records a decision, updates an ID set and retains references to accepted requests. Compare varied.json as well as timings.json. Do not pool the two runs.

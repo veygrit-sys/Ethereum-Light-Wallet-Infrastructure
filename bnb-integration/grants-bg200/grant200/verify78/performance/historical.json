@@ -1,0 +1,413 @@
+{
+  "env": {
+    "node": "v24.24.0",
+    "arch": "x64",
+    "platform": "linux",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "reps": 10
+  },
+  "summary": [
+    {
+      "n": 1000,
+      "comparisons": 10000,
+      "differences": 0,
+      "referenceErrors": 0,
+      "verdictSha256": "5819e39211bce17d29429c28a8abdee763619d221268aee840c6bcb6f360b8d7",
+      "stats": {
+        "upstream": {
+          "medianMs": 1.4508914999999902,
+          "p95Ms": 3.8831500000000005,
+          "maxRSSKiB": 59040
+        },
+        "local": {
+          "medianMs": 3.33509149999999,
+          "p95Ms": 11.235955000000018,
+          "maxRSSKiB": 65184
+        }
+      },
+      "medianLocalOverUpstream": 2.298649830121696
+    },
+    {
+      "n": 100000,
+      "comparisons": 1000000,
+      "differences": 0,
+      "referenceErrors": 0,
+      "verdictSha256": "bc03aef62ddb16d6767818a0e04efd7ad00b22c51b3197068f9479658c84038e",
+      "stats": {
+        "upstream": {
+          "medianMs": 138.0677895,
+          "p95Ms": 212.46416,
+          "maxRSSKiB": 110472
+        },
+        "local": {
+          "medianMs": 225.72295450000001,
+          "p95Ms": 410.6806479999999,
+          "maxRSSKiB": 155288
+        }
+      },
+      "medianLocalOverUpstream": 1.6348704887463996
+    }
+  ],
+  "rows": [
+    {
+      "rep": 0,
+      "order": 0,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 1.624719999999968,
+      "peakKiB": 58872,
+      "mismatches": 0
+    },
+    {
+      "rep": 0,
+      "order": 1,
+      "method": "local",
+      "n": 1000,
+      "ms": 10.122293000000013,
+      "peakKiB": 64916,
+      "mismatches": 0
+    },
+    {
+      "rep": 1,
+      "order": 0,
+      "method": "local",
+      "n": 1000,
+      "ms": 3.8213580000000036,
+      "peakKiB": 64668,
+      "mismatches": 0
+    },
+    {
+      "rep": 1,
+      "order": 1,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 1.6866310000000055,
+      "peakKiB": 58756,
+      "mismatches": 0
+    },
+    {
+      "rep": 2,
+      "order": 0,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 1.404061999999982,
+      "peakKiB": 58644,
+      "mismatches": 0
+    },
+    {
+      "rep": 2,
+      "order": 1,
+      "method": "local",
+      "n": 1000,
+      "ms": 2.763137999999998,
+      "peakKiB": 64724,
+      "mismatches": 0
+    },
+    {
+      "rep": 3,
+      "order": 0,
+      "method": "local",
+      "n": 1000,
+      "ms": 2.8488249999999766,
+      "peakKiB": 64680,
+      "mismatches": 0
+    },
+    {
+      "rep": 3,
+      "order": 1,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 3.8831500000000005,
+      "peakKiB": 58668,
+      "mismatches": 0
+    },
+    {
+      "rep": 4,
+      "order": 0,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 1.3684590000000014,
+      "peakKiB": 58924,
+      "mismatches": 0
+    },
+    {
+      "rep": 4,
+      "order": 1,
+      "method": "local",
+      "n": 1000,
+      "ms": 2.6898099999999943,
+      "peakKiB": 65160,
+      "mismatches": 0
+    },
+    {
+      "rep": 5,
+      "order": 0,
+      "method": "local",
+      "n": 1000,
+      "ms": 2.1525520000000142,
+      "peakKiB": 64872,
+      "mismatches": 0
+    },
+    {
+      "rep": 5,
+      "order": 1,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 1.6540329999999983,
+      "peakKiB": 59040,
+      "mismatches": 0
+    },
+    {
+      "rep": 6,
+      "order": 0,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 1.3396769999999947,
+      "peakKiB": 58912,
+      "mismatches": 0
+    },
+    {
+      "rep": 6,
+      "order": 1,
+      "method": "local",
+      "n": 1000,
+      "ms": 6.130533000000014,
+      "peakKiB": 65184,
+      "mismatches": 0
+    },
+    {
+      "rep": 7,
+      "order": 0,
+      "method": "local",
+      "n": 1000,
+      "ms": 2.798410000000004,
+      "peakKiB": 64936,
+      "mismatches": 0
+    },
+    {
+      "rep": 7,
+      "order": 1,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 1.4977209999999985,
+      "peakKiB": 58764,
+      "mismatches": 0
+    },
+    {
+      "rep": 8,
+      "order": 0,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 1.3979929999999854,
+      "peakKiB": 58692,
+      "mismatches": 0
+    },
+    {
+      "rep": 8,
+      "order": 1,
+      "method": "local",
+      "n": 1000,
+      "ms": 7.020933000000014,
+      "peakKiB": 65008,
+      "mismatches": 0
+    },
+    {
+      "rep": 9,
+      "order": 0,
+      "method": "local",
+      "n": 1000,
+      "ms": 11.235955000000018,
+      "peakKiB": 64752,
+      "mismatches": 0
+    },
+    {
+      "rep": 9,
+      "order": 1,
+      "method": "upstream",
+      "n": 1000,
+      "ms": 1.3802070000000128,
+      "peakKiB": 58756,
+      "mismatches": 0
+    },
+    {
+      "rep": 0,
+      "order": 0,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 212.46416,
+      "peakKiB": 110152,
+      "mismatches": 0
+    },
+    {
+      "rep": 0,
+      "order": 1,
+      "method": "local",
+      "n": 100000,
+      "ms": 410.6806479999999,
+      "peakKiB": 155120,
+      "mismatches": 0
+    },
+    {
+      "rep": 1,
+      "order": 0,
+      "method": "local",
+      "n": 100000,
+      "ms": 182.96655,
+      "peakKiB": 126704,
+      "mismatches": 0
+    },
+    {
+      "rep": 1,
+      "order": 1,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 135.89315799999997,
+      "peakKiB": 109848,
+      "mismatches": 0
+    },
+    {
+      "rep": 2,
+      "order": 0,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 132.884957,
+      "peakKiB": 110472,
+      "mismatches": 0
+    },
+    {
+      "rep": 2,
+      "order": 1,
+      "method": "local",
+      "n": 100000,
+      "ms": 241.208105,
+      "peakKiB": 124812,
+      "mismatches": 0
+    },
+    {
+      "rep": 3,
+      "order": 0,
+      "method": "local",
+      "n": 100000,
+      "ms": 399.952431,
+      "peakKiB": 141812,
+      "mismatches": 0
+    },
+    {
+      "rep": 3,
+      "order": 1,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 137.416008,
+      "peakKiB": 109944,
+      "mismatches": 0
+    },
+    {
+      "rep": 4,
+      "order": 0,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 136.030864,
+      "peakKiB": 110092,
+      "mismatches": 0
+    },
+    {
+      "rep": 4,
+      "order": 1,
+      "method": "local",
+      "n": 100000,
+      "ms": 284.11949100000004,
+      "peakKiB": 138980,
+      "mismatches": 0
+    },
+    {
+      "rep": 5,
+      "order": 0,
+      "method": "local",
+      "n": 100000,
+      "ms": 198.740326,
+      "peakKiB": 139252,
+      "mismatches": 0
+    },
+    {
+      "rep": 5,
+      "order": 1,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 136.518041,
+      "peakKiB": 110300,
+      "mismatches": 0
+    },
+    {
+      "rep": 6,
+      "order": 0,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 211.897642,
+      "peakKiB": 109816,
+      "mismatches": 0
+    },
+    {
+      "rep": 6,
+      "order": 1,
+      "method": "local",
+      "n": 100000,
+      "ms": 194.56742699999998,
+      "peakKiB": 125804,
+      "mismatches": 0
+    },
+    {
+      "rep": 7,
+      "order": 0,
+      "method": "local",
+      "n": 100000,
+      "ms": 187.14814100000004,
+      "peakKiB": 138920,
+      "mismatches": 0
+    },
+    {
+      "rep": 7,
+      "order": 1,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 147.16351100000003,
+      "peakKiB": 109960,
+      "mismatches": 0
+    },
+    {
+      "rep": 8,
+      "order": 0,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 143.10262799999998,
+      "peakKiB": 109888,
+      "mismatches": 0
+    },
+    {
+      "rep": 8,
+      "order": 1,
+      "method": "local",
+      "n": 100000,
+      "ms": 210.237804,
+      "peakKiB": 125460,
+      "mismatches": 0
+    },
+    {
+      "rep": 9,
+      "order": 0,
+      "method": "local",
+      "n": 100000,
+      "ms": 286.00098199999996,
+      "peakKiB": 155288,
+      "mismatches": 0
+    },
+    {
+      "rep": 9,
+      "order": 1,
+      "method": "upstream",
+      "n": 100000,
+      "ms": 138.71957099999997,
+      "peakKiB": 109608,
+      "mismatches": 0
+    }
+  ]
+}

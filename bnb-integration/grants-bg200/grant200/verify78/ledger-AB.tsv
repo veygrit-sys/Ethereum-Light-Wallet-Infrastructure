@@ -1,0 +1,41 @@
+id	parent	priority	previous	current	cases	reference	qualification
+G200-A01	BG200:A01	P0	BOUNDED_PASS	FIXTURE_PASS	12	Integer predecessor/equality/successor oracle for four limits	Unsigned base units through uint256
+G200-A02	BG200:A03	P0	BOUNDED_PASS	FIXTURE_PASS	183	Every ordered two-way split of 60 and three requests vs integer sum	Cap 100 with one or two reservations
+G200-A05	BG200:A09	P0	BOUNDED_PASS	FIXTURE_PASS	3	Time-state table with revocation first at tied timestamp	Caller supplies revocation time
+G200-A06	BG200:A06	P0	BOUNDED_PASS	FIXTURE_PASS	10	Five single-field substitutions with matching newly approved controls	Trusted approval digests and normalized requests
+G200-A07	BG200:P07	P0	BOUNDED_PASS	FIXTURE_PASS	6	SQLite conflict/duplicate decisions vs first-writer reference dictionary	Equal amount and ID with two distinct approval digests
+G200-A08	BG200:P08	P0	BOUNDED_PASS	FIXTURE_PASS	6	Pinned BG150 decoder and matcher vs evidence allocator	One synthetic log per network, two invoice types
+G200-A09	BG200:A09	P0	BOUNDED_PASS	FIXTURE_PASS	8	Two principals crossed with approval owner and cancelled principal	Per-principal snapshots; authentication assumed
+G200-A10	BG200:A05	P0	BOUNDED_PASS	FIXTURE_PASS	8	Contract-key oracle for equal symbols at 6 and 18 decimals	Reject mixed snapshots, no FX conversion
+G200-A11	BG24:A02	P0	BOUNDED_PASS	FIXTURE_PASS	72	Node lifecycle SDK and independent Python FastMCP 1.29.0 over stdio vs authority table	Finite one-receipt one-cancel model. No remote service or external authority
+G200-A17	BG200:A14	P0	BOUNDED_PASS	FIXTURE_PASS	10	Five fixed reasons under interleaved policy versions	Version label preservation, no historical signing
+G200-A19	BG200:F03	P0	BOUNDED_PASS	FIXTURE_PASS	7	Public function inventory, four payment decision shapes and three disallowed operations	Read-only payment review boundary, excludes upstream signer
+G200-B01	BG24:B05	P0	BOUNDED_PASS	FIXTURE_PASS	2	SHA256 binding table for model	Synthetic metadata; no attestation.
+G200-B02	BG24:B05	P0	BOUNDED_PASS	FIXTURE_PASS	4	SHA256 binding table for preprocess	Synthetic metadata; no attestation.
+G200-B08	BG200:V04	P0	BOUNDED_PASS	FIXTURE_PASS	10	Evidence-kind truth table; never verified	Synthetic metadata; no attestation.
+G200-B05	BG200:D06	P1	BOUNDED_PASS	FIXTURE_PASS	32	Complete output allowlist for invalid inputs	Synthetic metadata; no attestation.
+G200-B09	BG200:V03	P1	BOUNDED_PASS	FIXTURE_PASS	8	Exact active key, measurement, version tuple	Synthetic metadata; no attestation.
+G200-B10	BG200:A13	P1	BOUNDED_PASS	FIXTURE_PASS	2	Two sequential requests share one issuance ledger	In-memory only
+G200-B11	BG200:V01	P1	BOUNDED_PASS	FIXTURE_PASS	4	SHA256 binding table for input	Synthetic metadata; no attestation.
+G200-B12	BG200:V01	P1	BOUNDED_PASS	FIXTURE_PASS	2	SHA256 binding table for output	Synthetic metadata; no attestation.
+G200-B18	BG200:D16	P1	BOUNDED_PASS	FIXTURE_PASS	5	Missing, future, expired, unknown and valid reports	Synthetic metadata; no attestation.
+G200-B19	BG200:F20	P1	BOUNDED_PASS	FIXTURE_PASS	256	Residue-class reference vs JS	Complete uint8 domain only
+G200-B20	BG24:B01	P1	BOUNDED_PASS	FIXTURE_PASS	18	Trusted chain/root registry matrix	Synthetic metadata; no attestation.
+G200-A03	BG200:A04	P0	PARTIAL_PASS	FIXTURE_PASS	12	Two simultaneous SQLite writers vs both serial permutations	12 process races, two requests of 60 against 100
+G200-A04	BG200:A02	P0	PARTIAL_PASS	FIXTURE_PASS	9	Snapshot day windows vs balances 40,40,40 after three open invoices	UTC seconds with supplied creation and close times
+G200-A12	BG24:A05	P0	PARTIAL_PASS	FIXTURE_PASS	60	Four requests, three child exit points, five inbox retries vs complete event replay after policy switch	Local idempotent inbox and stored reasons; no external notification
+G200-A13	BG200:P26	P0	PARTIAL_PASS	FIXTURE_PASS	6	Request equivalence classes across five response IDs plus conflict	Simulated response bodies
+G200-A14	BG200:V04	P0	PARTIAL_PASS	FIXTURE_PASS	4	BG150 two-source agreement classifier and mismatch controls	No finality proof or execution
+G200-A15	BG200:P15	P0	PARTIAL_PASS	FIXTURE_PASS	8	Gross and fee table vs observed net event classification	Transfer fixture, no token execution
+G200-A16	BG24:A04	P0	PARTIAL_PASS	FIXTURE_PASS	216	ERC-8183 completion authority with local dispute and late receipt holds vs allow table	Offline review candidates only, additional conservative time guard
+G200-A18	BG200:A15	P0	PARTIAL_PASS	FIXTURE_PASS	16	All subsets of distinct costs against independently bit-coded lower and upper totals	Four separate invoice items; mutually exclusive milestones not added
+G200-A20	BG200:B11	P0	PARTIAL_PASS	FIXTURE_PASS	24	Official 0.6.0 and 0.6.2 identical pinned reserve module vs normalized requests	Four intentional zero-value differences; see README for unsupported paths
+G200-B07	BG200:V02	P0	PARTIAL_PASS	FIXTURE_PASS	8	Reference membership in integer interval [3,8)	Synthetic metadata; no attestation.
+G200-B03	BG24:B05	P1	PARTIAL_PASS	FIXTURE_PASS	256	Nearest with exact ties upward vs plain 3x/4	uint8 error min -0.25 max 0.5, ties upward
+G200-B04	BG24:B06	P1	PARTIAL_PASS	FIXTURE_PASS	256	Balanced binary secret classes, type error / timeout	Public JSON accuracy 128/256 vs 128/256. Increment 0. Timing excluded.
+G200-B06	BG200:D09	P1	PARTIAL_PASS	FIXTURE_PASS	256	Balanced binary secret classes, type error / timeout	"Bytes by class [{""30"": 128}, {""30"": 128}]"
+G200-B13	BG200:D10	P1	PARTIAL_PASS	FIXTURE_PASS	6	Exclusive retention endpoint policy	Identifies expired synthetic IDs, does not delete
+G200-B14	BG200:Q04	P1	PARTIAL_PASS	FIXTURE_PASS	6	Independent source/output membership table	Synthetic metadata; no attestation.
+G200-B15	BG200:B01	P1	PARTIAL_PASS	FIXTURE_PASS	8	Fixed unsigned integer model vs separate proof phases, costs.json	Experimental finite-table model; peak RSS includes interpreter.
+G200-B16	BG200:B02	P1	WAIT_OSS	FIXTURE_PASS	21	snarkjs v0.7.5 Groth16; three batches, valid and negative checks	Ephemeral test setup, public outputs and no input authentication. See snark/README.md
+G200-B17	BG200:B06	P1	WAIT_OSS	OPEN	0	-	Hardware quote and cold/warm runs unavailable

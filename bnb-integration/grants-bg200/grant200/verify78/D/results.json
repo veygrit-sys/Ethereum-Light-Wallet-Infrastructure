@@ -1,0 +1,142 @@
+[
+  {
+    "id": "D01",
+    "status": "PASS",
+    "cases": 18,
+    "method": "Full per-origin sweep across occurrence, publication, retrieval and correction",
+    "limit": "Integer time, one claim"
+  },
+  {
+    "id": "D02",
+    "status": "PASS",
+    "cases": 6,
+    "method": "One to three copies with/without second labelled primary",
+    "limit": "Declared paths"
+  },
+  {
+    "id": "D03",
+    "status": "PASS",
+    "cases": 6,
+    "method": "Unknown or invalid origin blocks a candidate even with two other sources",
+    "limit": "Cannot verify identity of a supplied origin"
+  },
+  {
+    "id": "D04",
+    "status": "PASS",
+    "cases": 8,
+    "method": "Complete two-origin truth table with tied update",
+    "limit": "Boolean propositions only"
+  },
+  {
+    "id": "D05",
+    "status": "PASS",
+    "cases": 12,
+    "method": "Compare every prior snapshot and independently encoded version reference",
+    "limit": "Append API only, local version history"
+  },
+  {
+    "id": "D06",
+    "status": "PASS",
+    "cases": 54,
+    "method": "As-of truth table across delayed and forward-dated documents",
+    "limit": "Local source times, no clock attestation"
+  },
+  {
+    "id": "D09",
+    "status": "PASS",
+    "cases": 3,
+    "method": "Enforce output allowlist and check injected marker absence",
+    "limit": "Public review return only, no side-channel claim"
+  },
+  {
+    "id": "D12",
+    "status": "PASS",
+    "cases": 264,
+    "method": "All deletion patterns and individual sequence mutations against full index",
+    "limit": "Trusted external length and tip"
+  },
+  {
+    "id": "D13",
+    "status": "PASS",
+    "cases": 2,
+    "method": "Both permutations of independent sources versus one expected candidate",
+    "limit": "Two records"
+  },
+  {
+    "id": "D14",
+    "status": "PASS",
+    "cases": 6,
+    "method": "ID set cardinality over one to five ingestions and an ID conflict",
+    "limit": "Exact document identity"
+  },
+  {
+    "id": "D15",
+    "status": "PASS",
+    "cases": 1001,
+    "method": "Sequential scan and periodic key closed-form for every cutoff and a deliberate tie",
+    "limit": "1,000 valid synthetic rows, 29 independent keys"
+  },
+  {
+    "id": "D16",
+    "status": "PASS",
+    "cases": 256,
+    "method": "All 8-tick outages with duplicate ticks and out-of-window observation",
+    "limit": "Discrete monitoring windows"
+  },
+  {
+    "id": "D19",
+    "status": "PASS",
+    "cases": 4,
+    "method": "AI-only, objection, review and review-with-objection states",
+    "limit": "Human flag is simulated, no finalization"
+  },
+  {
+    "id": "D07",
+    "status": "PASS",
+    "cases": 9,
+    "method": "Complete before, at and after boundary matrix for arrivals and cutoffs",
+    "limit": "Exclusive deadline, even late objections remain pending"
+  },
+  {
+    "id": "D08",
+    "status": "PASS",
+    "cases": 10,
+    "method": "Child exits before notification, replay reasons vs full independent scan, two orders and five cutoffs",
+    "limit": "Single writer, no physical power loss simulation"
+  },
+  {
+    "id": "D11",
+    "status": "PASS",
+    "cases": 4,
+    "method": "Partial file, staged file and two post-rename stops compared to entire snapshots",
+    "limit": "Local same-directory rename and single writer"
+  },
+  {
+    "id": "D10",
+    "status": "PASS",
+    "cases": 8,
+    "method": "Three upstream paths, every pattern of shared root vs undirected connected components",
+    "limit": "Declared acyclic paths with one parent each"
+  },
+  {
+    "id": "D17",
+    "status": "PASS",
+    "cases": 12,
+    "method": "Two sizes x six paired runs vs independent sequential normalizer, full equality and held rows",
+    "limit": "Synthetic flat data, warmup and alternating order, raw times in measurements.json"
+  },
+  {
+    "id": "D18",
+    "status": "PASS",
+    "cases": 4,
+    "method": "Raw vs dictionary exact restoration for repeated and unique strings, independent peak RSS per process",
+    "limit": "100,000 identifiers, whole-process RSS including input and validation"
+  },
+  {
+    "id": "D20",
+    "status": "PASS",
+    "cases": 3,
+    "method": "Manual crosswalk of RFP and UMA OOV3 Data Asserter against local neutral API, see comparison.tsv and README.md",
+    "limit": "Documentation only, no runtime interoperability or market resolution"
+  }
+]

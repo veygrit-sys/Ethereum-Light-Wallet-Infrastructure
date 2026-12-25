@@ -1,0 +1,52 @@
+{
+  "blob": "f49f55c331d237e737f2b2dabba465087dfd4350",
+  "node": "v24.24.0",
+  "rows": [
+    {
+      "n": 1,
+      "outputs": [
+        "95"
+      ],
+      "setupMs": 47.33802800000012,
+      "proveMs": 18.35933900000009,
+      "verifyMs": 13.611407999999756,
+      "proofJsonBytes": 721,
+      "malformedOutputRejections": 4,
+      "invalidWitnessRejected": true,
+      "invalidPublicOutputRejected": true,
+      "valid": true
+    },
+    {
+      "n": 2,
+      "outputs": [
+        "95",
+        "0"
+      ],
+      "setupMs": 48.815889999999854,
+      "proveMs": 13.249009999999998,
+      "verifyMs": 11.020285000000058,
+      "proofJsonBytes": 723,
+      "malformedOutputRejections": 4,
+      "invalidWitnessRejected": true,
+      "invalidPublicOutputRejected": true,
+      "valid": true
+    },
+    {
+      "n": 4,
+      "outputs": [
+        "95",
+        "0",
+        "191",
+        "191"
+      ],
+      "setupMs": 80.00369600000022,
+      "proveMs": 12.785523000000012,
+      "verifyMs": 11.20831300000009,
+      "proofJsonBytes": 725,
+      "malformedOutputRejections": 4,
+      "invalidWitnessRejected": true,
+      "invalidPublicOutputRejected": true,
+      "valid": true
+    }
+  ]
+}

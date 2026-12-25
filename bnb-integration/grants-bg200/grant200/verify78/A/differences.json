@@ -1,0 +1,30 @@
+[
+  {
+    "asset": "0x1111111111111111111111111111111111111111",
+    "units": "0",
+    "reserved": 0,
+    "accepted": false,
+    "sdkAccept": true
+  },
+  {
+    "asset": "0x1111111111111111111111111111111111111111",
+    "units": "0",
+    "reserved": 60,
+    "accepted": false,
+    "sdkAccept": true
+  },
+  {
+    "asset": "0x2222222222222222222222222222222222222222",
+    "units": "0",
+    "reserved": 0,
+    "accepted": false,
+    "sdkAccept": true
+  },
+  {
+    "asset": "0x2222222222222222222222222222222222222222",
+    "units": "0",
+    "reserved": 60,
+    "accepted": false,
+    "sdkAccept": true
+  }
+]

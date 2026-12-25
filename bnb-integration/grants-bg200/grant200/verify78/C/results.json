@@ -1,0 +1,135 @@
+[
+  {
+    "id": "C01",
+    "status": "PASS",
+    "cases": 8,
+    "method": "Role x eligibility vs independent bit masks",
+    "limit": "Mock field policy, no authenticated roles."
+  },
+  {
+    "id": "C02",
+    "status": "PASS",
+    "cases": 64,
+    "method": "Boolean eligibility matrix and explicit expiry boundary",
+    "limit": "Integer timestamps, supplied revocation status."
+  },
+  {
+    "id": "C03",
+    "status": "PASS",
+    "cases": 90,
+    "method": "All send/cancel orders, ties and cutoffs vs event timeline",
+    "limit": "One ID, permanent cancellation."
+  },
+  {
+    "id": "C04",
+    "status": "PASS",
+    "cases": 64,
+    "method": "Cartesian product of 8 identities vs tuple equality",
+    "limit": "Distinct contract, chain or version. Symbols are never identifiers."
+  },
+  {
+    "id": "C05",
+    "status": "PASS",
+    "cases": 1000,
+    "method": "Price age interval vs scalar cutoff including future values",
+    "limit": "Integer timestamps and maxAge 10."
+  },
+  {
+    "id": "C06",
+    "status": "PASS",
+    "cases": 88,
+    "method": "Quote update, expiry and gap vs decimal arithmetic",
+    "limit": "Two exact decimal quotes and four raw amounts."
+  },
+  {
+    "id": "C07",
+    "status": "PASS",
+    "cases": 125,
+    "method": "Python Fraction quotient and exact residual numerator",
+    "limit": "Off-chain unbounded product, uint256 operands."
+  },
+  {
+    "id": "C08",
+    "status": "PASS",
+    "cases": 61,
+    "method": "Every correction permutation vs date-indexed replay",
+    "limit": "Single key plus conflicting tie."
+  },
+  {
+    "id": "C09",
+    "status": "PASS",
+    "cases": 27,
+    "method": "Exhaustive three-entry state assignment vs per-state sums",
+    "limit": "Three fixed amounts, one token."
+  },
+  {
+    "id": "C10",
+    "status": "PASS",
+    "cases": 49,
+    "method": "Root and price ages vs independent valid-time sets",
+    "limit": "Age caps 5 and 10, absent and future times included."
+  },
+  {
+    "id": "C11",
+    "status": "PASS",
+    "cases": 12,
+    "method": "Monthly replay vs explicit expected statements",
+    "limit": "One sale and one partial refund."
+  },
+  {
+    "id": "C12",
+    "status": "PASS",
+    "cases": 72,
+    "method": "Exact aggregate subtraction vs omitted contributor and controls",
+    "limit": "Leak when two overlapping sets differ by one member with stable exact values."
+  },
+  {
+    "id": "C13",
+    "status": "PASS",
+    "cases": 64,
+    "method": "All 16 requested masks vs role-specific expected mask",
+    "limit": "Flat scalar records only."
+  },
+  {
+    "id": "C14",
+    "status": "PASS",
+    "cases": 27,
+    "method": "Copies vs upstream-label incidence",
+    "limit": "Root labels are supplied."
+  },
+  {
+    "id": "C15",
+    "status": "PASS",
+    "cases": 30,
+    "method": "Repeated observations vs unique pool and amount pairs",
+    "limit": "Single observation time and asset. Conflicting copies held."
+  },
+  {
+    "id": "C16",
+    "status": "PASS",
+    "cases": 125,
+    "method": "Missing inputs vs explicit provider table with observed zero",
+    "limit": "Three-provider sample, no interpolation."
+  },
+  {
+    "id": "C17",
+    "status": "PASS",
+    "cases": 10,
+    "method": "JS decimal JSON to hex vs Python integer formatting",
+    "limit": "Canonical unsigned decimal strings and out-of-domain neighbors."
+  },
+  {
+    "id": "C18",
+    "status": "PASS",
+    "cases": 96,
+    "method": "As-of rule lookup vs jurisdiction registry",
+    "limit": "Synthetic codes only. No legal conclusion."
+  },
+  {
+    "id": "C19",
+    "status": "PASS",
+    "cases": 144,
+    "method": "Pinned BEP-702 declaration inventory and exact forward conversion",
+    "limit": "Metadata and arithmetic only. No ABI, activation, real balances or network."
+  }
+]

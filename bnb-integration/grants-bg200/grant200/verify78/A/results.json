@@ -1,0 +1,142 @@
+[
+  {
+    "id": "A01",
+    "status": "PASS",
+    "cases": 12,
+    "method": "Integer predecessor/equality/successor oracle for four limits",
+    "limit": "Unsigned base units through uint256"
+  },
+  {
+    "id": "A02",
+    "status": "PASS",
+    "cases": 183,
+    "method": "Every ordered two-way split of 60 and three requests vs integer sum",
+    "limit": "Cap 100 with one or two reservations"
+  },
+  {
+    "id": "A05",
+    "status": "PASS",
+    "cases": 3,
+    "method": "Time-state table with revocation first at tied timestamp",
+    "limit": "Caller supplies revocation time"
+  },
+  {
+    "id": "A06",
+    "status": "PASS",
+    "cases": 10,
+    "method": "Five single-field substitutions with matching newly approved controls",
+    "limit": "Trusted approval digests and normalized requests"
+  },
+  {
+    "id": "A07",
+    "status": "PASS",
+    "cases": 6,
+    "method": "SQLite conflict/duplicate decisions vs first-writer reference dictionary",
+    "limit": "Equal amount and ID with two distinct approval digests"
+  },
+  {
+    "id": "A08",
+    "status": "PASS",
+    "cases": 6,
+    "method": "Pinned BG150 decoder and matcher vs evidence allocator",
+    "limit": "One synthetic log per network, two invoice types"
+  },
+  {
+    "id": "A09",
+    "status": "PASS",
+    "cases": 8,
+    "method": "Two principals crossed with approval owner and cancelled principal",
+    "limit": "Per-principal snapshots; authentication assumed"
+  },
+  {
+    "id": "A10",
+    "status": "PASS",
+    "cases": 8,
+    "method": "Contract-key oracle for equal symbols at 6 and 18 decimals",
+    "limit": "Reject mixed snapshots, no FX conversion"
+  },
+  {
+    "id": "A11",
+    "status": "PASS",
+    "cases": 72,
+    "method": "Node lifecycle SDK and independent Python FastMCP 1.29.0 over stdio vs authority table",
+    "limit": "Finite one-receipt one-cancel model. No remote service or external authority"
+  },
+  {
+    "id": "A17",
+    "status": "PASS",
+    "cases": 10,
+    "method": "Five fixed reasons under interleaved policy versions",
+    "limit": "Version label preservation, no historical signing"
+  },
+  {
+    "id": "A19",
+    "status": "PASS",
+    "cases": 7,
+    "method": "Public function inventory, four payment decision shapes and three disallowed operations",
+    "limit": "Read-only payment review boundary, excludes upstream signer"
+  },
+  {
+    "id": "A03",
+    "status": "PASS",
+    "cases": 12,
+    "method": "Two simultaneous SQLite writers vs both serial permutations",
+    "limit": "12 process races, two requests of 60 against 100"
+  },
+  {
+    "id": "A04",
+    "status": "PASS",
+    "cases": 9,
+    "method": "Snapshot day windows vs balances 40,40,40 after three open invoices",
+    "limit": "UTC seconds with supplied creation and close times"
+  },
+  {
+    "id": "A12",
+    "status": "PASS",
+    "cases": 60,
+    "method": "Four requests, three child exit points, five inbox retries vs complete event replay after policy switch",
+    "limit": "Local idempotent inbox and stored reasons; no external notification"
+  },
+  {
+    "id": "A13",
+    "status": "PASS",
+    "cases": 6,
+    "method": "Request equivalence classes across five response IDs plus conflict",
+    "limit": "Simulated response bodies"
+  },
+  {
+    "id": "A14",
+    "status": "PASS",
+    "cases": 4,
+    "method": "BG150 two-source agreement classifier and mismatch controls",
+    "limit": "No finality proof or execution"
+  },
+  {
+    "id": "A15",
+    "status": "PASS",
+    "cases": 8,
+    "method": "Gross and fee table vs observed net event classification",
+    "limit": "Transfer fixture, no token execution"
+  },
+  {
+    "id": "A16",
+    "status": "PASS",
+    "cases": 216,
+    "method": "ERC-8183 completion authority with local dispute and late receipt holds vs allow table",
+    "limit": "Offline review candidates only, additional conservative time guard"
+  },
+  {
+    "id": "A18",
+    "status": "PASS",
+    "cases": 16,
+    "method": "All subsets of distinct costs against independently bit-coded lower and upper totals",
+    "limit": "Four separate invoice items; mutually exclusive milestones not added"
+  },
+  {
+    "id": "A20",
+    "status": "PASS",
+    "cases": 24,
+    "method": "Official 0.6.0 and 0.6.2 identical pinned reserve module vs normalized requests",
+    "limit": "Four intentional zero-value differences; see README for unsupported paths"
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "id": "B01",
+    "status": "PASS",
+    "cases": 2,
+    "method": "SHA256 binding table for model",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B02",
+    "status": "PASS",
+    "cases": 4,
+    "method": "SHA256 binding table for preprocess",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B11",
+    "status": "PASS",
+    "cases": 4,
+    "method": "SHA256 binding table for input",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B12",
+    "status": "PASS",
+    "cases": 2,
+    "method": "SHA256 binding table for output",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B05",
+    "status": "PASS",
+    "cases": 32,
+    "method": "Complete output allowlist for invalid inputs",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B08",
+    "status": "PASS",
+    "cases": 10,
+    "method": "Evidence-kind truth table; never verified",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B09",
+    "status": "PASS",
+    "cases": 8,
+    "method": "Exact active key, measurement, version tuple",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B10",
+    "status": "PASS",
+    "cases": 2,
+    "method": "Two sequential requests share one issuance ledger",
+    "limit": "In-memory only"
+  },
+  {
+    "id": "B18",
+    "status": "PASS",
+    "cases": 5,
+    "method": "Missing, future, expired, unknown and valid reports",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B19",
+    "status": "PASS",
+    "cases": 256,
+    "method": "Residue-class reference vs JS",
+    "limit": "Complete uint8 domain only"
+  },
+  {
+    "id": "B20",
+    "status": "PASS",
+    "cases": 18,
+    "method": "Trusted chain/root registry matrix",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B03",
+    "status": "PASS",
+    "cases": 256,
+    "method": "Nearest with exact ties upward vs plain 3x/4",
+    "limit": "uint8 error min -0.25 max 0.5, ties upward"
+  },
+  {
+    "id": "B04",
+    "status": "PASS",
+    "cases": 256,
+    "method": "Balanced binary secret classes, type error / timeout",
+    "limit": "Public JSON accuracy 128/256 vs 128/256. Increment 0. Timing excluded."
+  },
+  {
+    "id": "B06",
+    "status": "PASS",
+    "cases": 256,
+    "method": "Balanced binary secret classes, type error / timeout",
+    "limit": "Bytes by class [{\"30\": 128}, {\"30\": 128}]"
+  },
+  {
+    "id": "B07",
+    "status": "PASS",
+    "cases": 8,
+    "method": "Reference membership in integer interval [3,8)",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B13",
+    "status": "PASS",
+    "cases": 6,
+    "method": "Exclusive retention endpoint policy",
+    "limit": "Identifies expired synthetic IDs, does not delete"
+  },
+  {
+    "id": "B14",
+    "status": "PASS",
+    "cases": 6,
+    "method": "Independent source/output membership table",
+    "limit": "Synthetic metadata; no attestation."
+  },
+  {
+    "id": "B15",
+    "status": "PASS",
+    "cases": 8,
+    "method": "Fixed unsigned integer model vs separate proof phases, costs.json",
+    "limit": "Experimental finite-table model; peak RSS includes interpreter."
+  },
+  {
+    "id": "B16",
+    "status": "PASS",
+    "cases": 21,
+    "method": "snarkjs v0.7.5 Groth16; three batches, valid and negative checks",
+    "limit": "Ephemeral test setup, public outputs and no input authentication. See snark/README.md"
+  }
+]

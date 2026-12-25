@@ -1,0 +1,11 @@
+ID	months	hours	USD_per_hour	USD	new_deliverable	review_evidence
+M1	1–2	220	100	22000	Versioned TypeScript interface, JSON schemas and CLI for invoice observations	Installable candidate, schema compatibility tests, no signing API, replay examples for ambiguous logs
+M2	3–4	260	100	26000	Separate BSC and opBNB evidence adapters and chain policy manifests	Recorded independently sourced fixtures after approval, incorrect root and conflicting provider controls, no settlement from RPC agreement
+M3	5–6	260	100	26000	Optional proof transport compression and conservative raw fallback	Reconstruct byte-identical payloads, report full wire bytes including headers at multiple repetition levels, retain raw if smaller
+M4	7–8	260	100	26000	Persistent replay journal with versioned privacy and recovery controls	Failure injection across writes and restarts, compare to clean ledger, report retention behavior and missing ranges
+M5	9–10	280	100	28000	Release verification harness, formal scope map and comparative benchmarks	At least 1000 distinct release fixtures with expected decisions, kernel and dependency log, raw comparison including regressions
+M6	11–12	220	100	22000	Reviewed open-source core package and integration guide	License and dependency inventory, reproducible build, document at least three external reproduction attempts and failures
+M7	13–14	200	100	20000	Agent SDK bridge for versioned requests, cancellation and x402 retry evidence	Two independently versioned adapters, canonical reason mapping, no duplicate allocation under injected retries
+M8	15–16	120	100	12000	Verifier interface with explicit provenance of fixed-model proof results	Valid, invalid and missing proof fixtures. TEE marked unavailable unless authorized hardware exists. No fallback to a positive decision
+M9a	17	100	100	10000	Read-only CAS20 view adapter for a pinned subset	Published support matrix, block-aligned conversion fixtures, reject unknown policies and stale metadata
+M9b	18	80	100	8000	Source lineage and correction replay for disputed receipts and final handoff	Reproduce past decisions across corrections, quantify duplication and hold rates, publish maintenance and issue triage guide

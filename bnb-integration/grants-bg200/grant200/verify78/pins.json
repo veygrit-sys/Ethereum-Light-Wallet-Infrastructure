@@ -1,0 +1,14 @@
+{
+  "round1/sdk-compare.mjs": "88d9f60288f93cc125e29fba8bb1acee94dcd5a0",
+  "audit80/cas.mjs": "3c69b255a656a5bfc6deaa5febeb021bf1ba4a8d",
+  "tasks80.tsv": "f93b68152dc0120e276f570951eecbf21c0c1216",
+  "modules.mjs": "68e79faed2f35eee28ed1fb310569eb981f3d933",
+  "audit80/index.mjs": "cb18f7007e4d01096115661a4dd9aeaa4e0300b8",
+  "round1/progress.tsv": "12817e9557a0824f4f946e3b4a55aff92928cce9",
+  "test.mjs": "16b42b3264efdff723191d5121271eec98961ceb",
+  "round1/integration.mjs": "96cdf80e0014952a6ae24f9460b2124d68c13d7e",
+  "round1/check.mjs": "d44addcd6cf91c4c7955b1ed1700f2a444f40d91",
+  "audit80/proof.py": "e9876c2a3acb6b77ba4529e486a300a9465b1cc6",
+  "round2/store.py": "ed44a768de40a7a179902c38af7dfb7023f6c71a",
+  "round1/core.mjs": "b74fda5bea8e5feae76ed6cd8cb35da81f567c0f"
+}

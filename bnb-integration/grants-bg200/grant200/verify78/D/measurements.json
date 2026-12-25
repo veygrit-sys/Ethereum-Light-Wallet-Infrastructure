@@ -1,0 +1,233 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "perf": [
+    {
+      "n": 10000,
+      "run": 0,
+      "fn": "normalize",
+      "ms": 2.8130429999999933,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 0,
+      "fn": "reference",
+      "ms": 4.981628999999998,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 1,
+      "fn": "reference",
+      "ms": 11.747023000000013,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 1,
+      "fn": "normalize",
+      "ms": 6.479500999999999,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 2,
+      "fn": "normalize",
+      "ms": 2.0928539999999884,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 2,
+      "fn": "reference",
+      "ms": 7.641152000000034,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 3,
+      "fn": "reference",
+      "ms": 0.8868659999999977,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 3,
+      "fn": "normalize",
+      "ms": 0.8196459999999774,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 4,
+      "fn": "normalize",
+      "ms": 0.6541710000000194,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 4,
+      "fn": "reference",
+      "ms": 1.1451490000000035,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 5,
+      "fn": "reference",
+      "ms": 1.2233739999999784,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 10000,
+      "run": 5,
+      "fn": "normalize",
+      "ms": 4.9111540000000105,
+      "held": 400,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 0,
+      "fn": "normalize",
+      "ms": 40.213302999999996,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 0,
+      "fn": "reference",
+      "ms": 28.764172999999914,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 1,
+      "fn": "reference",
+      "ms": 51.078592999999955,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 1,
+      "fn": "normalize",
+      "ms": 35.870592999999985,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 2,
+      "fn": "normalize",
+      "ms": 49.63859200000002,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 2,
+      "fn": "reference",
+      "ms": 26.790344000000005,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 3,
+      "fn": "reference",
+      "ms": 49.314477000000124,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 3,
+      "fn": "normalize",
+      "ms": 38.36038000000008,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 4,
+      "fn": "normalize",
+      "ms": 32.96501199999989,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 4,
+      "fn": "reference",
+      "ms": 21.591990000000123,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 5,
+      "fn": "reference",
+      "ms": 15.518105999999989,
+      "held": 4000,
+      "holdFraction": 0.04
+    },
+    {
+      "n": 100000,
+      "run": 5,
+      "fn": "normalize",
+      "ms": 30.534077000000025,
+      "held": 4000,
+      "holdFraction": 0.04
+    }
+  ],
+  "storage": [
+    {
+      "set": "repeat",
+      "format": "raw",
+      "n": 100000,
+      "bytes": 1500001,
+      "maxRSSKiB": 56296,
+      "restored": true
+    },
+    {
+      "set": "repeat",
+      "format": "dictionary",
+      "n": 100000,
+      "bytes": 200168,
+      "maxRSSKiB": 57388,
+      "restored": true
+    },
+    {
+      "set": "distinct",
+      "format": "raw",
+      "n": 100000,
+      "bytes": 1888891,
+      "maxRSSKiB": 63740,
+      "restored": true
+    },
+    {
+      "set": "distinct",
+      "format": "dictionary",
+      "n": 100000,
+      "bytes": 2477798,
+      "maxRSSKiB": 79488,
+      "restored": true
+    }
+  ]
+}

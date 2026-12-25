@@ -1,0 +1,4 @@
+criterion	BNB_RFP	UMA_OOV3_Data_Asserter	local_evidence_API	gap
+origin	Source provenance and provenance logs	Data identifier, assertion and asserter	Review accepts declared paths and versions	Independent source authentication absent
+objection	Evidence handling, liveness and appeals	Dispute references assertion ID during liveness	Review counts received and late objections	No authenticated dispute feed or appeal status sync
+review	Human assessment of AI proposals	Example uses assertion resolution callbacks	Review reports human or pending flags	No reviewer authentication or external callback ingestion

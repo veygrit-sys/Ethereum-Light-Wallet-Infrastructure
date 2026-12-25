@@ -1,0 +1,146 @@
+{
+  "summary": {
+    "plain": {
+      "median_us": 0.0695251,
+      "peak_KiB": 13696
+    },
+    "prove": {
+      "median_us": 45751.114,
+      "peak_KiB": 13952
+    },
+    "verify": {
+      "median_us": 46607.837,
+      "peak_KiB": 13952
+    }
+  },
+  "records": [
+    {
+      "x": 0,
+      "plain": {
+        "us": 0.0585618,
+        "peak_KiB": 13696
+      },
+      "prove": {
+        "proofBytes": 16384,
+        "us": 53673.616,
+        "peak_KiB": 13824
+      },
+      "verify": {
+        "us": 40809.176,
+        "peak_KiB": 13952
+      }
+    },
+    {
+      "x": 1,
+      "plain": {
+        "us": 0.0812985,
+        "peak_KiB": 13696
+      },
+      "prove": {
+        "proofBytes": 16384,
+        "us": 40700.105,
+        "peak_KiB": 13824
+      },
+      "verify": {
+        "us": 40818.601,
+        "peak_KiB": 13952
+      }
+    },
+    {
+      "x": 2,
+      "plain": {
+        "us": 0.0456648,
+        "peak_KiB": 13696
+      },
+      "prove": {
+        "proofBytes": 16384,
+        "us": 47742.57,
+        "peak_KiB": 13824
+      },
+      "verify": {
+        "us": 52397.073,
+        "peak_KiB": 13952
+      }
+    },
+    {
+      "x": 3,
+      "plain": {
+        "us": 0.0605718,
+        "peak_KiB": 13696
+      },
+      "prove": {
+        "proofBytes": 16384,
+        "us": 41369.427,
+        "peak_KiB": 13824
+      },
+      "verify": {
+        "us": 38388.616,
+        "peak_KiB": 13952
+      }
+    },
+    {
+      "x": 127,
+      "plain": {
+        "us": 0.0789161,
+        "peak_KiB": 13696
+      },
+      "prove": {
+        "proofBytes": 16384,
+        "us": 111661.291,
+        "peak_KiB": 13952
+      },
+      "verify": {
+        "us": 144508.94,
+        "peak_KiB": 13952
+      }
+    },
+    {
+      "x": 128,
+      "plain": {
+        "us": 0.0650324,
+        "peak_KiB": 13696
+      },
+      "prove": {
+        "proofBytes": 16384,
+        "us": 43759.658,
+        "peak_KiB": 13824
+      },
+      "verify": {
+        "us": 40286.922,
+        "peak_KiB": 13952
+      }
+    },
+    {
+      "x": 254,
+      "plain": {
+        "us": 0.0740178,
+        "peak_KiB": 13696
+      },
+      "prove": {
+        "proofBytes": 16384,
+        "us": 37971.717,
+        "peak_KiB": 13824
+      },
+      "verify": {
+        "us": 113026.026,
+        "peak_KiB": 13952
+      }
+    },
+    {
+      "x": 255,
+      "plain": {
+        "us": 0.3217682,
+        "peak_KiB": 13696
+      },
+      "prove": {
+        "proofBytes": 16384,
+        "us": 78834.864,
+        "peak_KiB": 13824
+      },
+      "verify": {
+        "us": 55433.267,
+        "peak_KiB": 13952
+      }
+    }
+  ]
+}

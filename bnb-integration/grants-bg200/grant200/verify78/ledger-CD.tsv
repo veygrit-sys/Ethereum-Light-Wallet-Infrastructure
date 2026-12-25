@@ -1,0 +1,41 @@
+id	parent	priority	previous	current	cases	reference	qualification
+G200-C02	BG200:A07	P0	BOUNDED_PASS	FIXTURE_PASS	64	Boolean eligibility matrix and explicit expiry boundary	Integer timestamps, supplied revocation status.
+G200-C04	BG200:X14	P0	BOUNDED_PASS	FIXTURE_PASS	64	Cartesian product of 8 identities vs tuple equality	Distinct contract, chain or version. Symbols are never identifiers.
+G200-C07	BG24:C02	P0	BOUNDED_PASS	FIXTURE_PASS	125	Python Fraction quotient and exact residual numerator	Off-chain unbounded product, uint256 operands.
+G200-D01	BG24:D04	P0	BOUNDED_PASS	FIXTURE_PASS	18	Full per-origin sweep across occurrence, publication, retrieval and correction	Integer time, one claim
+G200-D02	BG24:D05	P0	BOUNDED_PASS	FIXTURE_PASS	6	One to three copies with/without second labelled primary	Declared paths
+G200-D03	BG24:D05	P0	BOUNDED_PASS	FIXTURE_PASS	6	Unknown or invalid origin blocks a candidate even with two other sources	Cannot verify identity of a supplied origin
+G200-D04	BG200:Q04	P0	BOUNDED_PASS	FIXTURE_PASS	8	Complete two-origin truth table with tied update	Boolean propositions only
+G200-D15	BG200:F20	P0	BOUNDED_PASS	FIXTURE_PASS	1001	Sequential scan and periodic key closed-form for every cutoff and a deliberate tie	1,000 valid synthetic rows, 29 independent keys
+G200-C05	BG24:C04	P1	BOUNDED_PASS	FIXTURE_PASS	1000	Price age interval vs scalar cutoff including future values	Integer timestamps and maxAge 10.
+G200-C08	BG24:D04	P1	BOUNDED_PASS	FIXTURE_PASS	61	Every correction permutation vs date-indexed replay	Single key plus conflicting tie.
+G200-C09	BG200:P25	P1	BOUNDED_PASS	FIXTURE_PASS	27	Exhaustive three-entry state assignment vs per-state sums	Three fixed amounts, one token.
+G200-C13	BG200:D11	P1	BOUNDED_PASS	FIXTURE_PASS	64	All 16 requested masks vs role-specific expected mask	Flat scalar records only.
+G200-C15	BG24:D02	P1	BOUNDED_PASS	FIXTURE_PASS	30	Repeated observations vs unique pool and amount pairs	Single observation time and asset. Conflicting copies held.
+G200-C16	BG200:Q01	P1	BOUNDED_PASS	FIXTURE_PASS	125	Missing inputs vs explicit provider table with observed zero	Three-provider sample, no interpolation.
+G200-C17	BG200:F18	P1	BOUNDED_PASS	FIXTURE_PASS	10	JS decimal JSON to hex vs Python integer formatting	Canonical unsigned decimal strings and out-of-domain neighbors.
+G200-D05	BG200:V01	P1	BOUNDED_PASS	FIXTURE_PASS	12	Compare every prior snapshot and independently encoded version reference	Append API only, local version history
+G200-D06	BG200:V02	P1	BOUNDED_PASS	FIXTURE_PASS	54	As-of truth table across delayed and forward-dated documents	Local source times, no clock attestation
+G200-D09	BG200:D07	P1	BOUNDED_PASS	FIXTURE_PASS	3	Enforce output allowlist and check injected marker absence	Public review return only, no side-channel claim
+G200-D12	BG200:R11	P1	BOUNDED_PASS	FIXTURE_PASS	264	All deletion patterns and individual sequence mutations against full index	Trusted external length and tip
+G200-D13	BG200:F19	P1	BOUNDED_PASS	FIXTURE_PASS	2	Both permutations of independent sources versus one expected candidate	Two records
+G200-D14	BG200:F01	P1	BOUNDED_PASS	FIXTURE_PASS	6	ID set cardinality over one to five ingestions and an ID conflict	Exact document identity
+G200-D16	BG24:D03	P1	BOUNDED_PASS	FIXTURE_PASS	256	All 8-tick outages with duplicate ticks and out-of-window observation	Discrete monitoring windows
+G200-D19	BG24:A04	P1	BOUNDED_PASS	FIXTURE_PASS	4	AI-only, objection, review and review-with-objection states	Human flag is simulated, no finalization
+G200-C01	BG24:C03	P0	PARTIAL_PASS	FIXTURE_PASS	8	Role x eligibility vs independent bit masks	Mock field policy, no authenticated roles.
+G200-C03	BG24:A02	P1	PARTIAL_PASS	FIXTURE_PASS	90	All send/cancel orders, ties and cutoffs vs event timeline	One ID, permanent cancellation.
+G200-C06	BG24:C05	P1	PARTIAL_PASS	FIXTURE_PASS	88	Quote update, expiry and gap vs decimal arithmetic	Two exact decimal quotes and four raw amounts.
+G200-C10	BG200:V02	P1	PARTIAL_PASS	FIXTURE_PASS	49	Root and price ages vs independent valid-time sets	Age caps 5 and 10, absent and future times included.
+G200-C11	BG24:C01	P1	PARTIAL_PASS	FIXTURE_PASS	12	Monthly replay vs explicit expected statements	One sale and one partial refund.
+G200-C12	BG24:C06	P1	PARTIAL_PASS	FIXTURE_PASS	72	Exact aggregate subtraction vs omitted contributor and controls	Leak when two overlapping sets differ by one member with stable exact values.
+G200-C14	BG24:D05	P1	PARTIAL_PASS	FIXTURE_PASS	27	Copies vs upstream-label incidence	Root labels are supplied.
+G200-C18	BG200:A12	P1	PARTIAL_PASS	FIXTURE_PASS	96	As-of rule lookup vs jurisdiction registry	Synthetic codes only. No legal conclusion.
+G200-C19	BG200:B11	P1	PARTIAL_PASS	FIXTURE_PASS	144	Pinned BEP-702 declaration inventory and exact forward conversion	Metadata and arithmetic only. No ABI, activation, real balances or network.
+G200-D07	BG24:A06	P1	PARTIAL_PASS	FIXTURE_PASS	9	Complete before, at and after boundary matrix for arrivals and cutoffs	Exclusive deadline, even late objections remain pending
+G200-D08	BG24:A05	P1	PARTIAL_PASS	FIXTURE_PASS	10	Child exits before notification, replay reasons vs full independent scan, two orders and five cutoffs	Single writer, no physical power loss simulation
+G200-D10	BG200:Q02	P1	PARTIAL_PASS	FIXTURE_PASS	8	Three upstream paths, every pattern of shared root vs undirected connected components	Declared acyclic paths with one parent each
+G200-D11	BG200:R05	P1	PARTIAL_PASS	FIXTURE_PASS	4	Partial file, staged file and two post-rename stops compared to entire snapshots	Local same-directory rename and single writer
+G200-D17	BG200:B02	P1	PARTIAL_PASS	FIXTURE_PASS	12	Two sizes x six paired runs vs independent sequential normalizer, full equality and held rows	Synthetic flat data, warmup and alternating order, raw times in measurements.json
+G200-D18	BG200:B06	P1	PARTIAL_PASS	FIXTURE_PASS	4	Raw vs dictionary exact restoration for repeated and unique strings, independent peak RSS per process	100,000 identifiers, whole-process RSS including input and validation
+G200-D20	BG200:B11	P1	PARTIAL_PASS	FIXTURE_PASS	3	Manual crosswalk of RFP and UMA OOV3 Data Asserter against local neutral API, see comparison.tsv and README.md	Documentation only, no runtime interoperability or market resolution
+G200-C20	BG200:B14	P1	PARTIAL_PASS	OPEN	0	-	Independent clean environment replay pending

@@ -1,0 +1,15 @@
+{
+  "fastBatches": 504,
+  "fallbackBatches": 11,
+  "legacyComparisons": 39229,
+  "fullScanComparisons": 39212,
+  "fullScanReasonDifferences": 6103,
+  "verdicts": {
+    "scope_or_expiry": 8988,
+    "within_declared_budget": 6406,
+    "budget": 6085,
+    "replay": 11955,
+    "policy": 5795
+  },
+  "mismatches": 0
+}

@@ -1,0 +1,10 @@
+Cadical SHA256 48bbd538966156dedba887201e656549152a9eaf6ac5a72e00d47f26fcf3c846
+candidate and failed metadata gate UNSAT
+b'4.13.3.0'
+(= (= (div (+ (* 3 x) 2) 4) y) (and (<= (* 4 y) (+ (* 3 x) 2)) (< (+ (* 3 x) 2) (* 4 (+ y 1))))) b'unsat\n'
+(= (<= (+ x y) t) (and (<= x t) (<= y (- t x)))) b'unsat\n'
+(= (and (<= x t) (< t u)) (and (< x u) (<= x t) (< (- t x) (- u x)))) b'unsat\n'
+'Evidence.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.residue' depends on axioms: [propext, Quot.sound]
+'Evidence.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
