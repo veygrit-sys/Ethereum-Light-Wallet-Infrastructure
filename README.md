@@ -2,6 +2,10 @@
 
 A reproducible integration research hub for proof compression, offline recovery and query privacy. The specialist repositories remain the source of truth. This is not a production wallet or a claim of submission readiness.
 
+## Try the offline lab
+
+[Download the HTML](reviewer/index.html) and open it locally. Run a batch without a wallet or keys. [Reproduce the tests](reviewer/) or [inspect the measured SDK comparison](reviewer/summary.txt). Browser timings use a BigInt reference. The SDK tab shows saved Node trials.
+
 ## Verify the paper / 論文を検証する
 
 [English paper](paper/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語論文](paper/Ethereum_Light_Wallet_Paper_JA.pdf) · [Reproduction guide / 追試手順](paper/) · [CSV](paper/data/)

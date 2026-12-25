@@ -1,0 +1,14 @@
+{
+  "commit": "53105778bb7463fa385517f6530bd0ac7327c10d",
+  "sdk": "9ccb752beeaabe699810aac748e028dac965d247",
+  "objects": {
+    "bnb-integration/grants-bg200/grant200/modules.mjs": "68e79faed2f35eee28ed1fb310569eb981f3d933",
+    "bnb-integration/grants-bg200/grant200/round1/core.mjs": "b74fda5bea8e5feae76ed6cd8cb35da81f567c0f",
+    "bnb-integration/grants-bg200/grant200/verify78/performance/optimized.mjs": "23e8da3c7af8a40729b3f2c0b04cf9c76cae9a57",
+    "bnb-integration/grants-bg200/grant200/verify78/allfit/compact.mjs": "0368bcc236c68116c7dd43ff01785b6fad0cc6a4",
+    "bnb-integration/grants-bg200/grant200/verify78/allfit/round-20261225-1354/review.mjs": "0fb51ab83aaa70c99aef62eaf8357464464c8693",
+    "bnb-integration/grants-bg200/grant200/verify78/allfit/round-20261225-1354/worker.mjs": "b98b08d7990daadf2dc1f94e2993aa8ff5020cff",
+    "bnb-integration/grants-bg200/grant200/verify78/allfit/round-20261225-1354/results.csv": "41b452dfe752a2b55c7355a702692f024ffba2af",
+    "paper/data/cache.csv": "5433bcce2f7f9a1c5fb4f48a44d1e0d9a8b60d4b"
+  }
+}

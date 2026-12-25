@@ -1,0 +1,17 @@
+core unit sdk median_ms 11.178 p95_ms 32.313 peak_KiB 92312
+core unit sdk-detailed median_ms 54.62 p95_ms 144.653 peak_KiB 112480
+core unit new median_ms 12.699 p95_ms 65.36 peak_KiB 94448
+candidate wins vs sdk 4 / 12
+candidate wins vs sdk-detailed 12 / 12
+core varied sdk median_ms 12.011 p95_ms 16.992 peak_KiB 91892
+core varied sdk-detailed median_ms 54.564 p95_ms 195.676 peak_KiB 113660
+core varied new median_ms 13.211 p95_ms 30.988 peak_KiB 94416
+candidate wins vs sdk 4 / 12
+candidate wins vs sdk-detailed 12 / 12
+io unit sdk-detailed median_ms 457.217 p95_ms 685.097 peak_KiB 270960
+io unit new median_ms 392.721 p95_ms 477.827 peak_KiB 228908
+candidate wins vs sdk-detailed 3 / 4
+io varied sdk-detailed median_ms 323.071 p95_ms 675.875 peak_KiB 271984
+io varied new median_ms 327.886 p95_ms 580.068 peak_KiB 230420
+candidate wins vs sdk-detailed 1 / 4
+Verified 88 worker receipts. Output equality is checked by each worker before emission.

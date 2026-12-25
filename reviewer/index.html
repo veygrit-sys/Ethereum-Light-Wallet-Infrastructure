@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Veygrit | Light wallet lab</title>
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#152637;font:15px/1.5 system-ui,sans-serif}header{background:#102436;color:white}main,header>div{width:min(1100px,92%);margin:auto}header>div,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:18px 0;font-weight:650}header span{color:#81e6c5;font-size:13px}svg{vertical-align:middle;margin-right:10px}h1{font-size:clamp(27px,4vw,39px);margin:26px 0 0;letter-spacing:-1.3px}p{color:#506376;margin:6px 0 18px}button,select,input{font:inherit;border:1px solid #c5d1d9;border-radius:7px;background:white;color:inherit;padding:10px 14px;max-width:100%}button,select{cursor:pointer}button:hover{background:#ecf7f5}button:disabled{opacity:.5}nav{display:flex;overflow:auto;gap:20px;border-bottom:1px solid #ccd6df;margin:12px 0 22px}nav button{border:none;background:none;white-space:nowrap;border-radius:0;color:#516477;font-weight:600;padding:12px 2px}nav [aria-pressed=true]{color:#006a59;border-bottom:3px solid}article,aside{background:white;border:1px solid #dce3e9;border-radius:13px;padding:24px;min-width:0}h2{font-size:20px;line-height:1.3;margin:0 0 14px;letter-spacing:-.5px}label{display:block;font-size:13px;font-weight:600;margin:14px 0}select,input{display:block;width:100%;margin-top:5px;font-size:14px}small,footer{color:#52677b;font-size:13px}.go{background:#006956;color:white;font-weight:600;border:none;width:100%;margin:6px 0;padding:13px}.go:hover{background:#005045}.grid{display:grid;grid-template-columns:290px 1fr;gap:20px}.tag{background:#def5eb;color:#006550;font:600 12px system-ui;padding:6px 11px;border-radius:20px}.stats{display:flex;gap:20px;flex-wrap:wrap;margin:22px 0}.stats div{flex:1;min-width:115px}.stats b{font-size:26px;display:block;letter-spacing:-.6px}strong,b,td{font-variant-numeric:tabular-nums}.track{background:#edf2f6;height:17px;border-radius:4px;overflow:hidden;margin:7px 0 14px}.fill{background:#00856e;height:100%}.gray{background:#677f98}details{margin-top:12px}summary{cursor:pointer;color:#09695d}table{border-collapse:collapse;width:100%;white-space:nowrap}th,td{text-align:right;padding:10px;border-bottom:1px solid #dce3e9}th:first-child,td:first-child{text-align:left}th{color:#52677b;font-size:12px}.scroll{overflow:auto}footer{margin:22px 0 35px;overflow-wrap:anywhere}.warn{color:#a43b1a}.note{background:#f1f6f8;border-radius:7px;padding:14px;margin:15px 0;font-size:14px}a{color:#006956}code{overflow-wrap:anywhere}@media(max-width:750px){.grid{grid-template-columns:1fr}article,aside{padding:17px}nav{gap:14px}nav button{font-size:13px}.stats b{font-size:22px}.stats{gap:10px}header>div{font-size:14px}}@media print{button,nav{display:none}.grid{display:block}.scroll{overflow:visible}table{font-size:10px}}
+</style>
+<header><div><div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path fill="#69e3c3" d="M1 4h7l6 12 6-12h7L14 27z"/><path fill="#fff" d="M10 3h8l-4 8z"/></svg>VEYGRIT　/　Research</div><span>●　Offline session</span></div></header>
+<main><h1>Light wallet lab</h1><p>Review budget decisions, compare SDK timings and explore proof sizes. No keys or network access.</p>
+<nav><button aria-pressed="true">Run a batch</button><button>SDK comparison</button><button>Ethereum proofs</button><button>Evidence</button></nav>
+<section><div class="grid"><aside><h2>Test conditions</h2>
+<label>Policy scope<select id="chain"><option value="56">BSC · 56</option><option value="204">opBNB · 204</option></select></label>
+<label>Amount<select id="kind"><option value="unit">Fixed · 1 unit</option><option value="varied" selected>Variable · 1–97 units</option><option value="custom">Custom JSON array</option></select></label>
+<label id="fileBox" hidden>Local file · max 1 MB<input type="file" id="file" accept=".json"><small>Example [1, 4, 7, 2]</small></label>
+<label>Batch size<select id="count"><option>1000</option><option selected>10000</option><option>100000</option></select></label>
+<label>Scenario<select id="fault"><option value="all">All accepted</option><option value="half">Half-batch budget</option><option value="late">Last row over budget</option><option value="duplicate">Duplicate final ID</option><option value="wrong">Final scope mismatch</option></select></label>
+<label>ID format<select id="ids"><option value="decimal">Numeric</option><option value="opaque">Invoice prefix</option></select></label>
+<button class="go" id="run">Run comparison →</button></aside>
+<article><div class="line"><h2>Local execution</h2><span id="status" class="tag" role="status">Ready</span></div>
+<div id="output"></div>
+<div class="line"><button id="save" disabled>Export JSON</button><button id="csv" disabled>Export CSV</button><button onclick="window.print()">Print report</button></div>
+<details><summary>What is measured?</summary><p>One warm-up per method, then six alternating pairs on this device. Timed work includes decisions, balances and accepted rows. Input creation, checking and rendering are excluded. Very small durations may round to zero. The reference uses BigInt and a Set. It is not the BNB SDK. Policy scope changes an ID only. No money moves.</p></details></article></div></section>
+<section hidden><article><div class="line"><h2>BNB Agent SDK · saved run</h2><span class="tag">100,000 rows · BSC</span></div><p>All accepted, numeric IDs, fresh Node processes. Same host and fixture within each comparison. These timings do not change with the browser settings.</p>
+<div id="sdk"></div><p>Reserve only returns a decision vector. The adapter also builds balances and accepted rows. Scope and duplicate checks differ. The JSON comparison includes parsing and serialization. Four or twelve samples make nearest-rank p95 equal to the maximum. RSS is process-wide.</p>
+<button id="raw">Export all trials</button></article></section>
+<section hidden><article><h2>Ethereum · held-out proof sizes</h2><p>Reprice 64 archived cases per block with 32 cached accounts. A retry adds one full response in this model.</p>
+<label>Block<select id="block"><option>A</option><option>B</option></select></label>
+<label>Assumed retry probability <span id="prob"></span><input id="retry" type="range" min="0" max="100" value="50"></label><div id="proof"></div><p>Expected bytes = archived size + retry probability × 191,843. A win is strictly smaller than the full response. This is a size simulation. It does not verify a state root or measure network latency.</p></article></section>
+<section hidden><article><h2>Reproduction record</h2><div id="record"></div><p>Use the Python entry point in the reviewer directory with Node 24. The browser bundle uses the pinned review and compact functions on bounded inputs. Values outside the sandbox require the Node implementation. A different local algorithm checks the decisions. This is an internal test, with no third-party audit.</p><p>Formal coverage in the linked Lean source concerns arithmetic bounds. It does not establish equivalence of JavaScript implementations or protect transaction metadata.</p><div id="links"></div></article></section>
+<footer>Veygrit · Offline research build · 25 Dec 2026　/　Synthetic payment inputs and historical proof-size tables only.</footer></main>
+<script>const candidate=(()=>{
+const optimized=()=>{throw Error("Outside browser range")}
+// Pure review of a single, normalized JSON batch. No external effects.
+// Never use Number beyond the exact range. For long strings use the pinned legacy parser.
+const MAX=(1n<<256n)-1n, SAFE=BigInt(Number.MAX_SAFE_INTEGER)
+const text=v=>typeof v==='string' && v.length>0 && v.length<=256
+const stamp=n=>Number.isSafeInteger(n)&&n>=0
+const uint=s=>typeof s==='string'&&s.length<=78&&/^(0|[1-9][0-9]*)$/.test(s)&&BigInt(s)<=MAX
+function validate(p,rows,t){
+ if(!p||!Array.isArray(rows)||!uint(p.limit)||!uint(p.single)||![56,204].includes(p.chain)||
+  ![p.agent,p.asset,p.version].every(k=>text(k)&&!k.includes('|'))||
+  ![t,p.from,p.until].every(stamp)||t<p.from||t>=p.until||p.revoked!==false||
+  !Array.isArray(p.recipients)||!p.recipients.every(text))throw TypeError('invalid policy or clock')
+}
+// Decimal strings with at most 15 digits are safe; noncanonical strings return -1.
+function short(s){
+ if(typeof s!=='string'||s.length===0||s.length>15)return -1
+ let v=s.charCodeAt(0)-48
+ if(v<0||v>9||(v===0&&s.length!==1))return -1
+ for(let i=1;i<s.length;i++){
+  const digit=s.charCodeAt(i)-48
+  if(digit<0||digit>9)return -1
+  v=10*v+digit
+ }
+ return v
+}
+const reason=['ok','replay','scope_or_expiry','policy','budget']
+function run(p,rows,t,full){
+ validate(p,rows,t)
+ const n=rows.length,limit=BigInt(p.limit),one=BigInt(p.single)
+ const verdicts=full?null:new Uint8Array(n),reasons=full?null:new Uint8Array(n)
+ if(limit>SAFE||one>SAFE){
+  const prior=optimized(p,rows,t)
+  if(full)return prior
+  let remaining=p.limit
+  for(let i=0;i<n;i++){
+   const r=prior.results[i]
+   if(r.state==='within_declared_budget'){verdicts[i]=1;remaining=r.remaining}
+   else {const k=reason.indexOf(r.reason);if(k<1)throw Error('unexpected result');reasons[i]=k}
+  }
+  return {verdicts,reasons,remaining,action:false}
+ }
+ let left=Number(limit)
+ const single=Number(one), allow=p.recipients.length===1?null:new Set(p.recipients)
+ const hits=new Uint8Array(Math.min(n,1048576)), ids=new Set()
+ const results=full?new Array(n):null,reserved=full?new Array(n):null
+ let count=0
+ for(let i=0;i<n;i++){
+  const r=rows[i],id=r.id
+  const k=short(id),dense=k>=0&&k<hits.length
+  let code=0
+  if(dense?hits[k]:ids.has(id))code=1
+  else if(r.chain!==p.chain||r.asset!==p.asset||r.agent!==p.agent||r.version!==p.version)code=2
+  else if(!text(id)||!text(r.recipient)||!(allow?allow.has(r.recipient):p.recipients[0]===r.recipient))code=3
+  else{
+   let u=short(r.units)
+   if(u===-1&&uint(r.units)){
+    const large=BigInt(r.units)
+    if(large>SAFE)code=4
+    else u=Number(large)
+   }
+   if(!code){
+    if(u<0)code=3
+    else if(u===0||u>single||u>left)code=4
+    else{
+     if(dense)hits[k]=1
+     else ids.add(id)
+     left-=u
+    }
+   }
+  }
+  if(full){
+   if(code)results[i]={state:'hold',reason:reason[code],action:false}
+   else{
+    reserved[count++]=r
+    results[i]={state:'within_declared_budget',remaining:String(left),action:false}
+   }
+  }else{
+   reasons[i]=code
+   verdicts[i]=code===0?1:0
+  }
+ }
+ if(full){reserved.length=count;return {results,reserved}}
+ return {verdicts,reasons,remaining:String(left),action:false}
+}
+// A strict order on (UTF-16 length, UTF-16 code units) implies unique IDs.
+// No order is required from clients. On any deviation, discard the speculative
+// batch and use the general path. No state escapes during evaluation.
+function ordered(p,rows,t,full) {
+ validate(p,rows,t)
+ const n=rows.length,cap=BigInt(p.limit),ceiling=BigInt(p.single)
+ if(cap>SAFE||ceiling>SAFE||p.recipients.length!==1)return run(p,rows,t,full)
+ const single=Number(ceiling), recipient=p.recipients[0]
+ let left=Number(cap),prev=''
+ const results=full?new Array(n):null
+ for(let i=0;i<n;i++){
+  const r=rows[i],key=r.id
+  if(r.chain!==p.chain||r.asset!==p.asset||r.agent!==p.agent||r.version!==p.version||
+     r.recipient!==recipient||typeof key!=='string'||key.length>256||
+     key.length<prev.length||(key.length===prev.length&&key<=prev))
+   return run(p,rows,t,full)
+  const u=short(r.units)
+  if(u<=0||u>single||u>left)return run(p,rows,t,full)
+  prev=key
+  left-=u
+  if(full)results[i]={state:'within_declared_budget',remaining:String(left),action:false}
+ }
+ if(full)return {results,reserved:rows.slice()}
+ return {verdicts:new Uint8Array(n).fill(1),reasons:new Uint8Array(n),remaining:String(left),action:false}
+}
+function compact(p,rows,t){return ordered(p,rows,t,false)}
+function detailed(p,rows,t){return ordered(p,rows,t,true)}
+const fallback=detailed
+// Same experimental detailed contract as allfit/compact.mjs.
+// The speculative path builds every decision and balance inside the call.
+
+const validText = value => typeof value === 'string' && value.length > 0 &&
+  value.length <= 256 && !value.includes('|')
+const small = value => typeof value === 'string' && value.length <= 15 &&
+  /^(0|[1-9][0-9]*)$/.test(value)
+
+function review(p, rows, time) {
+  if (!p || !Array.isArray(rows) || !small(p.limit) || !small(p.single) ||
+      (p.chain !== 56 && p.chain !== 204) || !validText(p.asset) ||
+      !validText(p.agent) || !validText(p.version) || p.revoked !== false ||
+      !Number.isSafeInteger(time) || !Number.isSafeInteger(p.from) ||
+      !Number.isSafeInteger(p.until) || p.from < 0 || time < p.from || time >= p.until ||
+      !Array.isArray(p.recipients) || p.recipients.length !== 1) {
+    return fallback(p, rows, time)
+  }
+  const recipient = p.recipients[0]
+  if (typeof recipient !== 'string' || recipient.length === 0 || recipient.length > 256) {
+    return fallback(p, rows, time)
+  }
+  const chain = p.chain, asset = p.asset, agent = p.agent, version = p.version
+  const single = Number(p.single), count = rows.length, results = new Array(count)
+  let left = Number(p.limit)
+  let previous = '', previousLength = 0
+  for (let i = 0; i < count; i++) {
+    const row = rows[i]
+    const id = row.id
+    if (row.chain !== chain || row.asset !== asset || row.agent !== agent ||
+        row.version !== version || row.recipient !== recipient || typeof id !== 'string') {
+      return fallback(p, rows, time)
+    }
+    const length = id.length
+    if (length > 256 || length < previousLength ||
+        (length === previousLength && id <= previous)) {
+      return fallback(p, rows, time)
+    }
+    const units = row.units
+    if (typeof units !== 'string') return fallback(p, rows, time)
+    let amount = units.charCodeAt(0) - 48
+    if (!(amount >= 1 && amount <= 9)) return fallback(p, rows, time)
+    if (units.length !== 1) {
+      if (units.length !== 2) return fallback(p, rows, time)
+      const digit = units.charCodeAt(1) - 48
+      if (!(digit >= 0 && digit <= 9)) return fallback(p, rows, time)
+      amount = amount * 10 + digit
+    }
+    if (amount > single || amount > left) return fallback(p, rows, time)
+    previous = id
+    previousLength = length
+    left -= amount
+    results[i] = {state: 'within_declared_budget', remaining: '' + left, action: false}
+  }
+  return {results, reserved: rows.slice()}
+}
+return review})()
+// Deliberately independent sequential model for the finite sandbox contract.
+function fixture(chain,kind,n,ids='decimal',fault='all',custom=null) {
+  if (![56,204].includes(chain)||!Number.isInteger(n)||n<2||n>100000) throw Error('Choose 2 to 100,000 rows.')
+  if(custom && (!Array.isArray(custom)||custom.length!==n||custom.some(x=>!Number.isInteger(x)||x<1||x>97))) throw Error('Use a JSON array of integers from 1 to 97.')
+  const amounts=custom||Array.from({length:n},(_,i)=>kind==='unit'?1:1+(43*i)%97)
+  const take=fault==='half'?Math.floor(n/2):fault==='late'?n-1:n
+  const limit=String(amounts.slice(0,take).reduce((a,b)=>a+b,0))
+  const p={chain,asset:'0x'+'1'.repeat(40),agent:'a',version:'v1',from:0,until:100,revoked:false,limit,single:'97',recipients:['m']}
+  const rows=amounts.map((u,i)=>({...p,id:(ids==='decimal'?'':'invoice-')+i,recipient:'m',units:String(u)}))
+  if(fault==='duplicate')rows[n-1].id=rows[0].id
+  if(fault==='wrong')rows[n-1].chain=chain===56?204:56
+  return {p,rows}
+}
+function reference(p,rows) {
+  let left=BigInt(p.limit)
+  const results=[],reserved=[],accepted=new Set()
+  for(const r of rows){
+    let reason
+    if(accepted.has(r.id))reason='replay'
+    else if(['chain','asset','agent','version'].some(k=>r[k]!==p[k]))reason='scope_or_expiry'
+    else if(!p.recipients.includes(r.recipient)||!r.id||r.id.length>256||!/^(0|[1-9]\d*)$/.test(r.units)||BigInt(r.units)>=2n**256n)reason='policy'
+    else if(!BigInt(r.units)||BigInt(r.units)>BigInt(p.single)||BigInt(r.units)>left)reason='budget'
+    if(reason)results.push({state:'hold',reason,action:false})
+    else{
+      left-=BigInt(r.units)
+      accepted.add(r.id)
+      reserved.push(r)
+      results.push({state:'within_declared_budget',remaining:String(left),action:false})
+    }
+  }
+  return {results,reserved}
+}
+function compare(a,b){
+  if(a.results.length!==b.results.length||a.reserved.length!==b.reserved.length)throw Error('Length mismatch')
+  for(let i=0;i<a.results.length;i++){
+    const x=a.results[i],y=b.results[i]
+    if(x.state!==y.state||x.reason!==y.reason||x.remaining!==y.remaining||y.action!==false||a.reserved[i]!==b.reserved[i])throw Error('Mismatch at row '+(i+1))
+  }
+}
+if(typeof module!=='undefined')module.exports={fixture,reference,compare}
+
+const report={"cases":{"A":[[91560,98819],[95210,98819],[90910,98819],[90497,98819],[98086,98819],[95819,98819],[98067,98819],[95797,98819],[88355,98819],[90895,98819],[86159,86339],[98476,98819],[97302,98819],[91709,98819],[90444,98819],[91616,98819],[92320,98819],[92507,98819],[89652,98819],[92031,98819],[85841,86339],[89881,98819],[96491,98819],[93459,98819],[86512,98819],[92072,98819],[89717,98819],[95950,98819],[95494,98819],[91964,98819],[90515,98819],[87406,98819],[95673,98819],[89743,98819],[99460,99460],[94247,98819],[93006,98819],[96618,98819],[95151,98819],[94650,98819],[97294,98819],[92446,98819],[92705,98819],[93204,98819],[95473,98819],[94458,98819],[95254,98819],[98583,98819],[87392,98819],[95719,98819],[96434,98819],[90968,98819],[95328,98819],[90506,98819],[95049,98819],[90469,98819],[92663,98819],[91222,98819],[97749,98819],[92443,98819],[93106,98819],[90772,98819],[91977,98819],[87243,98819]],"B":[[124042,124042],[126876,126876],[124329,124329],[123072,123072],[129000,129000],[126944,126944],[129384,129384],[127775,127775],[123556,123556],[124340,124340],[121015,121015],[128433,128433],[129227,129227],[124206,124206],[123147,123147],[124750,124750],[125756,125756],[125128,125128],[123268,123268],[125380,125380],[120892,120892],[124029,124029],[126336,126336],[126393,126393],[121116,121116],[124938,124938],[124193,124193],[127227,127227],[126826,126826],[125511,125511],[124691,124691],[120890,120890],[128481,128481],[123122,123122],[128082,128082],[126272,126272],[125450,125450],[127932,127932],[127473,127473],[127351,127351],[127618,127618],[125190,125190],[127171,127171],[125165,125165],[127854,127854],[126347,126347],[127721,127721],[130733,130733],[121816,121816],[128353,128353],[127606,127606],[125216,125216],[127485,127485],[122996,122996],[127165,127165],[125027,125027],[125160,125160],[125211,125211],[129592,129592],[125157,125157],[125615,125615],[123014,123014],[125082,125082],[121552,121552]]},"sdk":{"node":"v24.24.0","os":"Linux","arch":"x86_64","source":{"commit":"53105778bb7463fa385517f6530bd0ac7327c10d","sdk":"9ccb752beeaabe699810aac748e028dac965d247","objects":{"bnb-integration/grants-bg200/grant200/modules.mjs":"68e79faed2f35eee28ed1fb310569eb981f3d933","bnb-integration/grants-bg200/grant200/round1/core.mjs":"b74fda5bea8e5feae76ed6cd8cb35da81f567c0f","bnb-integration/grants-bg200/grant200/verify78/performance/optimized.mjs":"23e8da3c7af8a40729b3f2c0b04cf9c76cae9a57","bnb-integration/grants-bg200/grant200/verify78/allfit/compact.mjs":"0368bcc236c68116c7dd43ff01785b6fad0cc6a4","bnb-integration/grants-bg200/grant200/verify78/allfit/round-20261225-1354/review.mjs":"0fb51ab83aaa70c99aef62eaf8357464464c8693","bnb-integration/grants-bg200/grant200/verify78/allfit/round-20261225-1354/worker.mjs":"b98b08d7990daadf2dc1f94e2993aa8ff5020cff","bnb-integration/grants-bg200/grant200/verify78/allfit/round-20261225-1354/results.csv":"41b452dfe752a2b55c7355a702692f024ffba2af","paper/data/cache.csv":"5433bcce2f7f9a1c5fb4f48a44d1e0d9a8b60d4b"}},"raw":[{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":32.313107,"peakKiB":91976,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":0},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":103.754122,"peakKiB":106420,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":0},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":65.35970699999999,"peakKiB":93248,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":0},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":60.20389800000001,"peakKiB":110256,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":1},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":32.52024900000001,"peakKiB":94448,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":1},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":15.702492000000007,"peakKiB":92312,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":1},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":13.433223999999996,"peakKiB":93204,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":2},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":27.83579500000002,"peakKiB":91584,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":2},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":47.146322,"peakKiB":110116,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":2},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":19.826468999999975,"peakKiB":92056,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":3},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":91.86927,"peakKiB":108592,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":3},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":47.330690000000004,"peakKiB":94164,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":3},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":82.79247699999999,"peakKiB":102228,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":4},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":10.951944999999995,"peakKiB":93284,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":4},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":10.156205,"peakKiB":92092,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":4},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":10.575096000000002,"peakKiB":93264,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":5},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":11.150599,"peakKiB":91436,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":5},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":46.51738900000001,"peakKiB":105544,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":5},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":10.264105,"peakKiB":91632,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":6},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":48.283139000000006,"peakKiB":103664,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":6},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":12.760226999999986,"peakKiB":93320,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":6},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":54.732474999999994,"peakKiB":110256,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":7},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":12.462996000000004,"peakKiB":94312,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":7},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":9.887056000000015,"peakKiB":91752,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":7},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":12.63870700000001,"peakKiB":93640,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":8},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":11.204599000000002,"peakKiB":91660,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":8},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":54.506855,"peakKiB":110220,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":8},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":11.041570000000007,"peakKiB":91376,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":9},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":144.65293499999999,"peakKiB":112480,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":9},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":10.576220000000006,"peakKiB":93860,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":9},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":47.544793999999996,"peakKiB":110644,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":10},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":10.540876999999995,"peakKiB":93228,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":10},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":10.940950999999984,"peakKiB":91756,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":10},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":16.51473899999999,"peakKiB":93676,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":11},{"method":"sdk","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":12.794882000000001,"peakKiB":92216,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":11},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"core","ms":52.323451000000006,"peakKiB":107692,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":11},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":11.425940999999995,"peakKiB":91368,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":0},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":56.059091999999964,"peakKiB":110760,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":0},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":11.134428000000014,"peakKiB":93808,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":0},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":57.22023100000001,"peakKiB":113660,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":1},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":18.061399999999992,"peakKiB":94092,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":1},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":13.747146000000015,"peakKiB":91892,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":1},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":11.861929000000003,"peakKiB":94244,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":2},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":16.581371999999988,"peakKiB":91472,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":2},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":39.60707400000001,"peakKiB":104776,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":2},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":11.197494000000006,"peakKiB":91500,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":3},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":158.87005500000004,"peakKiB":112212,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":3},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":13.523905000000013,"peakKiB":93864,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":3},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":54.337624000000005,"peakKiB":107760,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":4},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":12.687154000000021,"peakKiB":93700,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":4},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":12.596670000000017,"peakKiB":91348,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":4},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":30.987735000000015,"peakKiB":93820,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":5},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":10.946380000000005,"peakKiB":91412,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":5},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":41.91978,"peakKiB":109284,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":5},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":9.750986999999995,"peakKiB":91504,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":6},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":54.789788999999985,"peakKiB":111832,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":6},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":12.897380999999996,"peakKiB":93976,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":6},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":51.76603400000002,"peakKiB":111936,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":7},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":10.695267999999999,"peakKiB":94312,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":7},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":11.374156,"peakKiB":91328,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":7},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":11.627622000000002,"peakKiB":94372,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":8},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":13.286632999999995,"peakKiB":91576,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":8},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":53.31186199999999,"peakKiB":110376,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":8},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":14.642644999999987,"peakKiB":91436,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":9},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":195.67622800000004,"peakKiB":107580,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":9},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":17.120700999999997,"peakKiB":94044,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":9},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":52.51438399999998,"peakKiB":110224,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":10},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":29.518811999999997,"peakKiB":94416,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":10},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":16.991861,"peakKiB":91856,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":10},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":14.492760000000004,"peakKiB":94228,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":11},{"method":"sdk","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":11.095467999999983,"peakKiB":91772,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":11},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"core","ms":84.56778499999999,"peakKiB":106652,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":null,"pair":11},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"io","ms":555.165782,"peakKiB":268980,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29077806,"pair":0},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"io","ms":260.434456,"peakKiB":227824,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29077806,"pair":0},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"io","ms":455.766443,"peakKiB":228256,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29077806,"pair":1},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"io","ms":685.097415,"peakKiB":269536,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29077806,"pair":1},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"io","ms":359.26729299999994,"peakKiB":268692,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29077806,"pair":2},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"io","ms":329.67475,"peakKiB":228908,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29077806,"pair":2},{"method":"new","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"io","ms":477.826526,"peakKiB":228032,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29077806,"pair":3},{"method":"sdk-detailed","amountKind":"unit","idKind":"decimal","workload":"all","includeIO":"io","ms":353.646316,"peakKiB":270960,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29077806,"pair":3},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"io","ms":324.79072599999995,"peakKiB":270020,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29456950,"pair":0},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"io","ms":328.18413699999996,"peakKiB":229272,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29456950,"pair":0},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"io","ms":327.5878819999999,"peakKiB":228896,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29456950,"pair":1},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"io","ms":277.107427,"peakKiB":269836,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29456950,"pair":1},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"io","ms":321.351346,"peakKiB":270712,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29456950,"pair":2},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"io","ms":580.067802,"peakKiB":229988,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29456950,"pair":2},{"method":"new","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"io","ms":303.57527300000004,"peakKiB":230420,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29456950,"pair":3},{"method":"sdk-detailed","amountKind":"varied","idKind":"decimal","workload":"all","includeIO":"io","ms":675.8748049999999,"peakKiB":271984,"accepted":100000,"rows":100000,"mismatches":0,"outputBytes":29456950,"pair":3}]},"tests":{"batches":254,"total":4444482,"invalidPolicies":5,"tamperDetected":true,"mismatches":0}}
+const el=id=>document.getElementById(id)
+const buttons=[...document.querySelectorAll('nav button')]
+buttons.forEach((b,i)=>b.onclick=()=>buttons.forEach((a,j)=>{
+ a.setAttribute('aria-pressed',String(i===j))
+ document.querySelectorAll('section')[j].hidden=i!==j
+}))
+const fmt=x=>x.toLocaleString('en-US')
+const stats=items=>'<div class="stats">'+items.map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')+'</div>'
+function bars(rows){
+ const max=Math.max(...rows.map(x=>x[1]),0.0001)
+ return rows.map(([k,v],i)=>'<div class="line">'+k+'<strong>'+fmt(v)+'</strong></div><div class="track"><div class="fill '+(i?'':'gray')+'" style="width:'+v*100/max+'%"></div></div>').join('')
+}
+function download(f,data){
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([data],{type:f.endsWith('csv')?'text/csv':'application/json'}))
+ a.download=f;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+let last=null,version=0
+function reset(){
+ version++;last=null;el('save').disabled=el('csv').disabled=true
+ el('status').textContent='Ready';el('output').textContent='Run to refresh results.'
+ el('fileBox').hidden=el('kind').value!=='custom';el('count').disabled=!el('fileBox').hidden
+}
+document.querySelectorAll('aside input,aside select').forEach(x=>x.onchange=reset)
+const ordered=v=>v.slice().sort((a,b)=>a-b)
+const median=v=>(ordered(v)[v.length/2-1]+ordered(v)[v.length/2])/2
+async function runLocal(){
+ reset()
+ const ticket=version
+ el('run').disabled=true;el('status').textContent='Running'
+ try{
+  await new Promise(r=>setTimeout(r,25))
+  const kind=el('kind').value,chain=+el('chain').value,fault=el('fault').value,ids=el('ids').value
+  let custom=null
+  if(kind==='custom'){
+   const f=el('file').files[0]
+   if(!f||f.size>1000000)throw Error('Select a JSON file up to 1 MB.')
+   try{custom=JSON.parse(await f.text())}catch{throw Error('Invalid JSON. Use an array such as [1,2,3].')}
+   if(!Array.isArray(custom))throw Error('Expected a JSON array.')
+  }
+  if(ticket!==version)return
+  const n=custom?custom.length:+el('count').value
+  const {p,rows}=fixture(chain,kind,n,ids,fault,custom)
+  const expected=reference(p,rows)
+  compare(expected,candidate(p,rows,0))
+  const samples=[[],[]]
+  for(let i=0;i<6;i++){
+   const seen=[]
+   for(const j of i%2?[1,0]:[0,1]){
+    const fn=j?candidate:reference,t=performance.now()
+    seen[j]=fn(p,rows,0)
+    samples[j].push(performance.now()-t)
+   }
+   compare(seen[0],seen[1])
+  }
+  const accepted=expected.reserved.length
+  if(fault==='all'&&accepted!==n)throw Error('Unexpected rejection')
+  const times=samples.map(median)
+  last={chain,kind,n,fault,ids,accepted,held:n-accepted,samplesMs:{reference:samples[0],candidate:samples[1]},mismatches:0,commit:report.sdk.source.commit,measuredUTC:new Date().toISOString(),browser:navigator.userAgent,customValuesIncluded:false}
+  el('output').innerHTML=stats([['Accepted',fmt(accepted)],['Held',fmt(n-accepted)],['Differences',0]])+'<h2>Median time · ms</h2>'+bars([['BigInt reference',times[0]],['Review candidate',times[1]]])+
+  '<div class="note">'+fmt(n)+' decisions checked per pair. '+(n>accepted?'Final decision: '+(expected.results.at(-1).reason||'accepted')+'.':'All rows accepted.')+' No signing or RPC calls.</div><p>Device timings · 6 pairs. See SDK comparison for the separate Node benchmark.</p>'
+  el('status').textContent='Outputs match';el('save').disabled=el('csv').disabled=false
+ }catch(err){if(ticket===version){el('status').textContent='Not verified';el('output').textContent=err.message}}
+ finally{el('run').disabled=false}
+}
+el('run').onclick=runLocal
+el('save').onclick=()=>download('local.json',JSON.stringify(last,null,2))
+el('csv').onclick=()=>download('local.csv','chain,amount,rows,scenario,ids,accepted,held,pair,reference_ms,candidate_ms\n'+last.samplesMs.reference.map((v,i)=>[last.chain,last.kind,last.n,last.fault,last.ids,last.accepted,last.held,i+1,v,last.samplesMs.candidate[i]].join(',')).join('\n'))
+el('raw').onclick=()=>download('sdk.json',JSON.stringify(report.sdk,null,2))
+for(const timing of ['core','io']){
+ let h='<h2>'+(timing==='core'?'In memory':'JSON input and output')+'</h2><div class="scroll"><table><tr><th>Amount / method</th><th>Runs</th><th>Median ms</th><th>p95 ms</th><th>Peak MiB</th></tr>'
+ for(const kind of ['unit','varied'])for(const m of ['sdk','sdk-detailed','new']){
+  const a=report.sdk.raw.filter(x=>x.includeIO===timing&&x.method===m&&x.amountKind===kind)
+  if(!a.length)continue
+  const t=a.map(x=>x.ms)
+  h+='<tr><td>'+(kind==='unit'?'Fixed':'Variable')+' · '+({sdk:'SDK reserve','sdk-detailed':'SDK + adapter',new:'Candidate'})[m]+'</td><td>'+t.length+'</td><td>'+median(t).toFixed(3)+'</td><td>'+Math.max(...t).toFixed(3)+'</td><td>'+(Math.max(...a.map(x=>x.peakKiB))/1024).toFixed(1)+'</td></tr>'
+ }
+ el('sdk').innerHTML+=h+'</table></div><p></p>'
+}
+el('sdk').innerHTML+='<div class="note">The candidate lost to reserve alone for both workloads. Against the detailed adapter it won both in-memory cases and fixed JSON, but lost variable JSON. No 10× result.</div>'
+function proof(){
+ const q=+el('retry').value,a=report.cases[el('block').value],F=191843
+ el('prob').textContent=q+'%'
+ const wins=[0,1].map(i=>a.filter(r=>r[i]*100+q*F<100*F).length)
+ el('proof').innerHTML=stats([['Raw wins',wins[0]+' / 64'],['Padded wins',wins[1]+' / 64']])+bars([['Full · bytes',F],...[0,1].map(i=>[i?'Padded · expected bytes':'Raw · expected bytes',Math.round(a.reduce((s,r)=>s+r[i],0)/64+q*F/100)])])
+}
+el('retry').oninput=el('block').onchange=proof;proof()
+const s=report.sdk.source,base='https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/blob/'+s.commit+'/'
+el('record').innerHTML=stats([['Batches',report.tests.batches],['Rows verified',fmt(report.tests.total)],['SDK trials',report.sdk.raw.length]])+'<p>Node '+report.sdk.node+' · '+report.sdk.os+' '+report.sdk.arch+' · one synthetic token. The SDK address helper accepts only this fixture.</p><code>'+s.commit+'</code>'
+el('links').innerHTML=[['Review source',base+Object.keys(s.objects)[4]],['Lean arithmetic',base+Object.keys(s.objects)[4].replace('review.mjs','Proof.lean')],['SDK source','https://github.com/bnb-chain/bnbagent-sdk/tree/'+s.sdk+'/typescript/src/x402'],['Proof data',base+'paper/data/cache.csv']].map(([k,u])=>'<a target="_blank" rel="noreferrer" href="'+u+'">'+k+'</a>').join(' · ')
+runLocal()
+</script></html>
