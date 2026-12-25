@@ -2,6 +2,90 @@
 
 A reproducible integration research hub for proof compression, offline recovery and query privacy. The specialist repositories remain the source of truth. This is not a production wallet or a claim of submission readiness.
 
+## Quick start — run, install or reproduce / 最短導入
+
+Choose the shortest path for what you want to evaluate. The repositories are private; GitHub access is required to obtain the files. All commands below run locally after checkout, with no paid service, API key, wallet, or transaction.
+
+| Goal | Start here | Requirements |
+| --- | --- | --- |
+| Try proof recovery, query privacy and budget experiments | [Download standalone HTML](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/raw/b55ed7481a25af7149fcc1c10c7b454f26639528/lab/index.html), then open the saved file | Modern browser; WebAssembly and gzip DecompressionStream |
+| Integrate the budget SDK into your code | [Pinned SDK snapshot](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/archive/b55ed7481a25af7149fcc1c10c7b454f26639528.zip), steps below | Node.js 24, npm |
+| Run BSC / opBNB adapter tests and privacy benchmark | Same pinned snapshot, run `sh bnb-integration/ci.sh` | Node.js 24, curl, POSIX shell; loopback only |
+| Recheck archived paper data | Main branch, run `python3 -B check_paper.py --tables-only` | Python 3.10+ |
+| Review formal proof verification | [Lean / SAT / SMT setup](research/verification-env/README.md) | Prepared pinned Lean 4.30.0 environment |
+
+### 1. Get the reproducible SDK and BNB adapter
+
+Download and extract the [pinned ZIP](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/archive/b55ed7481a25af7149fcc1c10c7b454f26639528.zip), then open the extracted directory in a terminal; or use Git with authorized repository access:
+
+```sh
+git clone --no-checkout https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure.git light-wallet-lab
+cd light-wallet-lab
+git fetch origin b55ed7481a25af7149fcc1c10c7b454f26639528
+git switch --detach FETCH_HEAD
+```
+
+The SDK and BNB adapter are in this fixed snapshot, not the main branch. From the snapshot root, test and build the local package (no npm registry needed):
+
+```sh
+(cd lab && npm test && npm run example && npm pack --offline --ignore-scripts --no-audit --no-fund)
+```
+
+Expected output: 500 batches, 98,515 randomized rows, boundary tests and one million mixed rows per engine pass; the example prints `ts [ 1, 0, 1 ]` and `wasm [ 1, 0, 1 ]`.
+
+### 2. Install and use the SDK in a fresh project
+
+From the same snapshot root:
+
+```sh
+mkdir sdk-demo
+cd sdk-demo
+npm init -y
+npm install --offline --ignore-scripts --no-audit --no-fund ../lab/veygrit-offline-budget-lab-0.1.0.tgz
+cp ../lab/example.mjs .
+node example.mjs
+```
+
+For an existing project, run the same install command with the actual path to the generated tarball, then import the API:
+
+```ts
+import { reserveBatch, type Entry } from '@veygrit/offline-budget-lab'
+
+const rows: Entry[] = ['2', '9', '1'].map(units => ({ asset: 'demo', units }))
+console.log([...reserveBatch('demo', '3', rows, 'ts')])
+console.log([...reserveBatch('demo', '3', rows, 'wasm')])
+// Both: [1, 0, 1]
+```
+
+[API contract and input limits](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/blob/b55ed7481a25af7149fcc1c10c7b454f26639528/lab/USAGE.md) · [Benchmark and full lab reproduction](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/tree/b55ed7481a25af7149fcc1c10c7b454f26639528/lab)
+
+This is a private, dependency-free experimental package for one asset and bounded uint32 amounts, not a published npm package, a full wallet, or payment authorization code. Rust is not part of this SDK snapshot.
+
+### 3. BNB Chain integration: local tests, no live RPC
+
+Return to the pinned snapshot root (if continuing from step 2, run `cd ..`):
+
+```sh
+sh bnb-integration/ci.sh
+```
+
+The local suite tests the read-only adapter, chain mismatch rejection, transaction-method denial, loopback SOCKS5 failure handling and a synthetic send-bit privacy model. See [BNB adapter and network registry](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/tree/b55ed7481a25af7149fcc1c10c7b454f26639528/bnb-integration) for its integration contract, optional pinned recovery replay and evidence. RPC observations remain unverified; network-specific consensus/finality and live proof validation are separate requirements. Optional recovery and Lean checks are explicitly skipped unless their exact prerequisites are supplied. No live probes are required.
+
+### 4. Verify the research and paper (main branch, separate checkout)
+
+```sh
+git clone https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure.git light-wallet-research
+cd light-wallet-research
+python3 -B check_paper.py --tables-only
+python3 -B verify.py
+```
+
+The first command after checkout rechecks archived paper tables; the second checks the integration model and evidence ledger. See [full proof replay](paper/) and the [prepared formal verification gate](research/verification-env/README.md) for additional dependencies and pinned sources. Base commands do not claim independent proof replay or external review.
+
+**Quick-start validation (2026-12-25):** the exact fixed SDK and BNB source files were hash-checked against their Git blob IDs; Node 24.24.0 and npm 11.21.3 passed the SDK tests, local packaging, fresh-project installation, both engine examples and all 37 local BNB adapter tests. The synthetic benchmark ran; optional upstream recovery and Lean were not executed in this check. Full remote checkout and complete archive replay were not rerun for this documentation update.
+
+日本語: HTMLのみならダウンロードして開くだけです。SDKは固定版ZIPを展開して手順1・2を行い、BNB向け検証は手順3を実行します。論文の集計のみならmainの手順4を利用してください。実ネットワークへの接続や資産の操作は必要ありません。
+
 ## Ethereum RPC working paper · v3.15 · 2026-12-25
 
 [English · 178 pages](paper/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語 · 178ページ](paper/Ethereum_Light_Wallet_Paper_JA.pdf) · [Versions and checksums / 版と検証情報](paper/)
