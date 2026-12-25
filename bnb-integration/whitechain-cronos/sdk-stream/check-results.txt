@@ -1,0 +1,9 @@
+ordinary json 1.251 93.043
+ordinary ledger 0.971 92.682
+wide json 1.084 91.122
+wide ledger 0.89 93.16
+ordinary integrated-results.jsonl 4.662965158700252 3.7523790721944352
+wide integrated-results.jsonl 4.594587258749897 2.4032654728912424
+ordinary original-results.jsonl 30.567439634588425 27.66846197745779
+wide original-results.jsonl 33.77152655892281 13.788077341257118
+all recorded consistency checks passed

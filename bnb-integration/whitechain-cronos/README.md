@@ -53,3 +53,7 @@ Cronosでは、既存TS/WASM予算カーネルを使いつつ別チェーン・�
 ## Local SDK end-to-end experiment (2026-12-26 JST)
 
 [JSON preflight, native x402 signature verification and durable concurrent reservation](sdk-integrated/README.md). Scoped offline benchmarks only; no official SDK or mainnet settlement, 20x/90% targets not met.
+
+## Million-row streaming and repeated-authorization SDK experiment (2026-12-26 JST)
+
+[SDK streaming research, reproducible million-row checks and measured limitations](sdk-stream/README.md). Scoped full-materialization memory reductions; repeated-signature speedups are not unique-signature or official SDK results.

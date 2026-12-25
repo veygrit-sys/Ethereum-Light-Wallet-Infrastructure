@@ -1,0 +1,4 @@
+{"mode":"bounded","task":"json","count":1000000,"counts":{},"sha256":"6a5680b7b80d5bb52cea9cf54a61f95ab4cf071e1d67599b795565d046ccc8e6","ms":4753.822525,"peak_kib":67628,"heap_limit_mib":64}
+{"mode":"bounded","task":"ledger","count":1000000,"counts":{"reserved_local_only":204086,"duplicate":68028,"budget_rejected":727886},"sha256":"9a42818f5e86d01ccbed31c258750928d4d2e806083c1dc2bdc57f3ab69dd97f","ms":17179.482563,"peak_kib":131628,"heap_limit_mib":64}
+{"mode":"bounded","task":"json","count":1000000,"counts":{},"sha256":"3ecc6bbd8ccd0470e5e601e9da2036be575bbc943a2b1688b8ad8cecf7042481","ms":6213.649678,"peak_kib":92756,"heap_limit_mib":64}
+{"mode":"bounded","task":"ledger","count":1000000,"counts":{"reserved_local_only":204086,"duplicate":68028,"budget_rejected":727886},"sha256":"c8c331ed28690f2f9d37d7e25f0c8b157815d553a2fada84255b91ce0974f384","ms":18040.319149,"peak_kib":125464,"heap_limit_mib":64}

@@ -1,0 +1,14 @@
+✔ ordinary persistent SDK matches previous implementation; cached signatures do not bypass policy (688.141221ms)
+✔ ordinary concurrent independent connections stay within budget and interoperate (320.942339ms)
+✔ wide persistent SDK matches previous implementation; cached signatures do not bypass policy (550.75684ms)
+✔ wide concurrent independent connections stay within budget and interoperate (230.772021ms)
+✔ bounded reader checks UTF-8, width and incomplete line (2.023943ms)
+✔ multi-insert rollback, schema and newline rejection (7.578093ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2012.050852

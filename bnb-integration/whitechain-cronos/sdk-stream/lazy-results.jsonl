@@ -1,0 +1,2 @@
+{"mode":"lazy","task":"ledger","count":1000000,"counts":{"reserved_local_only":204086,"duplicate":68028,"budget_rejected":727886},"sha256":"9a42818f5e86d01ccbed31c258750928d4d2e806083c1dc2bdc57f3ab69dd97f","ms":14508.180207,"peak_kib":67128,"heap_limit_mib":32}
+{"mode":"lazy","task":"ledger","count":1000000,"counts":{"reserved_local_only":204086,"duplicate":68028,"budget_rejected":727886},"sha256":"c8c331ed28690f2f9d37d7e25f0c8b157815d553a2fada84255b91ce0974f384","ms":15512.36122,"peak_kib":66472,"heap_limit_mib":32}
