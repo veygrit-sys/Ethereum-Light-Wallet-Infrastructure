@@ -1,5 +1,7 @@
 # BNB Chain Privacy & Light Wallet Infrastructure
 
+[BNB Payment Evidence · 日英補足論文](../paper/bnb/) · [All-accepted benchmark](grants-bg200/grant200/verify78/allfit/)
+
 Development bootstrap, 2026-12-25 JST. Read-only, no secrets, transactions, paid endpoints, or installation of paid services. The existing integration hub and four specialist repositories retain ownership. No new repository or duplicated upstream implementation. All five repositories are private; publication requires separate review and authorization.
 
 ## Multi-chain extension

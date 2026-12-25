@@ -1,5 +1,7 @@
 # Reproduce the light wallet paper · 論文の追試
 
+[BNB決済の補足論文・日英PDF / BNB payment evidence supplement](bnb/) · [全件受理の追試](../bnb-integration/grants-bg200/grant200/verify78/allfit/)
+
 [English PDF](Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語 PDF](Ethereum_Light_Wallet_Paper_JA.pdf) · [Data](data/) · [Expected proof output](proofs/expected-full.json) · [Integration receipt](../research/replay-20261224.json)
 
 From the root of a clean checkout, choose one command. The first two also work in the extracted GitHub ZIP. No live RPC, signing keys, accounts, or paid services are used. A failed comparison returns a nonzero exit status. A skipped test is explicitly marked.

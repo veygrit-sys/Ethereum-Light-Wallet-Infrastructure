@@ -1,0 +1,17 @@
+IDs,amount,method,n,median_ms,max_ms,peak_KiB,wins_vs_SDK,median_vs_SDK
+decimal,unit,upstream,12,10.1318,15.8319,92444,0,1.0
+decimal,unit,optimized,12,41.9649,73.0376,112412,0,4.14191
+decimal,unit,detailed,12,10.8935,12.5815,95344,6,1.07518
+decimal,unit,compact,12,5.7648,9.3544,91064,12,0.56899
+decimal,varied,upstream,12,9.7463,15.0041,92588,0,1.0
+decimal,varied,optimized,12,58.626,273.7054,115380,0,6.0152
+decimal,varied,detailed,12,11.2599,22.4109,95624,1,1.1553
+decimal,varied,compact,12,5.3288,6.8923,90380,12,0.54676
+opaque,unit,upstream,4,11.5555,26.0953,94640,0,1.0
+opaque,unit,optimized,4,65.0048,122.8139,113456,0,5.62542
+opaque,unit,detailed,4,67.7935,106.7102,106740,0,5.86675
+opaque,unit,compact,4,63.4093,118.9088,97596,0,5.48735
+opaque,varied,upstream,4,11.4655,17.6186,94892,0,1.0
+opaque,varied,optimized,4,106.5632,253.4259,124996,0,9.29425
+opaque,varied,detailed,4,78.7168,84.9243,107636,0,6.86554
+opaque,varied,compact,4,44.821,50.4875,98468,0,3.9092

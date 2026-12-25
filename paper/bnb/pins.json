@@ -1,0 +1,16 @@
+{
+  "performance/optimized.mjs": "23e8da3c7af8a40729b3f2c0b04cf9c76cae9a57",
+  "../round1/core.mjs": "b74fda5bea8e5feae76ed6cd8cb35da81f567c0f",
+  "performance/paired.mjs": "c285c911d861c31ddb4b98848902c1a2bf2d8d30",
+  "../modules.mjs": "68e79faed2f35eee28ed1fb310569eb981f3d933",
+  "ledger-AB.tsv": "867a4f169e427689ecdbd50c98ccb734c8ed149b",
+  "B/formal.txt": "df7bd7516a8ece32c72fef41e544a065ce80a1b6",
+  "B/snark/measured.json": "a57bfa57ee4347458e38f6c39ae9fbd8083612fb",
+  "C/axioms.txt": "fed124b897ea73e4e1fce4bba581d6fa832e629d",
+  "performance/sample.mjs": "152815080dadf35574cf0297da257ba5bf789eef",
+  "performance/timings.json": "d613480a5ecbdb29c5ede62dee63c3662b5f4576",
+  "performance/differential.json": "5b33618ba71eaa50d74f9d371c75064dc4f80637",
+  "A/differences.json": "dae5381a0f5b4a49ea2e319d7787ea165c07197f",
+  "performance/varied.json": "6bf9331160d3cfa5fa9c7ac422eb6eb2b8836db2",
+  "ledger-CD.tsv": "d47b2667d320d31e6a06775e49bf19042793bf2a"
+}
