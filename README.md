@@ -2,6 +2,12 @@
 
 A reproducible integration research hub for proof compression, offline recovery and query privacy. The specialist repositories remain the source of truth. This is not a production wallet or a claim of submission readiness.
 
+## Light wallet lab 2
+
+[English quick start](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/tree/b55ed7481a25af7149fcc1c10c7b454f26639528/lab) · [Download the HTML](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/raw/b55ed7481a25af7149fcc1c10c7b454f26639528/lab/index.html) · [All 360 trials](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/blob/b55ed7481a25af7149fcc1c10c7b454f26639528/lab/results.csv) · [Local SDK](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/blob/b55ed7481a25af7149fcc1c10c7b454f26639528/lab/USAGE.md)
+
+Open the file locally to restore real archived proofs, vary the privacy budget and run TypeScript and Wasm benchmarks. Timings for reservation flags and detailed JSON have different contracts. The HTML works without a server or account.
+
 ## Try the offline lab
 
 [Open the English guide](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/tree/847dd211e636eb0ef7af0ffbf1437bb842564a8d/reviewer) · [Download the standalone HTML](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/raw/847dd211e636eb0ef7af0ffbf1437bb842564a8d/reviewer/index.html) · [Review all SDK results](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/blob/847dd211e636eb0ef7af0ffbf1437bb842564a8d/reviewer/summary.txt)
