@@ -1,0 +1,1 @@
+8 Boolean triples and 4 Boolean pairs passed; six Lean statements NOT compiled

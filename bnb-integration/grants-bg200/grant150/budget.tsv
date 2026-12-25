@@ -1,0 +1,7 @@
+milestone	months	hours	rate_USD	request_USD	output	acceptance
+M1	1-2	220	100	22000	Typed SDK and invoice evidence contract	Independent receipt fixtures, unknown finality, no ambiguous auto-allocation
+M2	3-4	260	100	26000	Chain-specific proof and evidence adapters	Separate BSC and opBNB trust assumptions; positive and negative fixtures; independent roots
+M3	5-6	260	100	26000	Compression and query efficiency	Identical restored proofs, whole-transfer bytes and overhead by redundancy; compare baseline
+M4	7-8	260	100	26000	Persistent recovery and privacy controls	Crash and rollback replay versus clean state; observer model; fail closed
+M5	9-10	280	100	28000	Formal models and compatibility/performance suite	Compile selected Lean proofs, audit axioms, map to implementation; 1000 independent acceptance cases target
+M6	11-12	220	100	22000	Open-source release, documentation and external reproduction	License review, versioned package, CLI, at least 3 independent integration/reproduction attempts

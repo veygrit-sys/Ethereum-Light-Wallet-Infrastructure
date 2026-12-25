@@ -1,0 +1,301 @@
+id	parent	domain	question	case	baseline	acceptance	source	wishlist	classification	status
+G150-001	BG200:V01	integration	固定ヘッダと異なるrootで検証を止めることは可能か？	信頼起点	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/1.tsv:34-5	Dev	REUSE_TEST	PENDING
+G150-002	BG200:V02	integration	古いチェックポイントを期限外と判定することは可能か？	信頼起点	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/3.tsv:VCM-06-04	Dev	REUSE_TEST	PENDING
+G150-003	BG200:V03	integration	同一高さの二つのハッシュを別履歴として保持することは可能か？	信頼起点	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/3.tsv:VCP-14-03	Dev	REUSE_TEST	PENDING
+G150-004	BG200:V04	integration	起点未設定なら証明済み表示を禁止することは可能か？	信頼起点	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/7.tsv:XCH-PRIVATE-03-03	Dev	REUSE_TEST	PENDING
+G150-005	BG200:V05	integration	再同期中は旧残高に観測時刻を付けることは可能か？	信頼起点	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/1.tsv:27-4	Dev	REUSE_TEST	PENDING
+G150-006	BG200:V06	integration	存在しない口座と残高ゼロを区別することは可能か？	口座証明	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/3.tsv:VCP-04-01	Dev	REUSE_TEST	PENDING
+G150-007	BG200:V07	integration	storageHash欠落を取得不能とすることは可能か？	口座証明	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/5.tsv:XCH-EVM-02-08	Dev	REUSE_TEST	PENDING
+G150-008	BG200:V08	integration	アカウントとストレージの参照ブロックを揃えることは可能か？	口座証明	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/8.tsv:XCH-SOL-09-03	Dev	REUSE_TEST	PENDING
+G150-009	BG200:V09	integration	未対応RPCで証拠の等級を下げることは可能か？	口座証明	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/4.tsv:XCH-STATE-01-10	Dev	REUSE_TEST	PENDING
+G150-010	BG200:V10	integration	別チェーンのキャッシュ混入を防ぐことは可能か？	口座証明	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/1.tsv:15-1	Dev	REUSE_TEST	PENDING
+G150-011	BG200:V11	integration	失敗レシートを入金から除くことは可能か？	取引照合	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/1.tsv:18-3	Dev	REUSE_TEST	PENDING
+G150-012	BG200:V12	integration	Transferログの発行元を限定することは可能か？	取引照合	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; kb/catalog.tsv:VCP-05-01	Dev	REUSE_TEST	PENDING
+G150-013	BG200:V13	integration	同一取引の二つのログを区別することは可能か？	取引照合	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/3.tsv:VCP-04-01	Dev	REUSE_TEST	PENDING
+G150-014	BG200:V14	integration	ブロック未収録時の判定を保留することは可能か？	取引照合	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/1.tsv:25-2	Dev	REUSE_TEST	PENDING
+G150-015	BG200:V15	integration	残高差だけで請求帰属を決めないことは可能か？	取引照合	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; kb/catalog.tsv:VCL-16-06	Dev	REUSE_TEST	PENDING
+G150-016	BG200:V16	integration	ヘッド停止と通信停止を分けることは可能か？	鮮度	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/1.tsv:32-4	Dev	REUSE_TEST	PENDING
+G150-017	BG200:V17	integration	端末の時計ずれを高さ比較で補うことは可能か？	鮮度	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/3.tsv:VCP-17-05	Dev	REUSE_TEST	PENDING
+G150-018	BG200:V18	integration	確定タグ欠落を明示することは可能か？	鮮度	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; kb/catalog.tsv:VCP-08-02	Dev	REUSE_TEST	PENDING
+G150-019	BG200:V19	integration	取得中のヘッド更新でも同一断面を返すことは可能か？	鮮度	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; kb/catalog.tsv:VCL-07-02	Dev	REUSE_TEST	PENDING
+G150-020	BG200:V20	integration	再開時に期限切れの証拠を隔離することは可能か？	鮮度	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; kb/catalog.tsv:VCM-12-10	Dev	REUSE_TEST	PENDING
+G150-021	BG200:V21	integration	応答上限超過時に部分証拠を破棄することは可能か？	端末制約	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; kb/catalog.tsv:VCP-10-04	Dev	REUSE_TEST	PENDING
+G150-022	BG200:V22	integration	中断した検証から成功通知を出さないことは可能か？	端末制約	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/3.tsv:VCL-10-15	Dev	REUSE_TEST	PENDING
+G150-023	BG200:V23	integration	照会上限で待機中の請求を失わないことは可能か？	端末制約	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/1.tsv:25-4	Dev	REUSE_TEST	PENDING
+G150-024	BG200:V24	integration	低メモリ時に再取得可能なデータだけ捨てることは可能か？	端末制約	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/1.tsv:30-3	Dev	REUSE_TEST	PENDING
+G150-025	BG200:V25	integration	異なるSDK版で証拠等級を保存することは可能か？	端末制約	ヘッダ・口座・レシートの正常例と欠損例	根拠のない検証済み表示0、期待等級と一致	questions.tsv; data/6.tsv:XCH-DAG-08-01	Dev	REUSE_TEST	PENDING
+G150-026	BG200:C01	memory	共通接頭辞の深さ別に共有効果を測ることは可能か？	ノード共有	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:10-1	Dev	REVIEW_DELTA	PENDING
+G150-027	BG200:C02	memory	同一口座の複数スロットをまとめることは可能か？	ノード共有	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:02-1	Dev	REVIEW_DELTA	PENDING
+G150-028	BG200:C03	memory	重複しない枝の辞書費用を算出することは可能か？	ノード共有	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/5.tsv:XCH-EVM-02-09	Dev	REVIEW_DELTA	PENDING
+G150-029	BG200:C04	memory	口座順序で参照番号の長さを減らすことは可能か？	ノード共有	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:02-2	Dev	REVIEW_DELTA	PENDING
+G150-030	BG200:C05	memory	反復口座を一度だけ格納することは可能か？	ノード共有	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/3.tsv:VCT-06-01	Dev	REVIEW_DELTA	PENDING
+G150-031	BG200:C06	memory	単一更新で変化した参照だけ送ることは可能か？	差分伝送	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:22-4	Dev	REVIEW_DELTA	PENDING
+G150-032	BG200:C07	memory	連続更新をまとめて中間状態を省くことは可能か？	差分伝送	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/8.tsv:XCH-SOL-10-05	Dev	REVIEW_DELTA	PENDING
+G150-033	BG200:C08	memory	受信者の基準版ずれで全量へ戻すことは可能か？	差分伝送	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/14.tsv:BFR-GRANT-01	Dev	REVIEW_DELTA	PENDING
+G150-034	BG200:C09	memory	辞書初期化周期の総費用を求めることは可能か？	差分伝送	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/8.tsv:XCH-SOL-08-02	Dev	REVIEW_DELTA	PENDING
+G150-035	BG200:C10	memory	再編成後に無効な共有参照を除くことは可能か？	差分伝送	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:11-2	Dev	REVIEW_DELTA	PENDING
+G150-036	BG200:C11	memory	JSONとバイナリの枠費用を比較することは可能か？	符号化	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/2.tsv:XCH-COMM-07-01	Dev	REVIEW_DELTA	PENDING
+G150-037	BG200:C12	memory	gzip併用時の追加削減を測ることは可能か？	符号化	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/6.tsv:XCH-DAG-08-07	Dev	REVIEW_DELTA	PENDING
+G150-038	BG200:C13	memory	短い参照と固定幅の逆転点を探すことは可能か？	符号化	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:19-5	Dev	REVIEW_DELTA	PENDING
+G150-039	BG200:C14	memory	分割送信時のヘッダ増加を測ることは可能か？	符号化	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:33-3	Dev	REVIEW_DELTA	PENDING
+G150-040	BG200:C15	memory	辞書索引の整列コストを含めることは可能か？	符号化	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/6.tsv:XCH-DAG-08-07	Dev	REVIEW_DELTA	PENDING
+G150-041	BG200:C16	memory	受信順が逆でも元の口座順を戻すことは可能か？	復元制約	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:16-3	Dev	REVIEW_DELTA	PENDING
+G150-042	BG200:C17	memory	欠損チャンクの再送量を抑えることは可能か？	復元制約	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/3.tsv:VCP-09-05	Dev	REVIEW_DELTA	PENDING
+G150-043	BG200:C18	memory	部分復元に必要な辞書範囲を求めることは可能か？	復元制約	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:12-5	Dev	REVIEW_DELTA	PENDING
+G150-044	BG200:C19	memory	メモリ制限下の逐次復元を評価することは可能か？	復元制約	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:16-4	Dev	REVIEW_DELTA	PENDING
+G150-045	BG200:C20	memory	小規模入力で圧縮を省く閾値を求めることは可能か？	復元制約	同一証拠集合1/16/256件の無圧縮版	復元一致と全費用表。復元不能は拒否、増加も報告	questions.tsv; data/1.tsv:06-1	Dev	REVIEW_DELTA	PENDING
+G150-046	BG200:P01	safety	最小単位1不足を未達とすることは可能か？	金額	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; kb/catalog.tsv:VCM-08-04	Pay	REUSE_TEST	PENDING
+G150-047	BG200:P02	safety	1超過を過払いとすることは可能か？	金額	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/1.tsv:37-2	Pay	REUSE_TEST	PENDING
+G150-048	BG200:P03	safety	小数桁不明時に丸めないことは可能か？	金額	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/1.tsv:15-5	Pay	REUSE_TEST	PENDING
+G150-049	BG200:P04	safety	ゼロ送金を決済から外すことは可能か？	金額	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCT-08-01	Pay	REUSE_TEST	PENDING
+G150-050	BG200:P05	safety	安全整数範囲を超えても一致判定を保つことは可能か？	金額	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCP-18-04	Pay	REUSE_TEST	PENDING
+G150-051	BG200:P06	safety	同額同宛先の候補を保留することは可能か？	請求帰属	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/6.tsv:XCH-DAG-08-04	Pay	REUSE_TEST	PENDING
+G150-052	BG200:P07	safety	既出の請求IDで台帳が上書きされないようにすることは可能か？	請求帰属	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCL-08-14	Pay	REUSE_TEST	PENDING
+G150-053	BG200:P08	safety	一つのログを二請求に割り当てないことは可能か？	請求帰属	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCL-14-15	Pay	REUSE_TEST	PENDING
+G150-054	BG200:P09	safety	一請求への別送金を要確認にすることは可能か？	請求帰属	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; kb/catalog.tsv:VCL-12-01	Pay	REUSE_TEST	PENDING
+G150-055	BG200:P10	safety	購入者申告だけで割当を確定しないことは可能か？	請求帰属	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCP-15-01	Pay	REUSE_TEST	PENDING
+G150-056	BG200:P11	safety	同名の別コントラクトを除外することは可能か？	資産識別	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/12.tsv:XCH-CROSS-15-04	Pay	REUSE_TEST	PENDING
+G150-057	BG200:P12	safety	送金先の大文字小文字を正規化することは可能か？	資産識別	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; kb/catalog.tsv:VCL-10-05	Pay	REUSE_TEST	PENDING
+G150-058	BG200:P13	safety	異なるchainIdの入金を除くことは可能か？	資産識別	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/5.tsv:XCH-EVM-05-04	Pay	REUSE_TEST	PENDING
+G150-059	BG200:P14	safety	ネイティブ通貨とラップ資産を分けることは可能か？	資産識別	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCP-10-02	Pay	REUSE_TEST	PENDING
+G150-060	BG200:P15	safety	手数料控除後の実受取額で不足を判定することは可能か？	資産識別	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/1.tsv:32-4	Pay	REUSE_TEST	PENDING
+G150-061	BG200:P16	safety	二回の部分払いの合計を判定することは可能か？	分割入金	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/1.tsv:12-5	Pay	REUSE_TEST	PENDING
+G150-062	BG200:P17	safety	部分払い再送を加算しないことは可能か？	分割入金	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; kb/catalog.tsv:VCP-15-05	Pay	REUSE_TEST	PENDING
+G150-063	BG200:P18	safety	期限後の残額到着を分離することは可能か？	分割入金	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCP-18-01	Pay	REUSE_TEST	PENDING
+G150-064	BG200:P19	safety	異なる通貨を合算しないことは可能か？	分割入金	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/1.tsv:34-5	Pay	REUSE_TEST	PENDING
+G150-065	BG200:P20	safety	一部取消後に不足状態を復元することは可能か？	分割入金	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCL-16-09	Pay	REUSE_TEST	PENDING
+G150-066	BG200:P21	safety	キャンセル済み請求を再開しないことは可能か？	業務状態	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCP-05-04	Pay	REUSE_TEST	PENDING
+G150-067	BG200:P22	safety	返金申請中の追加入金を隔離することは可能か？	業務状態	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCP-18-01	Pay	REUSE_TEST	PENDING
+G150-068	BG200:P23	safety	配送完了を決済だけから推定しないことは可能か？	業務状態	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCT-08-01	Pay	REUSE_TEST	PENDING
+G150-069	BG200:P24	safety	期限と同時刻の入金規則を固定することは可能か？	業務状態	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/1.tsv:29-3	Pay	REUSE_TEST	PENDING
+G150-070	BG200:P25	safety	売上集計から未確定額を分けることは可能か？	業務状態	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/1.tsv:32-2	Pay	REUSE_TEST	PENDING
+G150-071	BG200:P26	safety	二重Webhookの通知回数を抑えることは可能か？	通知	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/3.tsv:VCP-09-05	Pay	REUSE_TEST	PENDING
+G150-072	BG200:P27	safety	順序逆転時に古い状態へ戻さないことは可能か？	通知	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/8.tsv:XCH-SOL-05-05	Pay	REUSE_TEST	PENDING
+G150-073	BG200:P28	safety	通知失敗後に未配信だけ再試行することは可能か？	通知	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/2.tsv:XCH-COMM-05-10	Pay	REUSE_TEST	PENDING
+G150-074	BG200:P29	safety	取消通知を元通知と紐付けることは可能か？	通知	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; data/2.tsv:XCH-COMM-10-09	Pay	REUSE_TEST	PENDING
+G150-075	BG200:P30	safety	購読再登録で処理済みを再配信しないことは可能か？	通知	整数請求台帳と手計算した正常・境界・取消履歴	割当先・残額・保留理由の期待値一致、二重確定0	questions.tsv; kb/catalog.tsv:VCL-17-10	Pay	REUSE_TEST	PENDING
+G150-076	BG200:R01	integration	書込直前の停止から再実行することは可能か？	再起動	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/1.tsv:06-2	Dev	REVIEW_DELTA	PENDING
+G150-077	BG200:R02	integration	書込直後の停止で重複を防ぐことは可能か？	再起動	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/1.tsv:06-2	Dev	REVIEW_DELTA	PENDING
+G150-078	BG200:R03	integration	破損した末尾を切り離すことは可能か？	再起動	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/1.tsv:11-5	Dev	REVIEW_DELTA	PENDING
+G150-079	BG200:R04	integration	未完了ページの先頭へ戻ることは可能か？	再起動	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; kb/catalog.tsv:VCL-18-13	Dev	REVIEW_DELTA	PENDING
+G150-080	BG200:R05	integration	版移行中断で旧形式を保持することは可能か？	再起動	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/3.tsv:VCP-14-03	Dev	REVIEW_DELTA	PENDING
+G150-081	BG200:R06	integration	深さ1の取消を反映することは可能か？	再編成	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/3.tsv:VCP-12-01	Dev	REVIEW_DELTA	PENDING
+G150-082	BG200:R07	integration	保存窓を超える分岐で再同期することは可能か？	再編成	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/6.tsv:XCH-DAG-08-01	Dev	REVIEW_DELTA	PENDING
+G150-083	BG200:R08	integration	再収録時にログ位置の変更を扱うことは可能か？	再編成	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/3.tsv:VCL-14-15	Dev	REVIEW_DELTA	PENDING
+G150-084	BG200:R09	integration	共通祖先不明で確定を止めることは可能か？	再編成	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/5.tsv:XCH-EVM-02-07	Dev	REVIEW_DELTA	PENDING
+G150-085	BG200:R10	integration	複数請求を逆順に巻き戻すことは可能か？	再編成	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/1.tsv:21-2	Dev	REVIEW_DELTA	PENDING
+G150-086	BG200:R11	integration	履歴欠落の開始高さを特定することは可能か？	長期休眠	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/3.tsv:VCP-13-05	Dev	REVIEW_DELTA	PENDING
+G150-087	BG200:R12	integration	古いRPC範囲制限でページを再分割することは可能か？	長期休眠	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/8.tsv:XCH-SOL-08-10	Dev	REVIEW_DELTA	PENDING
+G150-088	BG200:R13	integration	期限切れ請求の履歴も復元することは可能か？	長期休眠	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; kb/catalog.tsv:VCM-12-10	Dev	REVIEW_DELTA	PENDING
+G150-089	BG200:R14	integration	アーカイブ不在をゼロ件と区別することは可能か？	長期休眠	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/3.tsv:VCP-04-01	Dev	REVIEW_DELTA	PENDING
+G150-090	BG200:R15	integration	端末入替後に同期起点を再設定することは可能か？	長期休眠	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/3.tsv:VCP-13-05	Dev	REVIEW_DELTA	PENDING
+G150-091	BG200:R16	integration	帯域低下で取得窓を縮めることは可能か？	同期制御	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/1.tsv:25-5	Dev	REVIEW_DELTA	PENDING
+G150-092	BG200:R17	integration	回線復旧後に未処理を先に取得することは可能か？	同期制御	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/22.tsv:R-FB-13-08	Dev	REVIEW_DELTA	PENDING
+G150-093	BG200:R18	integration	新規入金と過去履歴を公平に処理することは可能か？	同期制御	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/3.tsv:VCP-08-05	Dev	REVIEW_DELTA	PENDING
+G150-094	BG200:R19	integration	複数タブの同時復帰を直列化することは可能か？	同期制御	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/2.tsv:XCH-COMM-10-03	Dev	REVIEW_DELTA	PENDING
+G150-095	BG200:R20	integration	再試行予算超過時に再開位置を残すことは可能か？	同期制御	中断しない逐次再生と各境界での中断	復帰状態一致または欠落明示、黙示的な消失0	questions.tsv; data/2.tsv:XCH-COMM-05-05	Dev	REVIEW_DELTA	PENDING
+G150-096	BG200:D01	safety	照会間隔の固定で注文時刻推定を減らすことは可能か？	RPC観測者	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:17-4	Privacy	REVIEW_DELTA	PENDING
+G150-097	BG200:D02	safety	ダミー比率別に実照会の識別率を測ることは可能か？	RPC観測者	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/8.tsv:XCH-SOL-08-09	Privacy	REVIEW_DELTA	PENDING
+G150-098	BG200:D03	safety	まとめ照会の人数別に対象推定を測ることは可能か？	RPC観測者	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:32-5	Privacy	REVIEW_DELTA	PENDING
+G150-099	BG200:D04	safety	別店舗の同時照会による関連付けを測ることは可能か？	RPC観測者	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; kb/catalog.tsv:VCL-08-10	Privacy	REVIEW_DELTA	PENDING
+G150-100	BG200:D05	safety	再送間隔から端末を識別できる割合を測ることは可能か？	RPC観測者	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/3.tsv:VCP-02-02	Privacy	REVIEW_DELTA	PENDING
+G150-101	BG200:D06	safety	住所を例外ログから除くことは可能か？	ログ最小化	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:27-5	Privacy	REVIEW_DELTA	PENDING
+G150-102	BG200:D07	safety	請求IDを計測イベントから除くことは可能か？	ログ最小化	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; kb/catalog.tsv:VCM-17-08	Privacy	REVIEW_DELTA	PENDING
+G150-103	BG200:D08	safety	問い合わせURLから識別値を除くことは可能か？	ログ最小化	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:06-5	Privacy	REVIEW_DELTA	PENDING
+G150-104	BG200:D09	safety	残高を障害報告から除くことは可能か？	ログ最小化	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; kb/catalog.tsv:VCL-16-06	Privacy	REVIEW_DELTA	PENDING
+G150-105	BG200:D10	safety	テスト用ログの保存期限を検査することは可能か？	ログ最小化	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/3.tsv:VCP-08-03	Privacy	REVIEW_DELTA	PENDING
+G150-106	BG200:D11	safety	支払額のみ開示時の再識別を測ることは可能か？	領収書開示	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; kb/catalog.tsv:VCL-15-05	Privacy	REVIEW_DELTA	PENDING
+G150-107	BG200:D12	safety	時刻の時間単位丸めの効果を測ることは可能か？	領収書開示	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:22-3	Privacy	REVIEW_DELTA	PENDING
+G150-108	BG200:D13	safety	店舗別参照番号の再利用を検出することは可能か？	領収書開示	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:02-3	Privacy	REVIEW_DELTA	PENDING
+G150-109	BG200:D14	safety	配送先を除いた領収書で照合することは可能か？	領収書開示	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/3.tsv:VCT-17-05	Privacy	REVIEW_DELTA	PENDING
+G150-110	BG200:D15	safety	返金証憑で購入明細の露出を防ぐことは可能か？	領収書開示	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/3.tsv:VCL-04-05	Privacy	REVIEW_DELTA	PENDING
+G150-111	BG200:D16	safety	中継停止時に直通へ自動移行しないことは可能か？	経路障害	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:05-3	Privacy	REUSE_PW	PENDING
+G150-112	BG200:D17	safety	バックグラウンド更新にも経路設定を適用することは可能か？	経路障害	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:29-4	Privacy	REUSE_PW	PENDING
+G150-113	BG200:D18	safety	名前解決経路の未確認を明示することは可能か？	経路障害	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; kb/catalog.tsv:VCP-08-02	Privacy	REUSE_PW	PENDING
+G150-114	BG200:D19	safety	補助SDK通信を経路台帳に含めることは可能か？	経路障害	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/14.tsv:BFR-NYM-01	Privacy	REUSE_PW	PENDING
+G150-115	BG200:D20	safety	復帰後の最初の問い合わせを保留することは可能か？	経路障害	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:06-5	Privacy	REUSE_PW	PENDING
+G150-116	BG200:D21	safety	ログアウト時に検索履歴を消去することは可能か？	ローカル保存	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/3.tsv:VCP-07-04	Privacy	REVIEW_DELTA	PENDING
+G150-117	BG200:D22	safety	別店舗間でキャッシュを共有しないことは可能か？	ローカル保存	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:15-1	Privacy	REVIEW_DELTA	PENDING
+G150-118	BG200:D23	safety	期限後の領収書索引を削除することは可能か？	ローカル保存	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; kb/catalog.tsv:VCT-12-05	Privacy	REVIEW_DELTA	PENDING
+G150-119	BG200:D24	safety	バックアップから配送情報を外すことは可能か？	ローカル保存	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/1.tsv:29-4	Privacy	REVIEW_DELTA	PENDING
+G150-120	BG200:D25	safety	権限取消後に過去の表示を止めることは可能か？	ローカル保存	識別子を埋めた模擬注文1000件、対策なしと比較	指定観測者への漏出数と識別率、失敗経路を報告	questions.tsv; data/11.tsv:R-PL-20-08	Privacy	REVIEW_DELTA	PENDING
+G150-121	BG200:Q01	chain	三者中一者の遅延を保留にすることは可能か？	RPC合意	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/3.tsv:VCP-13-03	Dev	REUSE_TEST	PENDING
+G150-122	BG200:Q02	chain	同じ上流を独立票として数えないことは可能か？	RPC合意	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/3.tsv:VCL-03-14	Dev	REUSE_TEST	PENDING
+G150-123	BG200:Q03	chain	高さ不一致を内容不一致から分けることは可能か？	RPC合意	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/3.tsv:VCP-18-02	Dev	REUSE_TEST	PENDING
+G150-124	BG200:Q04	chain	同一高さの分岐を検出することは可能か？	RPC合意	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/3.tsv:VCP-11-01	Dev	REUSE_TEST	PENDING
+G150-125	BG200:Q05	chain	全員一致でも証明済みへ昇格させないことは可能か？	RPC合意	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/7.tsv:XCH-PRIVATE-03-03	Dev	REUSE_TEST	PENDING
+G150-126	BG200:Q06	chain	欠損フィールドをゼロで埋めないことは可能か？	応答品質	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/1.tsv:39-3	Dev	REUSE_TEST	PENDING
+G150-127	BG200:Q07	chain	応答配列をリクエスト識別子で元の順番に並べ直すことは可能か？	応答品質	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; kb/catalog.tsv:VCM-08-05	Dev	REUSE_TEST	PENDING
+G150-128	BG200:Q08	chain	重複応答IDを隔離することは可能か？	応答品質	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/5.tsv:XCH-EVM-02-05	Dev	REUSE_TEST	PENDING
+G150-129	BG200:Q09	chain	レート制限と空応答を区別することは可能か？	応答品質	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/3.tsv:VCP-04-01	Dev	REUSE_TEST	PENDING
+G150-130	BG200:Q10	chain	切断後の遅着応答を無視することは可能か？	応答品質	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/3.tsv:VCL-14-03	Dev	REUSE_TEST	PENDING
+G150-131	BG200:Q11	chain	切替先のネットワークを再確認することは可能か？	切替	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; kb/catalog.tsv:VCL-09-07	Dev	REUSE_TEST	PENDING
+G150-132	BG200:Q12	chain	頻繁な切替を待機時間で減らすことは可能か？	切替	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/1.tsv:29-1	Dev	REUSE_TEST	PENDING
+G150-133	BG200:Q13	chain	遅延外れ値で接続先を再評価することは可能か？	切替	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; kb/catalog.tsv:VCL-12-01	Dev	REUSE_TEST	PENDING
+G150-134	BG200:Q14	chain	提供元別の取得上限を適用することは可能か？	切替	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; kb/catalog.tsv:VCL-13-01	Dev	REUSE_TEST	PENDING
+G150-135	BG200:Q15	chain	異なる取得元のデータに出典を付けることは可能か？	切替	3提供元の応答と1取得元のみの対照	誤った確定0、未判定数・待ち時間を併記	questions.tsv; data/2.tsv:XCH-COMM-06-09	Dev	REUSE_TEST	PENDING
+G150-136	BG200:A01	adoption	単発上限を超える提案を拒否することは可能か？	支出制限	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; kb/catalog.tsv:VCT-17-04	AI	REUSE_TEST	PENDING
+G150-137	BG200:A02	adoption	日次境界で予算を更新することは可能か？	支出制限	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; kb/catalog.tsv:VCL-17-11	AI	REUSE_TEST	PENDING
+G150-138	BG200:A03	adoption	未処理予約分を残枠から引くことは可能か？	支出制限	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; data/1.tsv:07-5	AI	REUSE_TEST	PENDING
+G150-139	BG200:A04	adoption	同時提案でも上限を守ることは可能か？	支出制限	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; kb/catalog.tsv:VCL-13-01	AI	REUSE_TEST	PENDING
+G150-140	BG200:A05	adoption	通貨別に残額を管理することは可能か？	支出制限	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; data/3.tsv:VCP-03-05	AI	REUSE_TEST	PENDING
+G150-141	BG200:A06	adoption	承認後に宛先が変われば保留することは可能か？	承認管理	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; data/6.tsv:XCH-DAG-08-04	AI	REUSE_TEST	PENDING
+G150-142	BG200:A07	adoption	委任期限切れを拒否することは可能か？	承認管理	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; kb/catalog.tsv:VCL-05-07	AI	REUSE_TEST	PENDING
+G150-143	BG200:A08	adoption	許可対象外の店舗を除くことは可能か？	承認管理	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; kb/catalog.tsv:VCL-19-10	AI	REUSE_TEST	PENDING
+G150-144	BG200:A09	adoption	承認取消を待機列に伝播することは可能か？	承認管理	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; data/1.tsv:36-5	AI	REUSE_TEST	PENDING
+G150-145	BG200:A10	adoption	不明な操作を手動審査へ送ることは可能か？	承認管理	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; data/3.tsv:VCP-16-01	AI	REUSE_TEST	PENDING
+G150-146	BG200:A11	adoption	提案と承認者を追跡することは可能か？	監査	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; kb/catalog.tsv:VCL-18-01	AI	REUSE_TEST	PENDING
+G150-147	BG200:A12	adoption	拒否理由を規則番号で残すことは可能か？	監査	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; data/1.tsv:10-3	AI	REUSE_TEST	PENDING
+G150-148	BG200:A13	adoption	同じ提案の再処理を防ぐことは可能か？	監査	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; kb/catalog.tsv:VCL-16-15	AI	REUSE_TEST	PENDING
+G150-149	BG200:A14	adoption	適用規則の版を再現することは可能か？	監査	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; data/3.tsv:VCL-06-09	AI	REUSE_TEST	PENDING
+G150-150	BG200:A15	adoption	見積と実際の費用差を記録することは可能か？	監査	模擬支出規則と許可・拒否・境界提案	規則表との不一致0、実送信なし	questions.tsv; data/1.tsv:10-2	AI	REUSE_TEST	PENDING
+G150-151	BG200:X01	chain	BSCとopBNBの同一アドレスを分離することは可能か？	ネットワーク境界	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/4.tsv:XCH-STATE-09-01	Pay	REUSE_TEST	PENDING
+G150-152	BG200:X02	chain	両網の同じ取引IDを別管理することは可能か？	ネットワーク境界	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/3.tsv:VCP-17-02	Pay	REUSE_TEST	PENDING
+G150-153	BG200:X03	chain	設定切替時に購読先を再作成することは可能か？	ネットワーク境界	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/7.tsv:XCH-PRIVATE-03-06	Pay	REUSE_TEST	PENDING
+G150-154	BG200:X04	chain	テスト網観測を本番集計から除くことは可能か？	ネットワーク境界	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/3.tsv:VCL-10-06	Pay	REUSE_TEST	PENDING
+G150-155	BG200:X05	chain	片側停止時に他方を継続することは可能か？	ネットワーク境界	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/1.tsv:05-3	Pay	REUSE_TEST	PENDING
+G150-156	BG200:X06	chain	L2収録とL1反映を別表示することは可能か？	確定意味論	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/1.tsv:32-1	Pay	REUSE_TEST	PENDING
+G150-157	BG200:X07	chain	L1遅延時に完了を保留することは可能か？	確定意味論	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/6.tsv:XCH-DAG-08-04	Pay	REUSE_TEST	PENDING
+G150-158	BG200:X08	chain	L2再取得時の状態後退を表示することは可能か？	確定意味論	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/1.tsv:24-1	Pay	REUSE_TEST	PENDING
+G150-159	BG200:X09	chain	未対応の確定段階をunknownにすることは可能か？	確定意味論	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; kb/catalog.tsv:VCL-10-10	Pay	REUSE_TEST	PENDING
+G150-160	BG200:X10	chain	両層の参照高さを別記することは可能か？	確定意味論	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/3.tsv:VCP-16-04	Pay	REUSE_TEST	PENDING
+G150-161	BG200:X11	chain	網別小数桁を独立管理することは可能か？	資産対応	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/3.tsv:VCP-03-05	Pay	REUSE_TEST	PENDING
+G150-162	BG200:X12	chain	対応する資産がない場合に換算を停止することは可能か？	資産対応	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; kb/catalog.tsv:VCL-11-12	Pay	REUSE_TEST	PENDING
+G150-163	BG200:X13	chain	ブリッジ途中の残高を二重加算しないことは可能か？	資産対応	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/7.tsv:XCH-PRIVATE-10-09	Pay	REUSE_TEST	PENDING
+G150-164	BG200:X14	chain	移行前後のトークン版を区別することは可能か？	資産対応	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; kb/catalog.tsv:VCP-15-04	Pay	REUSE_TEST	PENDING
+G150-165	BG200:X15	chain	複数経路の到着を単一請求に関連付けることは可能か？	資産対応	56と204の模擬履歴を独立再生した台帳	誤帰属0、欠落時の保留と理由が一致	questions.tsv; data/1.tsv:25-5	Pay	REUSE_TEST	PENDING
+G150-166	BG200:F01	formal	ログ集合への再挿入が冪等となるか？	状態不変量	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; kb/catalog.tsv:VCL-17-05	Dev	REVIEW_DELTA	PENDING
+G150-167	BG200:F02	formal	互いに独立な請求更新が可換となるか？	状態不変量	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/3.tsv:VCL-01-06	Dev	REVIEW_DELTA	PENDING
+G150-168	BG200:F03	formal	確定前に出荷許可へ遷移しないか？	状態不変量	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/3.tsv:VCL-08-15	Dev	REVIEW_DELTA	PENDING
+G150-169	BG200:F04	formal	取消後に要審査を維持するか？	状態不変量	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/3.tsv:VCP-20-03	Dev	REVIEW_DELTA	PENDING
+G150-170	BG200:F05	formal	未知状態から自動承認に到達しないか？	状態不変量	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; kb/catalog.tsv:VCP-15-02	Dev	REVIEW_DELTA	PENDING
+G150-171	BG200:F06	formal	入金割当総額が受取総額以下となるか？	保存則	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/1.tsv:34-5	Dev	REVIEW_DELTA	PENDING
+G150-172	BG200:F07	formal	取消と元入金の和がゼロとなるか？	保存則	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/2.tsv:XCH-COMM-06-05	Dev	REVIEW_DELTA	PENDING
+G150-173	BG200:F08	formal	分割順で残額が変化しないか？	保存則	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/3.tsv:VCL-04-05	Dev	REVIEW_DELTA	PENDING
+G150-174	BG200:F09	formal	過払い時にも未払残額が非負となるか？	保存則	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/1.tsv:34-5	Dev	REVIEW_DELTA	PENDING
+G150-175	BG200:F10	formal	保留解除で予算総額を保存するか？	保存則	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/6.tsv:XCH-DAG-08-01	Dev	REVIEW_DELTA	PENDING
+G150-176	BG200:F11	formal	有限回の再試行で停止するか？	停止性	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; kb/catalog.tsv:VCL-20-15	Dev	REVIEW_DELTA	PENDING
+G150-177	BG200:F12	formal	進捗するページ走査が終端に達するか？	停止性	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/1.tsv:37-2	Dev	REVIEW_DELTA	PENDING
+G150-178	BG200:F13	formal	有限履歴の逆順復元が停止するか？	停止性	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; kb/catalog.tsv:VCL-20-15	Dev	REVIEW_DELTA	PENDING
+G150-179	BG200:F14	formal	公平な待機列で各請求が処理されるか？	停止性	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/3.tsv:VCP-03-01	Dev	REVIEW_DELTA	PENDING
+G150-180	BG200:F15	formal	依存のない通知列が枯渇するか？	停止性	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/1.tsv:20-2	Dev	REVIEW_DELTA	PENDING
+G150-181	BG200:F16	formal	Map検索と逐次検索が同じ請求を返すか？	実装対応	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; kb/catalog.tsv:VCL-08-09	Dev	REVIEW_DELTA	PENDING
+G150-182	BG200:F17	formal	整列索引の二分探索が完全となるか？	実装対応	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/2.tsv:XCH-COMM-06-04	Dev	REVIEW_DELTA	PENDING
+G150-183	BG200:F18	formal	直列化往復で最小単位を保存するか？	実装対応	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/6.tsv:XCH-DAG-08-01	Dev	REVIEW_DELTA	PENDING
+G150-184	BG200:F19	formal	独立なログの並列処理が直列化可能となるか？	実装対応	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/1.tsv:16-3	Dev	REVIEW_DELTA	PENDING
+G150-185	BG200:F20	formal	参照実装と最適化版の観測列が一致するか？	実装対応	有限2請求・3イベントから任意長へ、前提を明記	最小反例またはLean証明と公理監査、有限試験だけは保留	questions.tsv; data/1.tsv:32-5	Dev	REVIEW_DELTA	PENDING
+G150-186	BG200:B01	speed	評価項目「索引構築時間を比較する」について、どの入力条件で優劣が変わるか？	速度	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/8.tsv:XCH-SOL-08-08	Dev	REUSE_TEST	PENDING
+G150-187	BG200:B02	speed	評価項目「照合スループットを比較する」について、どの入力条件で優劣が変わるか？	速度	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/1.tsv:03-5	Dev	REUSE_TEST	PENDING
+G150-188	BG200:B03	speed	評価項目「重複率別のp95遅延を比較する」について、どの入力条件で優劣が変わるか？	速度	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/3.tsv:VCT-09-02	Dev	REUSE_TEST	PENDING
+G150-189	BG200:B04	speed	評価項目「大量の未登録IDで検索時間を比較する」について、どの入力条件で優劣が変わるか？	速度	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/8.tsv:XCH-SOL-08-08	Dev	REUSE_TEST	PENDING
+G150-190	BG200:B05	speed	評価項目「店舗の偏りによるp99変化を測る」について、どの入力条件で優劣が変わるか？	速度	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/2.tsv:XCH-COMM-04-02	Dev	REUSE_TEST	PENDING
+G150-191	BG200:B06	speed	評価項目「ピークRSSを比較する」について、どの入力条件で優劣が変わるか？	資源	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/1.tsv:37-2	Dev	REUSE_TEST	PENDING
+G150-192	BG200:B07	speed	評価項目「請求一件当たりの永続化容量を比較する」について、どの入力条件で優劣が変わるか？	資源	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/1.tsv:28-2	Dev	REUSE_TEST	PENDING
+G150-193	BG200:B08	speed	評価項目「監査ログ圧縮後の容量を比較する」について、どの入力条件で優劣が変わるか？	資源	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/3.tsv:VCT-09-02	Dev	REUSE_TEST	PENDING
+G150-194	BG200:B09	speed	評価項目「同期一回のRPC呼出数を比較する」について、どの入力条件で優劣が変わるか？	資源	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/8.tsv:XCH-SOL-08-08	Dev	REUSE_TEST	PENDING
+G150-195	BG200:B10	speed	評価項目「再起動時の読込バイト数を比較する」について、どの入力条件で優劣が変わるか？	資源	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/0.tsv:PW-A02-09-08	Dev	REUSE_TEST	PENDING
+G150-196	BG200:B11	speed	評価項目「最小サンプルの依存数を測る」について、どの入力条件で優劣が変わるか？	導入	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/1.tsv:33-1	Dev	REUSE_TEST	PENDING
+G150-197	BG200:B12	speed	評価項目「初回照合までの操作数を比較する」について、どの入力条件で優劣が変わるか？	導入	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/14.tsv:BFR-NYM-05	Dev	REUSE_TEST	PENDING
+G150-198	BG200:B13	speed	評価項目「ブラウザ配布サイズを比較する」について、どの入力条件で優劣が変わるか？	導入	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/1.tsv:27-2	Dev	REUSE_TEST	PENDING
+G150-199	BG200:B14	speed	評価項目「バージョン更新時の修正箇所数を測る」について、どの入力条件で優劣が変わるか？	導入	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/6.tsv:XCH-DAG-08-07	Dev	REUSE_TEST	PENDING
+G150-200	BG200:B15	speed	評価項目「オフライン試験の再現率を測る」について、どの入力条件で優劣が変わるか？	導入	素朴版と提案版、同一入力・同一環境3回以上	結果同一を先に確認し生値・中央値と退行を記録	questions.tsv; data/4.tsv:XCH-STATE-08-04	Dev	REUSE_TEST	PENDING
+G150-201	BG24:B01	integration	BSCとopBNBの合成応答を交互に読むとき共有キャッシュで別網の結果を混入させないか	同じ高さと口座、異なる網・確定条件、空の値と未取得を交互に投入	網別に隔離した個別照会と統合キャッシュを比較	確定・不明・不存在の相違0件、網別の再取得数を報告	bg24.md:BG-B01	Dev	REUSE_BG24	PENDING
+G150-202	BG24:B02	integration	再試行とプライバシー用の追加通信を含めても30%削減できる領域はどこか	各条件で合成1万照会を共有率0・50・90%、冷温キャッシュ、再試行率0・10%で再生	同一保護条件の個別取得と共有取得の全送受信バイトを比較	判定差0件が前提。1−共有量/個別量とp95、最大RSS、30%未達域を層別報告。分母0は対象外	bg24.md:BG-B02	Dev	REUSE_BG24	PENDING
+G150-203	BG24:B03	integration	復帰処理の途中で保存容量を超えたとき前回の整合点を保持できるか	容量を更新必要量の直前・同値・直後に設定し各書込段階で停止	全履歴再生と再起動後の確定接頭辞を比較	旧または新の完全な版だけを採用。途中版公開0件、再取得量と最大一時容量を測る	bg24.md:BG-B03	Dev	REUSE_BG24	PENDING
+G150-204	BG24:B04	integration	停止前に発行済みの要求が後から完了した時、保護率の分母を正しく確定できるか	模擬経路停止、未完了0〜3件、ログ欠番0〜2件、台帳外件数上限既知・不明	送信側完全台帳を正解にSDKログのみの推定と比較	既知上限時は真値を含む区間を返す。上限不明時は非自明な下限を断定しない。空集合は別記	bg24.md:BG-B04	Dev	REUSE_BG24	PENDING
+G150-205	BG24:B05	integration	固定モデルの前処理版と欠測表現が異なる判定を同一結果と誤認しないか	固定整数分類器、欠測・実値0、二つの丸め規則と閾値前後	入力仕様を固定した参照計算と検証APIを比較	版違い・欠測規則不明は保留、有効入力の分類差0件。原入力のログ出力0件	bg24.md:BG-B05	Dev	REUSE_BG24	PENDING
+G150-206	BG24:B06	integration	推論入力を記録しなくても診断出力から機微区分が判別されるか	各区分同数の合成データ、同一公開結果の組で理由コードと出力長を記録	公開結果だけと診断付きの最頻分類を独立試験集合で比較	推定正答率の増分と区分別件数を報告。出力を固定する対照で増分0を確認。同率は固定順、時間は対象外	bg24.md:BG-B06	Dev	REUSE_BG24	PENDING
+G150-207	BG24:A01	safety	業務別の信用推定は同一組織の反復依頼で過信を招くか	独立顧客1・5・20社と別の評価用顧客、成功率既知の合成履歴で一社の記録を100倍に複製	件数比と組織等重みの予測を未使用顧客で比較	同一業務IDを除外し組織別集約後に同一記録の複製で値が変わらない。未観測は保留、Brier値と保留率を併記	Ethereum-research.md:BG-A01	Dev	REUSE_BG24	PENDING
+G150-208	BG24:A02	safety	取消と受領が競合する時にSDKとMCPの判定理由を一致させられるか	予算超過、取消前後、同時刻で順序番号あり・なし、期限端点	独立に作った権限決定表と両経路のJSONを照合	実行前取消と超過は拒否、順序不明は保留。判定と理由の不一致0件	Ethereum-research.md:BG-A02	Dev	REUSE_BG24	PENDING
+G150-209	BG24:A03	safety	記憶の移行途中で参照権が失効した場合に旧環境のキャッシュを再公開しないか	Greenfield模擬版v1・v2、移行の読取後と公開直前に失効、確認不能も注入	読取時のみ確認と公開時再確認を比較	失効後と確認不能時の新規公開0件、有効時は指定版だけを返す。過去の受領済みデータは対象外	Ethereum-research.md:BG-A03	Dev	REUSE_BG24	PENDING
+G150-210	BG24:A04	safety	異議期限満了と配送の受領確認を別々に復元できるか	受領なし・肯定・否認と端末記録の一致・矛盾、期限前後	契約上の決済状態と配送事実の二軸正解表を作り単一完了フラグと比較	無回答を受領済みにしない。矛盾は要審査、明示受領かつ矛盾なしは確認済み	Ethereum-research.md:BG-A04	Dev	REUSE_BG24	PENDING
+G150-211	BG24:A05	safety	判定保存と通知の間の停止で第三者が同じ理由を再生できるか	同一依頼で保存前・保存後・応答後に停止、再起動時に規則版を更新	現在規則での再計算と初回確定版からの再生を比較	確定済みの理由と証跡版の変化0件、未確定は未確定と返す。通知の再試行回数も記録	Ethereum-research.md:BG-A05	Dev	REUSE_BG24	PENDING
+G150-212	BG24:A06	safety	異議を期限直前に受理し監査記録が遅着した時、どの時点まで判断を保留すべきか	受理時刻を期限の前・同時・後、証跡の到着順を反転、欠番あり	期限未満を有効とする受理台帳と到着順処理を比較	欠番時は保留、完全収集後は受理台帳と全件一致。遅延と保留数を出す	Ethereum-research.md:BG-A06	Dev	REUSE_BG24	PENDING
+G150-213	BG24:D01	formal	再投資された報酬を手数料と二重に数えず利回りを分解できるか	合成30日、元本変動、報酬再投資、入出金、欠測日を含む	由来付き台帳と残高差のみの推定を比較	完全データで手数料・金利・報酬の金額差0。元本0と由来欠測は率の確定を保留	Ethereum-research.md:BG-D01	DeFi	REUSE_BG24	PENDING
+G150-214	BG24:D02	formal	同じ流動性を共有する複数ポジションの一括退出で価格影響を過小評価するか	合成2経路、共有プール0・1、退出額を準備金の1・5・20%に設定	固定順の逐次残高更新と各経路の独立見積を比較	定積型、同じ手数料・整数丸めで逐次参照と差0、独立見積の偏りと未充足量を別記	Ethereum-research.md:BG-D02	DeFi	REUSE_BG24	PENDING
+G150-215	BG24:D03	formal	監視停止を正常時間として数えずに異常検知の成績を比較できるか	正解区間既知の価格列に短期急変、長期乖離、欠測を重ねる	固定閾値と移動中央値を同一試験列で比較、事前区間だけで設定	観測可能な正常時点を分母に誤警報率を算出。全異常の見逃し、欠測率、検知遅延を併記。空分母はNA	Ethereum-research.md:BG-D03	DeFi	REUSE_BG24	PENDING
+G150-216	BG24:D04	formal	RWA報告と予測市場の判定で後日訂正を過去時点に混入させずに再生できるか	公表日と対象日が異なる2版、締切同時と翌日訂正、出所欠落	公表時刻と取得時刻がともに締切以前の版だけを使う参照表と最新版を比較	将来情報混入0件、根拠なしは保留。両分野の訂正による変更率を別集計	Ethereum-research.md:BG-D04	DeFi	REUSE_BG24	PENDING
+G150-217	BG24:D05	formal	新規案件の審査で同じ一次資料の転載により根拠の充足度が膨らむか	一次資料1〜3件、転載0〜10件、出所不明と矛盾する訂正	URL数と原資料別の必須項目充足率を比較	転載追加だけでは充足率不変、矛盾項目は未確定。正解付き資料の欠落率も出す	Ethereum-research.md:BG-D05	DeFi	REUSE_BG24	PENDING
+G150-218	BG24:D06	formal	上限付き比例配分で分割応募が同じ参加者の超過配分を生むか	合成参加者3〜6人、既知の同一主体につき1〜3口、供給不足・余剰・端数同率	主体別に合算して上限適用後に最大剰余法で残余再配分し同率は主体ID順にする整数参照表と口別配分を比較	主体上限超過0、配分と未配分の和が供給量に一致、同じ総申込量の分割で不変。未知主体は対象外	Ethereum-research.md:BG-D06	DeFi	REUSE_BG24	PENDING
+G150-219	BG24:C01	adoption	複数請求への部分入金と返金が月をまたぐ場合に締め済み残高を再現できるか	2請求、3入金、部分返金と翌月訂正、同じ通知を再送	独立した複式仕訳表とイベント再生を比較	月末時点の再現差と通貨別貸借差0、翌月訂正が前月を上書きしない	Veygrit-Research.md:BG-C01	Pay	REUSE_BG24	PENDING
+G150-220	BG24:C02	adoption	端数を含む外貨給与を分割出力したときページ境界で配賦額が変わるか	3・101人、同率端数、最小通貨単位0桁・2桁、ページ長1・10・全件	全件で最大剰余法を適用し同率は不変ID順、ページ別計算と比較	提案処理で総額差0かつ個人別結果が全件版と一致。丸め前の保存則だけで済ませない	Veygrit-Research.md:BG-C02	Pay	REUSE_BG24	PENDING
+G150-221	BG24:C03	adoption	閲覧期限後に再開された会計CSVから権限外の行や集計値が出ないか	給与3部門、出力中の役割変更と再開、途中ファイルを含む	現権限での再生成と開始時権限を固定した処理を比較	失効後の新規出力に禁止列・行・対象外合計0件。有効者には対象全件。既取得分は除外	Veygrit-Research.md:BG-C03	Pay	REUSE_BG24	PENDING
+G150-222	BG24:C04	adoption	見積レートが有効でも基準価格が古いとき乖離警告をどう区別するか	模擬JPY/USD、価格年齢59・60・61秒、乖離99・100・101bpと欠測	年齢60秒未満、絶対乖離100bp以上で警告とする正解表と比較	期限外・欠測・基準値0は判定不能。有効域は一致率100%。誤警報と保留を分離	Veygrit-Research.md:BG-C04	Pay	REUSE_BG24	PENDING
+G150-223	BG24:C05	adoption	換算見積の期限と入金確定が逆順に届くとき再見積で元通貨額が変わらないか	確定時刻を期限の直前・同時・直後に設定し通知を遅延・重複	期限未満の確定だけを採用する整数台帳と到着時刻基準を比較	期限外は再見積待ち、元通貨の入金差0、旧版と新版の同時適用0件	Veygrit-Research.md:BG-C05	Pay	REUSE_BG24	PENDING
+G150-224	BG24:C06	adoption	会計監査用レシートを複数結合したとき非公開部門の給与総額を一意に推定できるか	合成3部門各0〜5単位、単独集計と重なる2集計を同じ監査者に開示。全部門計と公開2部門の合計を組にする	全列挙で観測に一致する非公開額の候補数を比較	新たに一意になる割合と集計抑制後の残数を報告。候補0は不整合として別計上	Veygrit-Research.md:BG-C06	Pay	REUSE_BG24	PENDING
+G150-225	BFR-GRANT-01	integration	rootと網IDの一致条件をAPI型に明示	独立した根を入力する契約	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-226	BFR-GRANT-01	integration	証拠の由来を別フィールドに保持	独立した根を入力する契約	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-227	BFR-GRANT-01	integration	未認証rootで検証済み0	独立した根を入力する契約	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-228	BFR-GRANT-01	integration	根更新の互換性テスト	独立した根を入力する契約	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-229	BFR-GRANT-04	integration	固定コミットのモジュール読込	専門SDKとの受渡	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-230	BFR-GRANT-04	integration	正規化の往復損失を確認	専門SDKとの受渡	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-231	BFR-GRANT-04	integration	外部依存が欠けた際に明示停止	専門SDKとの受渡	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-232	BFR-GRANT-04	integration	公開API一覧と互換性表	専門SDKとの受渡	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-233	BG24:B01	integration	状態証明と請求のchain識別を比較	台帳の網別情報分離	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-234	BG24:B01	integration	異なる確定根で証明共有を拒否	台帳の網別情報分離	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-235	BG24:B01	integration	仕様版変更時にキャッシュ失効	台帳の網別情報分離	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-236	BG24:B01	integration	上流の改版差分を検知	台帳の網別情報分離	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-237	BG24:B02	speed	重複率を事前推定する費用測定	同一要求共有の運用費用	親IDの固定入力・既存参照計算と比較	同一入力・正解一致を前提に時間とRSSを冷温別に3回以上記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-238	BG24:B02	speed	共有索引構築込み損益分岐	同一要求共有の運用費用	親IDの固定入力・既存参照計算と比較	同一入力・正解一致を前提に時間とRSSを冷温別に3回以上記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-239	BG24:B02	speed	要求偏り時の公平性測定	同一要求共有の運用費用	親IDの固定入力・既存参照計算と比較	同一入力・正解一致を前提に時間とRSSを冷温別に3回以上記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-240	BG24:B02	speed	低重複時の最適化停止閾値	同一要求共有の運用費用	親IDの固定入力・既存参照計算と比較	同一入力・正解一致を前提に時間とRSSを冷温別に3回以上記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-241	BG200:B02	speed	分布別の候補率と処理速度の同時報告	新版バッチ処理の計測	親IDの固定入力・既存参照計算と比較	同一入力・正解一致を前提に時間とRSSを冷温別に3回以上記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-242	BG200:B02	speed	小口店舗と大口店舗の待ち時間比較	新版バッチ処理の計測	親IDの固定入力・既存参照計算と比較	同一入力・正解一致を前提に時間とRSSを冷温別に3回以上記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-243	BG200:B02	speed	複数トークンの正規化費用	新版バッチ処理の計測	親IDの固定入力・既存参照計算と比較	同一入力・正解一致を前提に時間とRSSを冷温別に3回以上記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-244	BG200:B02	speed	取消集中時の処理遅延	新版バッチ処理の計測	親IDの固定入力・既存参照計算と比較	同一入力・正解一致を前提に時間とRSSを冷温別に3回以上記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-245	BFR-GRANT-02	memory	同一文字列辞書で完全な復元	証拠共有辞書の契約	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-246	BFR-GRANT-02	memory	辞書全量と参照索引のバイト測定	証拠共有辞書の契約	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-247	BFR-GRANT-02	memory	範囲外索引の拒否試験	証拠共有辞書の契約	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-248	BFR-GRANT-02	memory	gzipとの差分と併用費用	証拠共有辞書の契約	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-249	BG24:B02	memory	欠測と再取得の総費用	取得バイト総費用	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-250	BG24:B02	memory	空の要求集合の扱い	取得バイト総費用	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-251	BG24:B02	memory	辞書上限到達時の退避量	取得バイト総費用	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-252	BG24:B02	memory	異なる観測者間で共有禁止の費用	取得バイト総費用	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-253	BG24:B03	memory	旧版と新版の同時保持容量	復旧保存領域	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-254	BG24:B03	memory	復旧ログの最大伸長量	復旧保存領域	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-255	BG24:B03	memory	破損時の再取得量	復旧保存領域	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-256	BG24:B03	memory	圧縮済み記録の索引上限	復旧保存領域	親IDの固定入力・既存参照計算と比較	全送受信量・最大保持量と復元一致を記録、退行も報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-257	BG200:X06	chain	仕様引用と取得源の版記録	BSC/opBNB確定条件	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-258	BG200:X06	chain	L2収録のみの例を保留	BSC/opBNB確定条件	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-259	BG200:X06	chain	異なる根の同一高さを拒否	BSC/opBNB確定条件	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-260	BG200:X06	chain	ネットワーク別証拠欠落の件数分離	BSC/opBNB確定条件	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-261	BG200:Q02	chain	依存グラフの同一上流を1票にする	独立ソース評価	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-262	BG200:Q02	chain	ソース情報不明を確定に使わない	独立ソース評価	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-263	BG200:Q02	chain	欠落した群を再評価	独立ソース評価	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-264	BG200:Q02	chain	中間代理の追加で根拠が増えない試験	独立ソース評価	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-265	BG24:B01	formal	キー同値の反射性	隔離の一般性	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-266	BG24:B01	formal	キー同値と網IDの含意	隔離の一般性	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-267	BG24:B01	formal	更新対象外の保持	隔離の一般性	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-268	BG24:B01	formal	異なる根の共有禁止の仮定監査	隔離の一般性	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-269	BG200:F01	formal	集合への挿入冪等性	重複と取消のモデル	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-270	BG200:F01	formal	取消フラグの単調性	重複と取消のモデル	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-271	BG200:F01	formal	取消の観測順序不変性	重複と取消のモデル	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-272	BG200:F01	formal	実装の固定断面への対応表	重複と取消のモデル	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-273	BG24:B04	formal	空分母の定義域	欠測の下限	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-274	BG24:B04	formal	下限上限の順序	欠測の下限	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-275	BG24:B04	formal	欠測増加時の区間包含	欠測の下限	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-276	BG24:B04	formal	既存Lean補題との仮定対応	欠測の下限	親IDの固定入力・既存参照計算と比較	仮定・命題・反例を明記しLeanコンパイルと公理監査または未確認を記録	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-277	BG200:V04	oss	同じレシートJSONで取得依存性を記述	viemと比較	親IDの固定入力・既存参照計算と比較	対象版・同一入力・出力差と適用範囲を記録、未対応を明示	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-278	BG200:V04	oss	応答欠落時の判定比較	viemと比較	親IDの固定入力・既存参照計算と比較	対象版・同一入力・出力差と適用範囲を記録、未対応を明示	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-279	BG200:V04	oss	確認数と確定性を分離	viemと比較	親IDの固定入力・既存参照計算と比較	対象版・同一入力・出力差と適用範囲を記録、未対応を明示	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-280	BG200:V04	oss	同一バージョンの再現手順	viemと比較	親IDの固定入力・既存参照計算と比較	対象版・同一入力・出力差と適用範囲を記録、未対応を明示	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-281	BG200:P06	oss	同一宛先2請求で双方の帰属規則を比較	Request Networkと比較	親IDの固定入力・既存参照計算と比較	対象版・同一入力・出力差と適用範囲を記録、未対応を明示	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-282	BG200:P06	oss	同額の別資産の区別	Request Networkと比較	親IDの固定入力・既存参照計算と比較	対象版・同一入力・出力差と適用範囲を記録、未対応を明示	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-283	BG200:P06	oss	再実行後の請求状態	Request Networkと比較	親IDの固定入力・既存参照計算と比較	対象版・同一入力・出力差と適用範囲を記録、未対応を明示	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-284	BG200:P06	oss	導入依存関係とライセンス一覧	Request Networkと比較	親IDの固定入力・既存参照計算と比較	対象版・同一入力・出力差と適用範囲を記録、未対応を明示	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-285	BFR-GRANT-06	adoption	SDKの独立利用手順	公共財の納品準備	親IDの固定入力・既存参照計算と比較	再現コマンド、入力・期待値、失敗時の扱いを記録	parent reference	Pay	ACCEPTANCE_SUBTASK	PENDING
+G150-286	BFR-GRANT-06	adoption	CLIで入力と出力を固定	公共財の納品準備	親IDの固定入力・既存参照計算と比較	再現コマンド、入力・期待値、失敗時の扱いを記録	parent reference	Pay	ACCEPTANCE_SUBTASK	PENDING
+G150-287	BFR-GRANT-06	adoption	第三者が再現する費用記録	公共財の納品準備	親IDの固定入力・既存参照計算と比較	再現コマンド、入力・期待値、失敗時の扱いを記録	parent reference	Pay	ACCEPTANCE_SUBTASK	PENDING
+G150-288	BFR-GRANT-06	adoption	障害報告と互換性維持の手順	公共財の納品準備	親IDの固定入力・既存参照計算と比較	再現コマンド、入力・期待値、失敗時の扱いを記録	parent reference	Pay	ACCEPTANCE_SUBTASK	PENDING
+G150-289	BG24:C02	adoption	整数残差の独立参照例	加盟店・給与の検収	親IDの固定入力・既存参照計算と比較	再現コマンド、入力・期待値、失敗時の扱いを記録	parent reference	Pay	ACCEPTANCE_SUBTASK	PENDING
+G150-290	BG24:C02	adoption	ページによる配賦変化比較	加盟店・給与の検収	親IDの固定入力・既存参照計算と比較	再現コマンド、入力・期待値、失敗時の扱いを記録	parent reference	Pay	ACCEPTANCE_SUBTASK	PENDING
+G150-291	BG24:C02	adoption	APIのみの導入例	加盟店・給与の検収	親IDの固定入力・既存参照計算と比較	再現コマンド、入力・期待値、失敗時の扱いを記録	parent reference	Pay	ACCEPTANCE_SUBTASK	PENDING
+G150-292	BG24:C02	adoption	合成会計台帳の利用者向け説明	加盟店・給与の検収	親IDの固定入力・既存参照計算と比較	再現コマンド、入力・期待値、失敗時の扱いを記録	parent reference	Pay	ACCEPTANCE_SUBTASK	PENDING
+G150-293	BG24:B04	safety	未知経路の上下限	漏洩監査	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-294	BG24:B04	safety	停止後の遅着を台帳照合	漏洩監査	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-295	BG24:B04	safety	エラーに残る識別量検査	漏洩監査	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-296	BG24:B04	safety	公開データと機微情報の境界記録	漏洩監査	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-297	BG24:A05	safety	保存前停止の再実行	復旧と通知	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-298	BG24:A05	safety	保存後通知前の再実行	復旧と通知	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-299	BG24:A05	safety	再通知の重複記録防止	復旧と通知	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
+G150-300	BG24:A05	safety	監査理由の独立再生	復旧と通知	親IDの固定入力・既存参照計算と比較	正常例・負例・境界例と期待値を固定、誤確定0、保留数と理由を報告	parent reference	Dev	ACCEPTANCE_SUBTASK	PENDING
