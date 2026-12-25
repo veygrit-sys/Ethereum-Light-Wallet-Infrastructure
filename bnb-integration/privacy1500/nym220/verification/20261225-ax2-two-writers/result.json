@@ -1,0 +1,10 @@
+{
+  "scenarios": 72,
+  "writer_busy_before_release": 72,
+  "after_release": {
+    "inserted": 54,
+    "repeated": 6,
+    "conflict": 12
+  },
+  "sqlite": "3.55.0"
+}
