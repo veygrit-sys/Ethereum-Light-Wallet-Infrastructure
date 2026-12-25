@@ -1,0 +1,3 @@
+'DetailedBudget.subtraction_in_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetailedBudget.one_two_digits_bound' depends on axioms: [propext, Quot.sound]
+'DetailedBudget.remaining_is_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]

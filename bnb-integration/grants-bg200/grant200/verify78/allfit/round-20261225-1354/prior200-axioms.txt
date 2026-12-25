@@ -1,0 +1,20 @@
+'Grant200.reserveBound' does not depend on any axioms
+'Grant200.remainingExact' depends on axioms: [propext, Quot.sound]
+'Grant200.secondRejected' depends on axioms: [propext, Quot.sound]
+'Grant200.capacityMonotone' depends on axioms: [propext, Quot.sound]
+'Grant200.expiryRejected' depends on axioms: [propext, Quot.sound]
+'Grant200.futureRejected' depends on axioms: [propext, Quot.sound]
+'Grant200.identicalKey' depends on axioms: [propext]
+'Grant200.noMissing' does not depend on any axioms
+'Grant200.noMismatch' does not depend on any axioms
+'Grant200.noStale' does not depend on any axioms
+'Grant200.completeCheck' does not depend on any axioms
+'Grant200.quotientLaw' depends on axioms: [propext]
+'Grant200.remainderBound' does not depend on any axioms
+'Grant200.valueNonnegative' does not depend on any axioms
+'Grant200.pastCutoff' depends on axioms: [propext, Quot.sound]
+'Grant200.futureNeverVisible' depends on axioms: [propext, Quot.sound]
+'Grant200.cancelComm' does not depend on any axioms
+'Grant200.cancelIdem' does not depend on any axioms
+'Grant200.canceledOnce' does not depend on any axioms
+'Grant200.noConflictingEquality' does not depend on any axioms

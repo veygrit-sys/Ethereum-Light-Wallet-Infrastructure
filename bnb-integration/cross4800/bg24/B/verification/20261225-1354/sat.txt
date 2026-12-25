@@ -1,0 +1,2 @@
+capacity_guard=True cadical_exit=20
+capacity_guard=False cadical_exit=10
