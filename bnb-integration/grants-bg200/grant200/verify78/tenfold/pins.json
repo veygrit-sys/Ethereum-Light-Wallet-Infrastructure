@@ -1,0 +1,11 @@
+{
+  "performance/sample.mjs": "152815080dadf35574cf0297da257ba5bf789eef",
+  "allfit/check-extra.mjs": "9351d4bf80a45f976155b856b74329f6168fc249",
+  "allfit/worker.mjs": "976349626ec79f72ed53eeafde27f973258f9a8c",
+  "allfit/README.md": "d51cc931841e3d2f43d7270cbe2123935046d39e",
+  "../round1/core.mjs": "b74fda5bea8e5feae76ed6cd8cb35da81f567c0f",
+  "performance/optimized.mjs": "23e8da3c7af8a40729b3f2c0b04cf9c76cae9a57",
+  "allfit/compact.mjs": "0368bcc236c68116c7dd43ff01785b6fad0cc6a4",
+  "../modules.mjs": "68e79faed2f35eee28ed1fb310569eb981f3d933",
+  "allfit/test.mjs": "eab3f66f2fcff23a750f2714281b52790caf6c89"
+}

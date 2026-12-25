@@ -5,6 +5,10 @@ Technical proposal · 25 December 2026 · private draft, review required
 
 An agent reserves 60 out of 100 units, retries after a timeout and later observes a transfer. Which request consumed the budget? Can two invoices use the same log? What was known when the first decision was made? The proposed SDK exposes evidence for these questions without retaining signing authority. A treasury service, billing backend or wallet developer can inspect the same records after a restart. Our immediate goal is a developer tool for BNB Smart Chain and opBNB. The project has no official affiliation with BNB Chain.
 
+## Full-output follow-up
+
+The [local experiments](../tenfold/) and [bilingual supplement](../../../../../paper/bnb/) add two 100,000-request all-accepted trials. The specialized C++ JSON path read and wrote the same complete bytes as a standard JSON adapter around the pinned SDK reserve method. The two rounds gave 17.76–18.66× for fixed and 18.31–19.17× for variable amounts by ratio of medians. Adding reserve to the native path changed the comparison to 2.28–2.79×. A separate equal-capacity binary comparison excludes JSON. These numbers depend on the encoding, ordered IDs, single-recipient policy and offline inputs. They cannot predict service-wide latency. The historical tables below retain their original scope.
+
 ## Try the local example
 
 From verify78, run `python3 -B pins.py` followed by `node demo.mjs` with Node 24.24.0. The example needs the pinned parent files, no key, RPC URL or account. Expected output is demo.json. No public package is available yet.

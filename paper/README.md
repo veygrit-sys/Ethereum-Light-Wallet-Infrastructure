@@ -1,6 +1,6 @@
 # Reproduce the light wallet paper · 論文の追試
 
-[BNB決済の補足論文・日英PDF / BNB payment evidence supplement](bnb/) · [全件受理の追試](../bnb-integration/grants-bg200/grant200/verify78/allfit/)
+[BNB決済の補足論文・日英PDF / BNB payment evidence supplement](bnb/) · [全件受理の追試](../bnb-integration/grants-bg200/grant200/verify78/allfit/) · [10万件の入出力比較 / Full JSON and binary results](../bnb-integration/grants-bg200/grant200/verify78/tenfold/)
 
 [English PDF](Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語 PDF](Ethereum_Light_Wallet_Paper_JA.pdf) · [Data](data/) · [Expected proof output](proofs/expected-full.json) · [Integration receipt](../research/replay-20261224.json)
 

@@ -3,6 +3,133 @@ from measure import HERE,SOURCE,preflight
 import hashlib,collections,json,statistics,csv,itertools,math
 if not __debug__:raise SystemExit('run with assertions enabled')
 methods=['upstream','local','optimized']
+FOLLOW=SOURCE/'tenfold'
+
+def evidence():
+ """Check archived theorem logs and recompute numeric medians. Does not invoke Lean."""
+ qa=json.loads((FOLLOW/'qa.json').read_text())
+ assert (qa['batches'],qa['positions'],qa['mismatches'])==(198,233146,0)
+ assert (qa['binaryBatches'],qa['binaryPositions'])==(99,226871)
+ assert sum(qa['outcome'].values())==qa['positions'] and min(qa['outcome'].values())>0
+ formal=FOLLOW/'formal'
+ names=['refineScan','allFit','uniformScan','fixedHistory','fixedThreshold',
+        'appendReplay','blockHistory','prefixBound','afterHold']
+ axioms=(formal/'axioms.txt').read_text().splitlines()
+ assert len(axioms)==len(names)
+ for name,row in zip(names,axioms):
+  prefix=f"'BatchBudget.{name}' depends on axioms: ["
+  assert row.startswith(prefix) and row.endswith(']')
+  assert set(row[len(prefix):-1].split(', ')) <= {'propext','Quot.sound','Classical.choice'}
+ assert (formal/'cross.txt').read_text().strip().endswith('5632 batches, 16142 positions')
+ bridge=json.loads((formal/'bridge.txt').read_text().splitlines()[-1])
+ assert (bridge['batches'],bridge['calls'],bridge['guarded'],bridge['mismatch'])==(5632,8402,7740,0)
+ assert (bridge['nativeBatches'],bridge['packetBatches'])==(453,5626)
+ tests=(formal/'precheck.txt').read_text().splitlines()
+ assert any('batches 171864 split comparisons 988284 ' in row for row in tests)
+ assert any('cap=5 single=10 [7,4,1] => hold, accept, accept' in row for row in tests)
+ assert sum(row.startswith('counterexample ') and row.endswith(' UNSAT') for row in tests)==6
+ data=json.loads((FOLLOW/'kernels/report.json').read_text())
+ assert (data['n'],data['warmups'],data['repeats'])==(100000,5,31)
+ assert data['sdk_projection']=={'checked':458,'positions':14827}
+ impls=['scalar','avx2','wasm']
+ assert all(data['checks'][m]=={'valid':458,'rejected':843} for m in impls)
+ table={}
+ for row in data['bench']:
+  k=row['impl'],row['io'],row['amount']
+  ns=sorted(row['samples_ns'])
+  assert len(ns)==31 and ns[0]>0 and k not in table
+  assert (ns[15]/1e6,ns[29]/1e6)==(row['median_ms'],row['p95_ms'])
+  table[k]=ns[15]/1e6
+ assert set(table)==set(itertools.product(impls,['resident','copy'],['fixed','varying']))
+ return table
+
+def paired(prefix,matrix,offset,outputs,samples='measurements.csv',results='results.csv'):
+ """Recompute pair counts and medians from timed samples at matched interfaces."""
+ with (FOLLOW/(prefix+samples)).open() as f:
+  rows=list(csv.DictReader(f))
+ assert len(rows)==24*sum(map(len,matrix.values()))
+ table={}
+ report=[]
+ for mode,order in matrix.items():
+  for kind in ['fixed','varied']:
+   sub=[r for r in rows if (r['mode'],r['kind'])==(mode,kind)]
+   assert len(sub)==12*len(order)
+   sig={(int(r['inputBytes']),int(r['outputBytes']),r['sha256']) for r in sub}
+   assert len(sig)==1
+   inp,out,digest=sig.pop()
+   assert outputs.setdefault((mode,kind),(inp,out,digest))==(inp,out,digest)
+   assert len(bytes.fromhex(digest))==32 and out>0
+   if mode=='objects':
+    assert (inp,out,digest)==(0,100000,hashlib.sha256(bytes([1])*100000).hexdigest())
+   if mode in ('binary','steady'):
+    assert out==inp+900008
+    assert outputs['binary',kind]==outputs[mode,kind]
+   if mode=='native':
+    assert outputs['json',kind]==outputs[mode,kind]
+   for i in range(12):
+    run=sorted((r for r in sub if int(r['pair'])==i+1),key=lambda r:int(r['order']))
+    j=(i+offset)%len(order)
+    assert [r['method'] for r in run]==order[j:]+order[:j]
+    assert [int(r['order']) for r in run]==list(range(1,len(order)+1))
+   times={}
+   for method in order:
+    test=sorted((r for r in sub if r['method']==method),key=lambda r:int(r['pair']))
+    ms=times[method]=[float(r['ms']) for r in test]
+    assert all(math.isfinite(t) and t>0 for t in ms)
+    rss=max(int(r['rssKiB']) for r in test)
+    assert rss>0
+    wins=sum(t<ref for t,ref in zip(ms,times['sdk']))
+    med=statistics.median(ms)
+    table[mode,kind,method]=(med,max(ms),rss,wins)
+    ref=statistics.median(times['sdk'])
+    ten=sum(10*t<=base for t,base in zip(ms,times['sdk']))
+    report.append([mode,kind,method,'12',f'{med:.6f}',f'{max(ms):.6f}',str(rss),
+                   f'{ref/med:.5f}',str(wins),str(ten)])
+ with (FOLLOW/(prefix+results)).open() as f:
+  reader=csv.reader(f)
+  assert next(reader)=='mode kind method n median_ms p95_ms maxRSS_KiB speed_vs_sdk wins wins10x'.split()
+  assert list(reader)==report
+ return table
+
+def followup():
+ outputs={}
+ matrix={'binary':['sdk','new'],'steady':['sdk','new'],
+         'objects':['sdk','prior','new'],'json':['sdk','prior','new','bridge']}
+ table=paired('',matrix,0,outputs)
+ assert [f"{table['binary',k,'sdk'][0]/table['binary',k,'new'][0]:.2f}"
+         for k in ['fixed','varied']]==['9.14','7.63']
+ assert table['json','varied','bridge'][0]>table['json','varied','sdk'][0]
+ assert all(table[m,k,'sdk'][0]<10*row[0] for (m,k,t),row in table.items())
+ native={'native':['sdk','new','control','fast']}
+ runs=[paired('native-',native,0,outputs),paired('native-repeat-',native,2,outputs)]
+ assert all(r['native',k,'sdk'][0]>10*r['native',k,'fast'][0] for r in runs for k in ('fixed','varied'))
+ bins={m:['sdk','new'] for m in ['binary','steady']}
+ reuse=[paired('reuse/',bins,0,outputs,'samples.csv'),
+        paired('packed-native/',bins,0,outputs,'samples.csv'),
+        paired('packed-native/',bins,1,outputs,'repeat.csv','repeat-results.csv')]
+ for i,data in enumerate(reuse):
+  for mode in bins:
+   for kind in ('fixed','varied'):
+    assert (data[mode,kind,'sdk'][0]>=10*data[mode,kind,'new'][0])==(i>0)
+ return table,runs,reuse
+
+def components():
+ """Each operation is measured separately. Results are not additive."""
+ with (FOLLOW/'secondary/samples.csv').open() as f:
+  rows=list(csv.DictReader(f))
+ assert len(rows)==128
+ table={}
+ for method in ['review','release','encode','borrow','copy','atAll','materialize','append']:
+  for kind in ['fixed','varied']:
+   test=[r for r in rows if (r['method'],r['kind'])==(method,kind)]
+   assert sorted(int(r['trial']) for r in test)==list(range(1,9))
+   ms=[float(r['ms']) for r in test]
+   assert all(math.isfinite(t) and t>0 for t in ms)
+   table[method,kind]=statistics.median(ms),max(ms),max(int(r['peakKiB']) for r in test)
+   expected=12504 if kind=='varied' and method!='encode' else 0
+   assert all(int(r['checkpointBytes'])==expected for r in test)
+ return table
+
 def aggregate(rows):
  assert len(rows)==36
  groups={}
@@ -55,4 +182,8 @@ if __name__=='__main__':
  if sys.argv[1:]==['--print']:print(s.getvalue(),end='')
  else:
   assert (HERE/'summary.csv').read_text()==s.getvalue()
+  evidence()
+  followup()
+  components()
   print('OK: 144 prior + 144 crossed observations, 8 table rows, 78 scoped criteria')
+  print('OK: 264 follow-up, 192 native JSON, 288 buffer reuse and 128 component observations, numeric samples, archived QA and theorem logs')

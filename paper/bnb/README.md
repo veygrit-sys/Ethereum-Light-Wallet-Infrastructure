@@ -2,9 +2,17 @@
 
 [日本語論文](BNB_Payment_Evidence_JA.pdf) · [English paper](BNB_Payment_Evidence_EN.pdf) · [全計測値](trials.csv) · [集計表](summary.csv) · [追加実験と継続目標](../../bnb-integration/grants-bg200/grant200/verify78/allfit/)
 
-2026-12-25 · Research supplement 01 · Private research draft. This is a separate application study. It does not change the Ethereum light-wallet paper, its 11-page evidence map, or any claims about wallet communication. Both papers cover local measurements. No claims about actual service throughput, network finality or external audit.
+2026-12-25 · Research supplement 02 · Private research draft. This is a separate application study. It does not change the Ethereum light-wallet paper, its 11-page evidence map, or any claims about wallet communication. Both papers cover local measurements. No claims about actual service throughput, network finality or external audit.
 
-## 今回の結論
+## 第2版の追加結果 / Full-output follow-up
+
+[12項目の実装と全測定](../../bnb-integration/grants-bg200/grant200/verify78/tenfold/) · [自然数上の同値性](../../bnb-integration/grants-bg200/grant200/verify78/tenfold/formal/) · [JSON比較](../../bnb-integration/grants-bg200/grant200/verify78/tenfold/native-results.csv) · [JSON追試](../../bnb-integration/grants-bg200/grant200/verify78/tenfold/native-repeat-results.csv) · [バイナリ追試](../../bnb-integration/grants-bg200/grant200/verify78/tenfold/packed-native/repeat-results.csv)
+
+日英各7ページ。4〜7ページに10万件の固定額・変動額を追加。通常のJSON＋既存SDKの予約処理に対し、専用C++版は初回18.66倍・18.31倍、追試17.76倍・19.17倍。同じ高速処理に予約を加えた対照との比は2.28〜2.79倍。全体の10倍を一般化しない。
+
+Run the tenfold/check.sh script from the linked experiment for local replay. The paper checker also reaggregates the two JSON trials, binary trials, buffer reuse and component samples, and checks archived arithmetic evidence. Theorem checking requires the pinned tools separately. The first three pages preserve the original study.
+
+## 第1版の結論
 
 同じ10万件でも、固定額と変動額のいずれも全件受理なら既存SDKが速く、後半の半数を拒否する場合は自作の最適化版が速かった。1件の上限を97に固定し、2種類の金額と2種類の受理条件を組み合わせた。各条件12組で同じ順位を確認した。前回の2条件比較とは別の測定であり、異なる実行間の中央値を混ぜない。ここでの最適化版は verify78/performance/optimized.mjs。後続の全件受理の改良版は上記の追加実験に記録した。
 

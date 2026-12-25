@@ -1,0 +1,1 @@
+{"seed":1865417,"batches":198,"positions":233146,"binaryBatches":99,"binaryPositions":226871,"packedFrames":99,"immutableAppendChecks":568,"invalidPolicyChecks":20,"invalidBinaryChecks":21,"outcome":{"accept":225666,"replay":1072,"scope_or_expiry":900,"policy":1297,"budget":4211},"mismatches":0}

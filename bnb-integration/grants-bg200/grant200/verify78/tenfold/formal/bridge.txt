@@ -1,0 +1,2 @@
+Lean scalar vs prior, detailed, review.materialize, review.at: 5632 batches, 16142 positions
+{"batches":5632,"calls":8402,"guarded":7740,"refusals":2530,"nativeBatches":453,"packetBatches":5626,"mismatch":0}

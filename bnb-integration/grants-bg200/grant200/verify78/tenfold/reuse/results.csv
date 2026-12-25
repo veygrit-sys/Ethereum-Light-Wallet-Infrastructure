@@ -1,0 +1,9 @@
+mode,kind,method,n,median_ms,p95_ms,maxRSS_KiB,speed_vs_sdk,wins,wins10x
+binary,fixed,sdk,12,12.144420,21.470560,91152,1.00000,0,0
+binary,fixed,new,12,3.813382,7.301441,77776,3.18469,12,1
+binary,varied,sdk,12,10.693397,15.872316,89824,1.00000,0,0
+binary,varied,new,12,3.606991,5.230368,77720,2.96463,12,2
+steady,fixed,sdk,12,5.000132,9.948838,105160,1.00000,0,0
+steady,fixed,new,12,0.508640,0.771384,78136,9.83039,12,6
+steady,varied,sdk,12,4.295597,17.788184,105264,1.00000,0,0
+steady,varied,new,12,0.506226,1.489870,78196,8.48553,12,4
