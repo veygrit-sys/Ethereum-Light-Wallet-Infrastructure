@@ -1,0 +1,12 @@
+{"n":10000,"trial":0,"method":"map","ms":35.51827900000001,"rss":51322880,"result":"hold"}
+{"n":10000,"trial":1,"method":"sort","ms":2.0243010000000083,"rss":52240384,"result":"hold"}
+{"n":10000,"trial":2,"method":"map","ms":7.822917999999987,"rss":53800960,"result":"hold"}
+{"n":10000,"trial":3,"method":"sort","ms":1.4121330000000114,"rss":53800960,"result":"hold"}
+{"n":10000,"trial":4,"method":"map","ms":1.9057410000000061,"rss":53800960,"result":"hold"}
+{"n":10000,"trial":5,"method":"sort","ms":1.3014190000000099,"rss":53800960,"result":"hold"}
+{"n":100000,"trial":0,"method":"map","ms":147.54610699999998,"rss":94957568,"result":"hold"}
+{"n":100000,"trial":1,"method":"sort","ms":45.633264999999994,"rss":103739392,"result":"hold"}
+{"n":100000,"trial":2,"method":"map","ms":25.310869999999966,"rss":97603584,"result":"hold"}
+{"n":100000,"trial":3,"method":"sort","ms":31.68831,"rss":105074688,"result":"hold"}
+{"n":100000,"trial":4,"method":"map","ms":15.154336999999941,"rss":98033664,"result":"hold"}
+{"n":100000,"trial":5,"method":"sort","ms":26.66357000000005,"rss":105504768,"result":"hold"}
