@@ -1,0 +1,33 @@
+{
+  diagnosticBytes: 30,
+  majorityCorrect: 128,
+  withMessageCorrect: 128,
+  n: 256,
+  maxError: 0.5,
+  minError: -0.25
+}
+{
+  n: 10000,
+  ms: 81.09285599999998,
+  refMs: 20.95522299999999,
+  normalHold: 0,
+  conflictHold: 1
+}
+{
+  n: 100000,
+  ms: 436.47596300000004,
+  refMs: 13.30711800000006,
+  normalHold: 0,
+  conflictHold: 1
+}
+{ n: 1000, indexMs: 0.4310400000001664 }
+{ n: 10000, indexMs: 0.7579250000001139 }
+{ n: 100000, indexMs: 18.34397600000011 }
+local devices []
+plain batch ns 11587.0
+plain batch ns 13854.6209
+setup KiB 10752
+after prove KiB 10880
+after verify KiB 11008
+distinct 888890 1577784 39088 KiB
+repeat 500000 300054 15952 KiB

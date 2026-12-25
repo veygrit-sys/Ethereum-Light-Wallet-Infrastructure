@@ -1,0 +1,54 @@
+{"counts":{"A":400,"B":400,"C":400,"D":400},"total":1600,"node":"v24.24.0"}
+{ triples: 1804, casFixtures: 7 }
+race OK 1 new reservations 23 events
+scope carry-forward OK; no automatic calendar rollover
+{"sodium": "1.0.18", "n": 4, "bytes": 256, "prove_us": 526.891, "verify_us": 835.208, "rejected": 4}
+{"sodium": "1.0.18", "n": 16, "bytes": 1024, "prove_us": 2500.317, "verify_us": 2630.59, "rejected": 4}
+{"sodium": "1.0.18", "n": 256, "bytes": 16384, "prove_us": 39195.451, "verify_us": 37022.851, "rejected": 4}
+{
+  diagnosticBytes: 30,
+  majorityCorrect: 128,
+  withMessageCorrect: 128,
+  n: 256,
+  maxError: 0.5,
+  minError: -0.25
+}
+{
+  n: 10000,
+  ms: 58.511208999999994,
+  refMs: 12.307848000000007,
+  normalHold: 0,
+  conflictHold: 1
+}
+{
+  n: 100000,
+  ms: 417.01249999999993,
+  refMs: 16.718711999999982,
+  normalHold: 0,
+  conflictHold: 1
+}
+{ n: 1000, indexMs: 0.5022259999999505 }
+{ n: 10000, indexMs: 0.9058639999999514 }
+{ n: 100000, indexMs: 14.788927999999942 }
+local devices []
+plain batch ns 11948.0
+plain batch ns 9683.8172
+setup KiB 10752
+after prove KiB 10880
+after verify KiB 11008
+distinct 888890 1577784 39092 KiB
+repeat 500000 300054 15968 KiB
+{"count":60,"scope":"synthetic pinned BG150 receipt adapter; cross-domain relationship unverified"}
+5 fixture views OK
+{"method":"upstream","n":1000,"accepted":500,"ms":5.722762999999986,"rss":73195520,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"local","n":1000,"accepted":500,"ms":2.3583090000000198,"rss":73326592,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"local","n":1000,"accepted":500,"ms":2.617500000000007,"rss":73326592,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"upstream","n":1000,"accepted":500,"ms":3.5124529999999936,"rss":73326592,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"upstream","n":1000,"accepted":500,"ms":3.281219999999962,"rss":73326592,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"local","n":1000,"accepted":500,"ms":2.769730999999979,"rss":73326592,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"upstream","n":100000,"accepted":50000,"ms":216.62248700000004,"rss":117628928,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"local","n":100000,"accepted":50000,"ms":311.2732669999999,"rss":164085760,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"local","n":100000,"accepted":50000,"ms":167.97232400000007,"rss":174276608,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"upstream","n":100000,"accepted":50000,"ms":120.41230199999995,"rss":178339840,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"upstream","n":100000,"accepted":50000,"ms":127.62222300000008,"rss":178339840,"dependency":"fixed normalized address shim","node":"v24.24.0"}
+{"method":"local","n":100000,"accepted":50000,"ms":144.84555699999987,"rss":188227584,"dependency":"fixed normalized address shim","node":"v24.24.0"}

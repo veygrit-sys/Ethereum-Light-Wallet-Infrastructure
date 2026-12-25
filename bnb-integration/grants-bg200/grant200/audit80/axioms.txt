@@ -1,0 +1,4 @@
+'Audit.admit_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.quant_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.scale_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.visible_spec' depends on axioms: [propext, Quot.sound]
