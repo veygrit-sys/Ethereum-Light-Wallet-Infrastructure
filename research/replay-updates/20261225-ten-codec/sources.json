@@ -1,0 +1,51 @@
+{
+  "reference": "ee258937a329f34f87f29e61ce2ce929da89c5f7",
+  "latest_integrated": "0bda156ad35d25bee0ff6e75227ab64fcdea107e",
+  "replay_inputs": [
+    {
+      "id": "pinterface",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/replay/proof.py",
+      "blob": "b28e0310840ffdfbaa4d28b703f58e7680ffce86",
+      "latest": "d18277d25f36560f2cba02124c96b417d5c3c589",
+      "current": "b28e0310840ffdfbaa4d28b703f58e7680ffce86"
+    },
+    {
+      "id": "winterface",
+      "repo": "Ethereum-Wallet-Recovery",
+      "commit": "0841760a544758f1f8ec1d6338750068442a485c",
+      "path": "wallet/recovery.mjs",
+      "blob": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a",
+      "latest": "72f6439b90c91cfc8b5f9b9ee653516d324e6f6b",
+      "current": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+    },
+    {
+      "id": "observation",
+      "repo": "Ethereum-State-Proof-Compression",
+      "commit": "1cb6ce25dff98c62a6063d8bdec1980d42445b2c",
+      "path": "benchmarks/live-mainnet/data/observations.json.gz",
+      "blob": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77",
+      "latest": "d18277d25f36560f2cba02124c96b417d5c3c589",
+      "current": "233fd198ec5b0e7a7f6784ffc015c8c970ca4a77"
+    }
+  ],
+  "received_codec": {
+    "sha": "4f07bd3334efc3a1ee7b672ffabed093c0cf6e18",
+    "live": "4f07bd3334efc3a1ee7b672ffabed093c0cf6e18",
+    "blobs": {
+      "research/ten/verification/20261225-1445-codec/README.md": "f4fed1abd2af54aa541d4f71f18425b354805783",
+      "research/ten/verification/20261225-1445-codec/codec.mjs": "f739c74276f387c98d02e6948bc37ed99b868c29",
+      "research/ten/verification/20261225-1445-codec/factorial.mjs": "05edd1148d69b677cb2798f4b0eb05e44e91a4e2",
+      "research/ten/verification/20261225-1445-codec/run.py": "5019d817ae0a50feb1ecddaa17872a2eed42444b",
+      "research/ten/verification/20261225-1445-codec/results.json": "0b530014d3b86334e7b33bddba608f16566bb1ee",
+      "research/ten/verification/20261225-1445-codec/test.mjs": "ee6255704f1e2b1ca932c5e70d5c8ac16ace5646",
+      "research/ten/verification/20261225-1445-codec/checks.json": "1f567654ab2c7a1a3fae2cac7420acc8d1a2c735",
+      "research/ten/verification/20261225-1445-codec/RoundTrip.lean": "a42e955e914fd675caff906bca1646a335b9081f",
+      "research/ten/verification/20261225-1445-codec/axioms.txt": "ba41b7b7077b5aab05b1de818db1b8f1b63d2da7",
+      "research/ten/verification/20261225-1445-codec/prior-axioms.txt": "1ac6e7d64db2d8eb535db41d47a8bb7a10e3571b",
+      "research/ten/verification/20261225-1445-codec/inputs.json": "239ab825d2c49f83d0e85b2f5c5e4180646944ea"
+    }
+  },
+  "scope": "synthetic only; fixed replay bytes unchanged; not rerun"
+}
