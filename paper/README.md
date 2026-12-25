@@ -1,6 +1,16 @@
-# Reproduce the light wallet paper · 論文の追試
+# Ethereum RPC · v3.15 · 2026-12-25
 
-[English PDF](Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語 PDF](Ethereum_Light_Wallet_Paper_JA.pdf) · [Data](data/) · [Expected proof output](proofs/expected-full.json) · [Integration receipt](../research/replay-20261224.json)
+[Request-Rate Privacy and Optimal Causal Scheduling for Ethereum RPC](Ethereum_Light_Wallet_Paper_EN.pdf) · 178 pages, working paper
+
+[Ethereum RPCにおける要求率の秘匿と因果的送信方策の最適性](Ethereum_Light_Wallet_Paper_JA.pdf) · 178ページ、未査読
+
+The original PDF links now serve the integrated paper. Run `sha256sum -c SHA256SUMS` in this directory to check both editions. The experiments below cover the archived two-block study only. They do not verify the scheduling theorems in v3.15.
+
+従来のPDFリンクから統合版を開けます。このディレクトリで `sha256sum -c SHA256SUMS` を実行すると新旧両版のファイルを照合できます。以下の追試は旧版の2ブロックの実験が対象で、統合版の送信方策に関する定理は検証対象外です。
+
+## Reproduce the archived study · 旧版（12ページ）の追試
+
+[English PDF](archive/light-wallet-12p/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語 PDF](archive/light-wallet-12p/Ethereum_Light_Wallet_Paper_JA.pdf) · [Data](data/) · [Expected proof output](proofs/expected-full.json) · [Integration receipt](../research/replay-20261224.json)
 
 From the root of a clean checkout, choose one command. The first two also work in the extracted GitHub ZIP. No live RPC, signing keys, accounts, or paid services are used. A failed comparison returns a nonzero exit status. A skipped test is explicitly marked.
 

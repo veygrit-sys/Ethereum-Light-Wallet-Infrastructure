@@ -2,6 +2,12 @@
 
 A reproducible integration research hub for proof compression, offline recovery and query privacy. The specialist repositories remain the source of truth. This is not a production wallet or a claim of submission readiness.
 
+## Ethereum RPC working paper · v3.15 · 2026-12-25
+
+[English · 178 pages](paper/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語 · 178ページ](paper/Ethereum_Light_Wallet_Paper_JA.pdf) · [Versions and checksums / 版と検証情報](paper/)
+
+*Request-Rate Privacy and Optimal Causal Scheduling for Ethereum RPC* examines how often a wallet can skip transmissions while limiting what an observer can infer about its request rate.
+
 ## Light wallet lab 2
 
 [English quick start](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/tree/b55ed7481a25af7149fcc1c10c7b454f26639528/lab) · [Download the HTML](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/raw/b55ed7481a25af7149fcc1c10c7b454f26639528/lab/index.html) · [All 360 trials](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/blob/b55ed7481a25af7149fcc1c10c7b454f26639528/lab/results.csv) · [Local SDK](https://github.com/veygrit-sys/Ethereum-Light-Wallet-Infrastructure/blob/b55ed7481a25af7149fcc1c10c7b454f26639528/lab/USAGE.md)
@@ -14,9 +20,9 @@ Open the file locally to restore real archived proofs, vary the privacy budget a
 
 Save the HTML and open it locally. Run synthetic BSC and opBNB budget checks, compare 88 saved BNB SDK trials or explore Ethereum proof sizes. No wallet or API key is needed. The browser reference and the SDK benchmark are separate. The candidate did not beat SDK reserve alone.
 
-## Verify the paper / 論文を検証する
+## Verify the archived 12-page study / 旧版（12ページ）の追試
 
-[English paper](paper/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語論文](paper/Ethereum_Light_Wallet_Paper_JA.pdf) · [Reproduction guide / 追試手順](paper/) · [CSV](paper/data/)
+[English paper](paper/archive/light-wallet-12p/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語論文](paper/archive/light-wallet-12p/Ethereum_Light_Wallet_Paper_JA.pdf) · [Reproduction guide / 追試手順](paper/) · [CSV](paper/data/)
 
 ```sh
 python3 -B check_paper.py --tables-only
@@ -43,7 +49,7 @@ python3 -B check_ex1000.py --repo ../Ethereum-research
 python3 -B check_ex1000.py --snapshot /path/to/extracted-repository
 ```
 
-The checker verifies seven Git blob IDs, joins five question files to 1,004 history rows by ID and checks final dispositions against the archived counts. This recount does not rerun proofs or establish novelty. The paper remains a separate two-block experiment. Full specialist replay through check_paper.py compares all 640 unpadded frame sizes with cache.csv by design, target, cache width and subset ID.
+The checker verifies seven Git blob IDs, joins five question files to 1,004 history rows by ID and checks final dispositions against the archived counts. This recount does not rerun proofs or establish novelty. The archived 12-page study remains a separate two-block experiment. Full specialist replay through check_paper.py compares all 640 unpadded frame sizes with cache.csv by design, target, cache width and subset ID.
 
 原票5件、履歴、最終集計を固定し、同じIDは最終判定のみを集計します。限定検証412問と反証191問を一般証明に含めません。次の候補は一般定理化・理論統一・先行研究との照合です。P2は未着手です。
 
