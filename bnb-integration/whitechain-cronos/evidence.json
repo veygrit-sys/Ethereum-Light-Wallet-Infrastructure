@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-25",
+  "runtime": "Node v24.24.0",
+  "base_commit": "fa51b5dd99464b30dba26c49bc9d8b63e0947d3e",
+  "scope": "synthetic fixture + loopback; no external RPC or transactions",
+  "source_sha256": {
+    "bnb-integration/sdk.ts": "d3350176d4c61b1558ba133fcd436ba06a43782bb816cd7346b9de2c4c2b7026",
+    "bnb-integration/sdk.test.ts": "925f58a0ca9c667bce715eab9dce5477327589793b6289dbbbe1bca5c5c0f56d",
+    "bnb-integration/recovery-check.ts": "82d2779fb0ba188e53b17a07857ed5b1a916ac523759edaf950330494b8c3952",
+    "lab/sdk.js": "b048bfecdd37df5b1e4c3d9b9690e0703bdf53b76b12952301547318ee9c0d02",
+    "lab/tests.mjs": "c60ccb7e546676c7b46a9f62cc525941057dec6aa74073f621ae0cf22a1e4c58",
+    "bnb-integration/whitechain-cronos/checkpoint.ts": "ea6835d9d122d48d06d156259a4ff8aac8011f559601c333ffe319511c6ec179",
+    "bnb-integration/whitechain-cronos/preflight.mjs": "b30903751bc44c771b6ec26c033567869db399e98979c00fd2cf9e9691e9c0f3",
+    "bnb-integration/whitechain-cronos/research.test.ts": "69fc71529535abf5f33cb26a497ef01d3247ada72703f6f50faf96bdbdb9d580"
+  },
+  "upstream_recovery": {
+    "repo": "veygrit-sys/Ethereum-Wallet-Recovery",
+    "commit": "391924763f160e812dcbe71a1cb3dd4b9dcac68d",
+    "git_blob_sha1": "c1199c78218bf912dfd36a1336e1059fb1a9ab9a"
+  },
+  "executed": {
+    "sdk_and_new_tests": {
+      "passed": 63,
+      "failed": 0,
+      "baseline_passed": 37
+    },
+    "new_preflight_reference": {
+      "seeded_bounded_batches": 500,
+      "bounded_rows": 50000,
+      "engines": [
+        "ts",
+        "wasm"
+      ],
+      "seeded_wide_batches": 100,
+      "wide_rows": 10000
+    },
+    "existing_budget_lab": {
+      "batches": 500,
+      "rows": 98515,
+      "million_rows_per_engine": 1000000,
+      "engines": [
+        "ts",
+        "wasm"
+      ],
+      "status": "pass"
+    },
+    "recovery": {
+      "synthetic_networks": 16,
+      "verifier": "mock",
+      "status": "pass"
+    }
+  },
+  "limitations": [
+    "No actual chain data, finality, cryptographic proof, x402 settlement, live benchmarks, independent audit or new Lean result",
+    "Existing baseline and newly generated cases are separate; repeated runs/engines are not distinct inputs."
+  ]
+}

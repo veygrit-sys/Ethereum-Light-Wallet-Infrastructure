@@ -58,3 +58,7 @@ See SUBMISSION.md for Nym track/Grant scope and readiness gates. No application 
 - https://nym.com/docs/developers
 - https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon
 - https://www.bnbchain.org/en/grants
+
+## Whitechain / Cronos grant research (offline)
+
+[Prototype, reproducibility and application research matrix](whitechain-cronos/README.md).

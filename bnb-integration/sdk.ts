@@ -13,6 +13,10 @@ export const networks = Object.freeze({
   'xlayer-testnet': { chainId: 1952, rpc: 'https://testrpc.xlayer.tech/terigon' },
   'morph': { chainId: 2818, rpc: 'https://rpc-bgw.morph.network' },
   'morph-hoodi': { chainId: 2910, rpc: 'https://rpc-hoodi-bgw.morph.network' },
+  'whitechain': { chainId: 1875, rpc: 'https://rpc.whitechain.io' },
+  'whitechain-sepolia': { chainId: 1874, rpc: 'https://rpc.testnet.whitechain.io' },
+  'cronos': { chainId: 25, rpc: 'https://evm.cronos.com' },
+  'cronos-testnet': { chainId: 338, rpc: 'https://evm-t3.cronos.com' },
 } as const);
 for (const cfg of Object.values(networks)) Object.freeze(cfg);
 export type Network = keyof typeof networks;

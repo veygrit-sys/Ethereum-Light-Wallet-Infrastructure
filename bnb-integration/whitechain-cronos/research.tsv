@@ -1,0 +1,15 @@
+id	chain	research	reuse	acceptance	status	evidence
+WC-01	Whitechain	Current versus legacy network identity	opBNB registry	official chain IDs, URLs and explicit legacy exclusion	offline_pass	sdk.ts
+WC-02	Whitechain	Trusted checkpoint matching	Ethereum header reader	missing anchor, wrong chain/hash/root rejected	offline_pass	checkpoint.ts; research.test.ts
+WC-03	Whitechain	Read-only boundary and proxy transport	BNB SDK	reject writes; loopback hostname tests	offline_pass	../sdk.test.ts
+WC-04	Whitechain	Recovery policy and revision changes	Wallet-Recovery upstream	pinned smoke checks including both networks	mock_pass	../recovery-check.ts
+WC-05	Whitechain	L1-settled anchor and proof verification	State-Proof-Compression	real canonical testnet proofs, invalid-proof rejection	pending	L1 trust source and permission required
+WC-06	Whitechain	Proof compression and offline recovery on real blocks	Ethereum benchmarks	fair byte/time/RSS result against baseline	pending	actual Whitechain block corpus required
+WC-07	Whitechain	Privacy and adoption	Query-Privacy	defined observer and replay, opt-in developer pilot	pending	no anonymity or usage claim
+CR-01	Cronos	Chain-separated preflight	BNB budget casework	25/338, reject other networks and token/recipient/agent/revision	offline_pass	preflight.mjs; research.test.ts
+CR-02	Cronos	Expiry, revocation and duplicate IDs	BNB budget casework	reject expired/revoked and duplicate within batch	offline_pass	research.test.ts
+CR-03	Cronos	Per-row and cumulative limits	TS/WASM budget lab	500 deterministic batches vs BigInt reference	offline_pass	research.test.ts
+CR-04	Cronos	Exact uint256 fallback	BNB wide amount research	100 batches, uint256 maximum and overflow, reject then continue	offline_pass	research.test.ts
+CR-05	Cronos	Persistent atomic reservations	BNB budget casework	crash, retry and concurrent requests never overspend	pending	no cross-batch replay guarantee
+CR-06	Cronos	x402 and AI Agent SDK integration	agent budget casework	authenticated request, token registry, facilitator verify/settle test	pending	no wire compatibility established
+CR-07	Cronos	Fair pipeline benchmark	BNB performance harness	JSON IO, varied IDs, mixed rejects, RSS, latency	pending	no speedup claim
