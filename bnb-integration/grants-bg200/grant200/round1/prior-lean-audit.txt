@@ -1,0 +1,6 @@
+'no_missing' does not depend on any axioms
+'no_disagreement' does not depend on any axioms
+'no_ambiguity' does not depend on any axioms
+'all_required' does not depend on any axioms
+'cancellation_order' does not depend on any axioms
+'cancellation_idempotent' does not depend on any axioms

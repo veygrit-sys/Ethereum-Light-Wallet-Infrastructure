@@ -1,0 +1,80 @@
+{"id":"A01","status":"BOUNDED_PASS"}
+{"id":"A02","status":"BOUNDED_PASS"}
+{"id":"A03","status":"PARTIAL_PASS"}
+{"id":"A04","status":"PARTIAL_PASS"}
+{"id":"A05","status":"BOUNDED_PASS"}
+{"id":"A06","status":"BOUNDED_PASS"}
+{"id":"A07","status":"BOUNDED_PASS"}
+{"id":"A08","status":"BOUNDED_PASS"}
+{"id":"A09","status":"BOUNDED_PASS"}
+{"id":"A10","status":"BOUNDED_PASS"}
+{"id":"A11","status":"BOUNDED_PASS"}
+{"id":"A12","status":"PARTIAL_PASS"}
+{"id":"A13","status":"PARTIAL_PASS"}
+{"id":"A14","status":"PARTIAL_PASS"}
+{"id":"A15","status":"PARTIAL_PASS"}
+{"id":"A16","status":"PARTIAL_PASS"}
+{"id":"A17","status":"BOUNDED_PASS"}
+{"id":"A18","status":"PARTIAL_PASS"}
+{"id":"A19","status":"BOUNDED_PASS"}
+{"id":"A20","status":"PARTIAL_PASS","reason":"Pinned SessionBudgetTracker arithmetic module executed with single normalized address shim in sdk-compare.mjs; full SDK integration remains open"}
+{"id":"B01","status":"BOUNDED_PASS"}
+{"id":"B02","status":"BOUNDED_PASS"}
+{"id":"B03","status":"PARTIAL_PASS"}
+{"id":"B04","status":"PARTIAL_PASS"}
+{"id":"B05","status":"BOUNDED_PASS"}
+{"id":"B06","status":"PARTIAL_PASS"}
+{"id":"B07","status":"PARTIAL_PASS"}
+{"id":"B08","status":"BOUNDED_PASS"}
+{"id":"B09","status":"BOUNDED_PASS"}
+{"id":"B10","status":"BOUNDED_PASS"}
+{"id":"B11","status":"BOUNDED_PASS"}
+{"id":"B12","status":"BOUNDED_PASS"}
+{"id":"B13","status":"PARTIAL_PASS"}
+{"id":"B14","status":"PARTIAL_PASS"}
+{"id":"B15","status":"PARTIAL_PASS","reason":"NumPy comparison in oss-bench.py; fixed integer model, not ONNX"}
+{"id":"B16","status":"WAIT_OSS","reason":"EZKL proof generation/verification runtime missing"}
+{"id":"B17","status":"WAIT_OSS","reason":"No TEE hardware or authorized endpoint"}
+{"id":"B18","status":"BOUNDED_PASS"}
+{"id":"B19","status":"BOUNDED_PASS"}
+{"id":"B20","status":"BOUNDED_PASS"}
+{"id":"C01","status":"PARTIAL_PASS"}
+{"id":"C02","status":"BOUNDED_PASS"}
+{"id":"C03","status":"PARTIAL_PASS"}
+{"id":"C04","status":"BOUNDED_PASS"}
+{"id":"C05","status":"BOUNDED_PASS"}
+{"id":"C06","status":"PARTIAL_PASS"}
+{"id":"C07","status":"BOUNDED_PASS"}
+{"id":"C08","status":"BOUNDED_PASS"}
+{"id":"C09","status":"BOUNDED_PASS"}
+{"id":"C10","status":"PARTIAL_PASS"}
+{"id":"C11","status":"PARTIAL_PASS"}
+{"id":"C12","status":"PARTIAL_PASS"}
+{"id":"C13","status":"BOUNDED_PASS"}
+{"id":"C14","status":"PARTIAL_PASS"}
+{"id":"C15","status":"BOUNDED_PASS"}
+{"id":"C16","status":"BOUNDED_PASS"}
+{"id":"C17","status":"BOUNDED_PASS"}
+{"id":"C18","status":"PARTIAL_PASS"}
+{"id":"C19","status":"PARTIAL_PASS","reason":"Pinned BEP-702 draft feature comparison recorded in spec-review.md; reference node fixture not available"}
+{"id":"C20","status":"PARTIAL_PASS"}
+{"id":"D01","status":"BOUNDED_PASS"}
+{"id":"D02","status":"BOUNDED_PASS"}
+{"id":"D03","status":"BOUNDED_PASS"}
+{"id":"D04","status":"BOUNDED_PASS"}
+{"id":"D05","status":"BOUNDED_PASS"}
+{"id":"D06","status":"BOUNDED_PASS"}
+{"id":"D07","status":"PARTIAL_PASS"}
+{"id":"D08","status":"PARTIAL_PASS"}
+{"id":"D09","status":"BOUNDED_PASS"}
+{"id":"D10","status":"PARTIAL_PASS"}
+{"id":"D11","status":"PARTIAL_PASS"}
+{"id":"D12","status":"BOUNDED_PASS"}
+{"id":"D13","status":"BOUNDED_PASS"}
+{"id":"D14","status":"BOUNDED_PASS"}
+{"id":"D15","status":"BOUNDED_PASS"}
+{"id":"D16","status":"BOUNDED_PASS"}
+{"id":"D17","status":"PARTIAL_PASS","reason":"SQLite comparator in oss-bench.py"}
+{"id":"D18","status":"PARTIAL_PASS","reason":"Index benchmark; RSS snapshot not peak"}
+{"id":"D19","status":"BOUNDED_PASS"}
+{"id":"D20","status":"PARTIAL_PASS","reason":"RFP and UMA documentation feature comparison recorded in spec-review.md; runtime not available"}

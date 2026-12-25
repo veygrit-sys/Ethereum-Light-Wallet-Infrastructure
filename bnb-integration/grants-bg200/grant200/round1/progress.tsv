@@ -1,0 +1,81 @@
+id	parent	priority	result	scope	remaining
+G200-A01	BG200:A01	P0	BOUNDED_PASS	check.mjs: A01	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A02	BG200:A03	P0	BOUNDED_PASS	check.mjs: A02	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A03	BG200:A04	P0	PARTIAL_PASS	check.mjs: A03	Close execution scope gap: see README and parent criterion
+G200-A04	BG200:A02	P0	PARTIAL_PASS	check.mjs: A04	Close execution scope gap: see README and parent criterion
+G200-A05	BG200:A09	P0	BOUNDED_PASS	check.mjs: A05	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A06	BG200:A06	P0	BOUNDED_PASS	check.mjs: A06	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A07	BG200:P07	P0	BOUNDED_PASS	check.mjs: A07	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A08	BG200:P08	P0	BOUNDED_PASS	check.mjs: A08	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A09	BG200:A09	P0	BOUNDED_PASS	check.mjs: A09	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A10	BG200:A05	P0	BOUNDED_PASS	check.mjs: A10	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A11	BG24:A02	P0	BOUNDED_PASS	check.mjs: A11	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A12	BG24:A05	P0	PARTIAL_PASS	check.mjs: A12	Close execution scope gap: see README and parent criterion
+G200-A13	BG200:P26	P0	PARTIAL_PASS	check.mjs: A13	Close execution scope gap: see README and parent criterion
+G200-A14	BG200:V04	P0	PARTIAL_PASS	check.mjs: A14	Close execution scope gap: see README and parent criterion
+G200-A15	BG200:P15	P0	PARTIAL_PASS	check.mjs: A15	Close execution scope gap: see README and parent criterion
+G200-A16	BG24:A04	P0	PARTIAL_PASS	check.mjs: A16	Close execution scope gap: see README and parent criterion
+G200-A17	BG200:A14	P0	BOUNDED_PASS	check.mjs: A17	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A18	BG200:A15	P0	PARTIAL_PASS	check.mjs: A18	Close execution scope gap: see README and parent criterion
+G200-A19	BG200:F03	P0	BOUNDED_PASS	check.mjs: A19	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-A20	BG200:B11	P0	PARTIAL_PASS	Pinned SessionBudgetTracker arithmetic module executed with single normalized address shim in sdk-compare.mjs; full SDK integration remains open	Close execution scope gap: see README and parent criterion
+G200-B01	BG24:B05	P0	BOUNDED_PASS	check.mjs: B01	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B02	BG24:B05	P0	BOUNDED_PASS	check.mjs: B02	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B03	BG24:B05	P1	PARTIAL_PASS	check.mjs: B03	Close execution scope gap: see README and parent criterion
+G200-B04	BG24:B06	P1	PARTIAL_PASS	check.mjs: B04	Close execution scope gap: see README and parent criterion
+G200-B05	BG200:D06	P1	BOUNDED_PASS	check.mjs: B05	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B06	BG200:D09	P1	PARTIAL_PASS	check.mjs: B06	Close execution scope gap: see README and parent criterion
+G200-B07	BG200:V02	P0	PARTIAL_PASS	check.mjs: B07	Close execution scope gap: see README and parent criterion
+G200-B08	BG200:V04	P0	BOUNDED_PASS	check.mjs: B08	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B09	BG200:V03	P1	BOUNDED_PASS	check.mjs: B09	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B10	BG200:A13	P1	BOUNDED_PASS	check.mjs: B10	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B11	BG200:V01	P1	BOUNDED_PASS	check.mjs: B11	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B12	BG200:V01	P1	BOUNDED_PASS	check.mjs: B12	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B13	BG200:D10	P1	PARTIAL_PASS	check.mjs: B13	Close execution scope gap: see README and parent criterion
+G200-B14	BG200:Q04	P1	PARTIAL_PASS	check.mjs: B14	Close execution scope gap: see README and parent criterion
+G200-B15	BG200:B01	P1	PARTIAL_PASS	NumPy comparison in oss-bench.py; fixed integer model, not ONNX	Close execution scope gap: see README and parent criterion
+G200-B16	BG200:B02	P1	WAIT_OSS	EZKL proof generation/verification runtime missing	Authorized verifier runtime/hardware and independent test
+G200-B17	BG200:B06	P1	WAIT_OSS	No TEE hardware or authorized endpoint	Authorized verifier runtime/hardware and independent test
+G200-B18	BG200:D16	P1	BOUNDED_PASS	check.mjs: B18	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B19	BG200:F20	P1	BOUNDED_PASS	check.mjs: B19	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-B20	BG24:B01	P1	BOUNDED_PASS	check.mjs: B20	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C01	BG24:C03	P0	PARTIAL_PASS	check.mjs: C01	Close execution scope gap: see README and parent criterion
+G200-C02	BG200:A07	P0	BOUNDED_PASS	check.mjs: C02	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C03	BG24:A02	P1	PARTIAL_PASS	check.mjs: C03	Close execution scope gap: see README and parent criterion
+G200-C04	BG200:X14	P0	BOUNDED_PASS	check.mjs: C04	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C05	BG24:C04	P1	BOUNDED_PASS	check.mjs: C05	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C06	BG24:C05	P1	PARTIAL_PASS	check.mjs: C06	Close execution scope gap: see README and parent criterion
+G200-C07	BG24:C02	P0	BOUNDED_PASS	check.mjs: C07	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C08	BG24:D04	P1	BOUNDED_PASS	check.mjs: C08	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C09	BG200:P25	P1	BOUNDED_PASS	check.mjs: C09	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C10	BG200:V02	P1	PARTIAL_PASS	check.mjs: C10	Close execution scope gap: see README and parent criterion
+G200-C11	BG24:C01	P1	PARTIAL_PASS	check.mjs: C11	Close execution scope gap: see README and parent criterion
+G200-C12	BG24:C06	P1	PARTIAL_PASS	check.mjs: C12	Close execution scope gap: see README and parent criterion
+G200-C13	BG200:D11	P1	BOUNDED_PASS	check.mjs: C13	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C14	BG24:D05	P1	PARTIAL_PASS	check.mjs: C14	Close execution scope gap: see README and parent criterion
+G200-C15	BG24:D02	P1	BOUNDED_PASS	check.mjs: C15	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C16	BG200:Q01	P1	BOUNDED_PASS	check.mjs: C16	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C17	BG200:F18	P1	BOUNDED_PASS	check.mjs: C17	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-C18	BG200:A12	P1	PARTIAL_PASS	check.mjs: C18	Close execution scope gap: see README and parent criterion
+G200-C19	BG200:B11	P1	PARTIAL_PASS	Pinned BEP-702 draft feature comparison recorded in spec-review.md; reference node fixture not available	Close execution scope gap: see README and parent criterion
+G200-C20	BG200:B14	P1	PARTIAL_PASS	check.mjs: C20	Close execution scope gap: see README and parent criterion
+G200-D01	BG24:D04	P0	BOUNDED_PASS	check.mjs: D01	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D02	BG24:D05	P0	BOUNDED_PASS	check.mjs: D02	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D03	BG24:D05	P0	BOUNDED_PASS	check.mjs: D03	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D04	BG200:Q04	P0	BOUNDED_PASS	check.mjs: D04	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D05	BG200:V01	P1	BOUNDED_PASS	check.mjs: D05	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D06	BG200:V02	P1	BOUNDED_PASS	check.mjs: D06	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D07	BG24:A06	P1	PARTIAL_PASS	check.mjs: D07	Close execution scope gap: see README and parent criterion
+G200-D08	BG24:A05	P1	PARTIAL_PASS	check.mjs: D08	Close execution scope gap: see README and parent criterion
+G200-D09	BG200:D07	P1	BOUNDED_PASS	check.mjs: D09	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D10	BG200:Q02	P1	PARTIAL_PASS	check.mjs: D10	Close execution scope gap: see README and parent criterion
+G200-D11	BG200:R05	P1	PARTIAL_PASS	check.mjs: D11	Close execution scope gap: see README and parent criterion
+G200-D12	BG200:R11	P1	BOUNDED_PASS	check.mjs: D12	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D13	BG200:F19	P1	BOUNDED_PASS	check.mjs: D13	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D14	BG200:F01	P1	BOUNDED_PASS	check.mjs: D14	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D15	BG200:F20	P0	BOUNDED_PASS	check.mjs: D15	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D16	BG24:D03	P1	BOUNDED_PASS	check.mjs: D16	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D17	BG200:B02	P1	PARTIAL_PASS	SQLite comparator in oss-bench.py	Close execution scope gap: see README and parent criterion
+G200-D18	BG200:B06	P1	PARTIAL_PASS	Index benchmark; RSS snapshot not peak	Close execution scope gap: see README and parent criterion
+G200-D19	BG24:A04	P1	BOUNDED_PASS	check.mjs: D19	Independent fixture and full acceptance under stated parent assumptions; no promotion
+G200-D20	BG200:B11	P1	PARTIAL_PASS	RFP and UMA documentation feature comparison recorded in spec-review.md; runtime not available	Close execution scope gap: see README and parent criterion
