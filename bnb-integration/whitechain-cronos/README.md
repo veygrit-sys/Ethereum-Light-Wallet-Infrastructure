@@ -41,3 +41,7 @@ Cronosでは、既存TS/WASM予算カーネルを使いつつ別チェーン・�
 ## Phase 2 follow-up (2026-12-25)
 
 [Additional research, results, and remaining live-verification gates](phase2/README.md). Historical phase 1 statuses are preserved.
+
+## Phase 3 follow-up (2026-12-26 JST)
+
+[Archive replay, signature verification, batched reservation and strict metrics](phase3/README.md). Earlier evidence and statuses remain historical.

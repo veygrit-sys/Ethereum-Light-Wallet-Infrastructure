@@ -1,0 +1,1 @@
+{"valid_signatures": 16, "negative_cases": 160, "source": "synthetic messages, native cryptography signs prehashed digest; known EIP typehash and test-key address checked", "domain_authentication": "not performed", "onchain_nonce": "not checked", "settlement": false}

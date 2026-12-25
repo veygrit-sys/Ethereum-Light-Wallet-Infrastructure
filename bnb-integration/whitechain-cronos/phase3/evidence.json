@@ -1,0 +1,37 @@
+{
+  "date_jst": "2026-12-26",
+  "parent": "b2493a4064ce49c06573805450d7da8998a4899f",
+  "tests": {
+    "node_pass": 73,
+    "node_fail": 0,
+    "new_node_tests": 4,
+    "archive_blocks": 21,
+    "archive_paths": 357,
+    "signature_valid": 16,
+    "signature_mutations_rejected": 160,
+    "batched_concurrent_attempts": 3200,
+    "accepted_unique": 1000
+  },
+  "target_20x_and_90pct": false,
+  "live_rpc": false,
+  "charges_usd": 0,
+  "whitechain_actual_proof": "not obtained",
+  "official_sdk_execution": "not available",
+  "new_lean_theorem": false,
+  "sha256": {
+    "README.md": "1518f7033e36ad81063a0df45eb5645d64084ae6b35c91fa44cd242081c175a4",
+    "batch-ledger.mjs": "8af85ba96c21f97f9a9a47ec7ebae6bd471f3e5b1a532f366609b6ac8f9271d1",
+    "batch-worker.mjs": "0a9c97f60fd780d1153e5146606e797816ffa796f58e597a7f5a31f244d43bef",
+    "eip3009.py": "6e96649d10e3f887b6af14ef792bf99bd24dfb935985f44ef87a69471807ea6a",
+    "envelope.test.mjs": "e92df6f27e065b007fee4d2a0519e38d9f82fefab442d03f95d5ab65c2be8ca4",
+    "envelope_fixture.py": "4f116a5202701ac4afe9a92357c8f1cb9591f7c52e2b4499ff071caa3346b42a",
+    "ledger-bench.mjs": "d48ff9d9343c54c843abbafae14459af2361ec71aa29cf55dcf101c526cadccc",
+    "ledger-results.jsonl": "1661b660092086e403d064ead743d23f9b029f246b38871e2438b0109ec11623",
+    "ledger.test.mjs": "adec5a4d55f485e045664085056f7645b859b4f9afd7c16621f25d358edde5bb",
+    "proof-batch-results.jsonl": "fc316d877f2f747f886e0b703c19c8ac9631cb51bcfa2b8a3c44f8a77e12a585",
+    "proof_batch.py": "54147b2ffde13efd25242026d686fc124ba101e7b3d0450191da421bce5913c5",
+    "signature-results.json": "c3544db80f4a71719409e1cfff4cb1b2369ad6ed9debe5cc16b5c89579fdde1b",
+    "signature_test.py": "0f669b67bd4984580f5e5f2421a4181d443f28fe1b2e188421bb7b5ed122be68",
+    "verify-envelope.mjs": "946be90199d513a538875bf067c4e16d0f35216caa4a26a32cf42e476038d55e"
+  }
+}
