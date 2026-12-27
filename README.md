@@ -1,5 +1,7 @@
 # Ethereum Light Wallet Infrastructure
 
+**Ethereum RPC working paper · v3.15** — [English PDF](paper/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語PDF](paper/Ethereum_Light_Wallet_Paper_JA.pdf) · [Versions and checksums / 版と検証情報](paper/)
+
 A reproducible integration research hub for proof compression, offline recovery and query privacy. The specialist repositories remain the source of truth. This is not a production wallet or a claim of submission readiness.
 
 ## Quick start — run, install or reproduce / 最短導入
@@ -87,8 +89,6 @@ The first command after checkout rechecks archived paper tables; the second chec
 日本語: HTMLのみならダウンロードして開くだけです。SDKは固定版ZIPを展開して手順1・2を行い、BNB向け検証は手順3を実行します。論文の集計のみならmainの手順4を利用してください。実ネットワークへの接続や資産の操作は必要ありません。
 
 ## Ethereum RPC working paper · v3.15 · 2026-12-25
-
-[English · 178 pages](paper/Ethereum_Light_Wallet_Paper_EN.pdf) · [日本語 · 178ページ](paper/Ethereum_Light_Wallet_Paper_JA.pdf) · [Versions and checksums / 版と検証情報](paper/)
 
 *Request-Rate Privacy and Optimal Causal Scheduling for Ethereum RPC* examines how often a wallet can skip transmissions while limiting what an observer can infer about its request rate.
 
